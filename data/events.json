@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-23T01:29:43.804897+00:00",
-  "total": 463,
-  "new_this_run": 0,
-  "articles_processed": 1,
+  "updated": "2026-12-23T07:37:44.112816+00:00",
+  "total": 464,
+  "new_this_run": 1,
+  "articles_processed": 3,
   "events": [
+    {
+      "date": "14.4",
+      "location": "בני ברק",
+      "lat": 32.1629,
+      "lng": 34.8532,
+      "type": "hit",
+      "desc": "פגיעת טיל איראני בכיתה בבני ברק. 260 ילדים מ-52 רשויות נפגעו מהתקפה",
+      "killed": 0,
+      "wounded": 0,
+      "source_url": "https://www.ynet.co.il/news/article/rjsxh5dbml",
+      "source_name": "ynet",
+      "id": "12bda4596e53",
+      "pub": "Wed, 23 Dec 2026 09:12:53 +0200"
+    },
     {
       "date": "לא צוין",
       "location": "גבול הצפון",
@@ -6340,7 +6354,7 @@
     }
   ],
   "stats": {
-    "hit": 173,
+    "hit": 174,
     "frag": 96,
     "intercept": 23,
     "ballistic": 85,
