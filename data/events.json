@@ -1,9 +1,37 @@
 {
-  "updated": "2026-12-26T08:47:02.479434+00:00",
-  "total": 464,
-  "new_this_run": 0,
-  "articles_processed": 1,
+  "updated": "2026-12-26T15:18:24.041078+00:00",
+  "total": 466,
+  "new_this_run": 2,
+  "articles_processed": 4,
   "events": [
+    {
+      "date": "15.4",
+      "location": "ערערה בנגב",
+      "lat": 31.3,
+      "lng": 34.5,
+      "type": "frag",
+      "desc": "ילד בן 4 נפצע קל מפגיעת רסיס",
+      "killed": 0,
+      "wounded": 1,
+      "source_url": "https://www.ynet.co.il/news/article/hkskmha117l",
+      "source_name": "ynet",
+      "id": "beab916a4f0c",
+      "pub": "Sat, 26 Dec 2026 16:54:07 +0200"
+    },
+    {
+      "date": "15.4",
+      "location": "כביש 80 ליד ערערה בנגב",
+      "lat": 31.3,
+      "lng": 34.5,
+      "type": "hit",
+      "desc": "סלימאן אבו גוש נפצע אנושות מירי וגווע",
+      "killed": 1,
+      "wounded": 0,
+      "source_url": "https://www.ynet.co.il/news/article/hkskmha117l",
+      "source_name": "ynet",
+      "id": "3ce308601f5b",
+      "pub": "Sat, 26 Dec 2026 16:54:07 +0200"
+    },
     {
       "date": "14.4",
       "location": "בני ברק",
@@ -6354,8 +6382,8 @@
     }
   ],
   "stats": {
-    "hit": 174,
-    "frag": 96,
+    "hit": 175,
+    "frag": 97,
     "intercept": 23,
     "ballistic": 85,
     "uav": 42
