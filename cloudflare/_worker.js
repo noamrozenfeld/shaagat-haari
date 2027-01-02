@@ -477,9 +477,53 @@ function mergeEdgeItemsIntoSnapshot(base, rawItems, healthList, nowIso) {
   const mergedHealth = Array.from(existingHealth.values());
   const totalOk = mergedHealth.filter((h) => h.status === "ok").length;
 
+  // Live auto-increment official IDF missile barrages from freshly scanned @idfofficial posts
+  const campaigns = Array.isArray(base.campaigns)
+    ? base.campaigns.map((c) => ({ ...c, stats: { ...(c.stats || {}) } }))
+    : [];
+  const ta27 = campaigns.find((c) => c.id === "true_alliance_2027");
+  if (ta27) {
+    const idSet = new Set((ta27.stats.idf_barrage_ids || []).map((x) => String(x)));
+    let latestBarrageIso = ta27.stats.idf_last_barrage_at || "";
+    for (const item of rawItems) {
+      if (item.source_handle !== "@idfofficial") continue;
+      if ((item.published_at || "") < "2027-01-01T22:00:00") continue;
+      const txt = `${item.title || ""} ${item.excerpt || ""}`;
+      if (
+        txt.includes("identified missiles launched from Iran") ||
+        txt.includes("זיהה כי שוגרו טילים מאיראן") ||
+        txt.includes("זוהו שיגורים מאיראן")
+      ) {
+        const m = String(item.url || "").match(/\/idfofficial\/(\d+)/i);
+        if (m) {
+          idSet.add(m[1]);
+          if ((item.published_at || "") > latestBarrageIso) latestBarrageIso = item.published_at;
+        }
+      }
+    }
+    if (idSet.size > 0) {
+      const sortedIds = Array.from(idSet).sort((a, b) => Number(a) - Number(b));
+      const count = Math.max(sortedIds.length, Number(ta27.stats.idf_barrage_count || 0));
+      ta27.stats.idf_barrage_ids = sortedIds;
+      ta27.stats.idf_barrage_count = count;
+      ta27.stats.idf_last_barrage_at = latestBarrageIso;
+      ta27.stats.missile_waves_il = `${count} מטחים · עשרות טילים`;
+      let lastIst = "";
+      if (latestBarrageIso) {
+        const d = new Date(latestBarrageIso);
+        if (!isNaN(d.getTime())) {
+          const ist = new Date(d.getTime() + 2 * 3600 * 1000);
+          lastIst = ` · מטח אחרון ${String(ist.getUTCHours()).padStart(2, "0")}:${String(ist.getUTCMinutes()).padStart(2, "0")}`;
+        }
+      }
+      ta27.stats.missile_waves_sub = `ספירה אוטומטית מהודעות דובר צה"ל (מ-01:20${lastIst})`;
+    }
+  }
+
   const updatedSnapshot = {
     ...base,
     generated_at: nowIso,
+    campaigns,
     events: cleanEvents,
     osint_feed: cleanFeed,
     pipeline: {
@@ -680,7 +724,7 @@ async function handleAsk(request, env) {
   });
 
   const campSummary = (snap.campaigns || [])
-    .map((c) => `${c.id} (${c.name_he}): ${c.status}, ${c.start_date} - ${c.end_date || "פעיל"}, גלים: ${c.summary_waves || ""}`)
+    .map((c) => `${c.id} (${c.name_he}): ${c.status}, ${c.started_at || ""} - ${c.ended_at || "פעיל"}, מטחים: ${c.stats?.missile_waves_il || ""} (${c.stats?.missile_waves_sub || ""})`)
     .join("\n");
 
   const systemPrompt = `אתה סוכן מודיעין גלוי (OSINT) של מערכת Iran Radar.

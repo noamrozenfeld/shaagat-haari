@@ -347,6 +347,47 @@ def collect_telegram(ch: dict) -> tuple[list, dict]:
     return items, {"name": ch["name"], "platform": ch["platform"], "status": "ok", "count": len(items)}
 
 
+def count_idf_barrages_true_alliance(prev_ids: set, prev_last: str = "") -> tuple[set, str]:
+    """סופר אוטומטית את כל הודעות דובר צה\"ל על שיגורי טילים מאיראן לישראל במבצע ברית אמת."""
+    found_ids = set(prev_ids or set())
+    latest_ts = prev_last or ""
+    url = "https://t.me/s/idfofficial"
+    for _ in range(10):
+        raw = http_get(url, timeout=8)
+        if not raw:
+            break
+        page = raw.decode("utf-8", errors="ignore")
+        page_min_id = None
+        page_min_ts = None
+        for blk in page.split('class="tgme_widget_message_wrap')[1:]:
+            post_m = re.search(r'data-post="idfofficial/(\d+)"', blk, re.I)
+            time_m = re.search(r'<time[^>]+datetime="([^"]+)"', blk)
+            text_m = TG_TEXT_RE.search(blk)
+            if not (post_m and time_m and text_m):
+                continue
+            pid_str = post_m.group(1)
+            pid_int = int(pid_str)
+            ts = parse_dt(time_m.group(1))
+            if page_min_id is None or pid_int < page_min_id:
+                page_min_id = pid_int
+                page_min_ts = ts
+            if ts < "2027-01-01T22:00:00":
+                continue
+            txt = strip_html(text_m.group(1))
+            if (
+                "identified missiles launched from Iran" in txt
+                or "זיהה כי שוגרו טילים מאיראן" in txt
+                or "זוהו שיגורים מאיראן" in txt
+            ):
+                found_ids.add(pid_str)
+                if ts > latest_ts:
+                    latest_ts = ts
+        if page_min_id is None or (page_min_ts and page_min_ts < "2027-01-01T22:00:00"):
+            break
+        url = f"https://t.me/s/idfofficial?before={page_min_id}"
+    return found_ids, latest_ts
+
+
 # ─── אספן 3: חיישן USGS Seismic API (רעידות/פיצוצים עזים במזה"ת) ─────────────
 def collect_usgs() -> tuple[list, dict]:
     since = (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%S")
@@ -671,12 +712,40 @@ def main():
 
     # Detect brand-new events compared to previous snapshot (for Push / Email alerts)
     prev_ids = set()
+    prev_barrage_ids = set()
+    prev_last_barrage = ""
     if SNAPSHOT_FILE.exists():
         try:
             prev_snap = json.loads(SNAPSHOT_FILE.read_text(encoding="utf-8"))
             prev_ids = {e.get("id") for e in prev_snap.get("events", []) if e.get("id")}
+            for c in prev_snap.get("campaigns", []):
+                if c.get("id") == "true_alliance_2027":
+                    st = c.get("stats") or {}
+                    prev_barrage_ids = {str(x) for x in st.get("idf_barrage_ids") or []}
+                    prev_last_barrage = st.get("idf_last_barrage_at") or ""
         except Exception:
             pass
+
+    # Live automatic count of official IDF-identified missile barrages from Iran (@idfofficial)
+    barrage_ids, last_barrage_iso = count_idf_barrages_true_alliance(prev_barrage_ids, prev_last_barrage)
+    if barrage_ids:
+        for c in campaigns:
+            if c.get("id") == "true_alliance_2027":
+                st = c.setdefault("stats", {})
+                count = len(barrage_ids)
+                st["idf_barrage_count"] = count
+                st["idf_barrage_ids"] = sorted(barrage_ids, key=lambda x: int(x) if x.isdigit() else 0)
+                st["idf_last_barrage_at"] = last_barrage_iso
+                st["missile_waves_il"] = f"{count} מטחים · עשרות טילים"
+                last_ist_lbl = ""
+                if last_barrage_iso:
+                    try:
+                        dt_ist = datetime.fromisoformat(last_barrage_iso.replace("Z", "+00:00")) + timedelta(hours=2)
+                        last_ist_lbl = f" · מטח אחרון {dt_ist.strftime('%H:%M')}"
+                    except Exception:
+                        pass
+                st["missile_waves_sub"] = f"ספירה אוטומטית מהודעות דובר צה\"ל (מ-01:20{last_ist_lbl})"
+                print(f"  🚀 ספירת מטחים רשמית (@idfofficial): {count} מטחים מאיראן לישראל (אחרון: {last_barrage_iso})")
 
     brand_new = [
         e for e in events

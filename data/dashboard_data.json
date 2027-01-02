@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T11:56:32.166077+00:00",
+  "updated_at": "2027-01-02T12:05:41.821723+00:00",
   "pipeline": {
-    "ran_at": "2027-01-02T11:56:32.166077+00:00",
+    "ran_at": "2027-01-02T12:05:41.821723+00:00",
     "sources_checked": 30,
     "sources_ok": 30,
-    "items_ingested": 274,
-    "events_upserted": 113,
+    "items_ingested": 277,
+    "events_upserted": 114,
     "source_health": [
       {
         "name": "ynet",
@@ -17,19 +17,19 @@
         "name": "מעריב",
         "platform": "news_il",
         "status": "ok",
-        "count": 4
+        "count": 5
       },
       {
         "name": "וואלה חדשות",
         "platform": "news_il",
         "status": "ok",
-        "count": 10
+        "count": 11
       },
       {
         "name": "Jerusalem Post",
         "platform": "news_il",
         "status": "ok",
-        "count": 9
+        "count": 10
       },
       {
         "name": "Haaretz EN",
@@ -107,19 +107,19 @@
         "name": "דובר צה\"ל (טלגרם)",
         "platform": "official",
         "status": "ok",
-        "count": 17
+        "count": 18
       },
       {
         "name": "חדשות 12 (מבזקים)",
         "platform": "telegram",
         "status": "ok",
-        "count": 12
+        "count": 13
       },
       {
         "name": "ידיעות אחרונות (מבזקים)",
         "platform": "telegram",
         "status": "ok",
-        "count": 13
+        "count": 11
       },
       {
         "name": "אבו עלי אקספרס",
@@ -189,7 +189,7 @@
       }
     ],
     "notes": "Zero-cost multi-source OSINT collection (RSS + Telegram + Bluesky + USGS + Manual Social)",
-    "new_events_this_run": 9
+    "new_events_this_run": 7
   },
   "campaigns": [
     {
@@ -200,20 +200,42 @@
       "started_at": "2027-01-01T21:00:00Z",
       "ended_at": null,
       "banner_title": "🔴 המערכה הנוכחית פעילה — מבצע \"ברית אמת\" (ינואר 2027)",
-      "banner_summary": "ארה\"ב וישראל חידשו ב-1–2 בינואר 2027 תקיפות מסיביות על מאות מטרות ב-28 מתוך 31 מחוזות איראן (כולל פורדו, משהד, טהראן, בנדר עבאס ואי משה\"מ); קישוריות האינטרנט באיראן צנחה ל-8%. איראן משגרת כבר מעל 9 שעות גלי טילים בליסטיים וכטב\"מים לעבר ישראל, ירדן, האמירויות, סעודיה, בחריין וקפריסין.",
+      "banner_summary": "ארה\"ב וישראל חידשו ב-1–2 בינואר 2027 תקיפות מסיביות על מאות מטרות ב-28 מתוך 31 מחוזות איראן (כולל נתנז, אספהאן, פורדו, משהד, טהראן, אבאדאן, אראכ ובנדר עבאס); קישוריות האינטרנט באיראן צנחה ל-8%. איראן משגרת כבר מעל 13 שעות מטחי טילים בליסטיים וכטב\"מים לעבר ישראל, ירדן, האמירויות, סעודיה, קטאר, כווית, בחריין וקפריסין.",
       "is_default": true,
       "stats": {
-        "missile_waves_il": "15+ מטחים · עשרות טילים",
-        "missile_waves_sub": "גלי ירי רצופים מעל 9 שעות (מ-01:20 בלילה) לכל הארץ — צה\"ל / ToI",
+        "missile_waves_il": "18 מטחים · עשרות טילים",
+        "missile_waves_sub": "ספירה אוטומטית מהודעות דובר צה\"ל (מ-01:20 · מטח אחרון 14:02)",
+        "idf_barrage_count": 18,
+        "idf_barrage_ids": [
+          "19699",
+          "19700",
+          "19701",
+          "19703",
+          "19705",
+          "19707",
+          "19708",
+          "19711",
+          "19712",
+          "19714",
+          "19715",
+          "19717",
+          "19719",
+          "19720",
+          "19725",
+          "19728",
+          "19729",
+          "19730"
+        ],
         "killed_il": "0",
-        "killed_il_sub": "נכון ל-2.1 ~10:30 (מד\"א / ToI)",
+        "killed_il_sub": "נכון ל-2.1 (מד\"א / ToI)",
         "wounded_il": "109+",
         "wounded_il_sub": "1 קשה במזרח י-ם + 108 קל בדרך לממ\"ד (67 פונו)",
-        "killed_iran_axis": "26+ (ראשוני)",
-        "killed_iran_axis_sub": "13+ באיראן (כולל ג׳לילי, באקרי כני ו-4 בבנדר עבאס) + 13 בעיראק",
+        "killed_iran_axis": "110+ (מתעדכן)",
+        "killed_iran_axis_sub": "97 הרוגים ו-389 פצועים באיראן (משרד הבריאות האיראני / מעריב) + 13 בעיראק",
         "targets_struck": "מאות מטרות · 28 מחוזות",
-        "targets_sub": "28/31 מחוזות באיראן הותקפו · אינטרנט באיראן ב-8% (NetBlocks)",
-        "source_url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+        "targets_sub": "28/31 מחוזות באיראן הותקפו (כולל נתנז, אספהאן ופורדו) · אינטרנט 8%",
+        "source_url": "https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/live-updates-iran-israel-war-2027-january-2/",
+        "idf_last_barrage_at": "2027-01-02T12:02:42+00:00"
       }
     },
     {
@@ -243,61 +265,61 @@
   ],
   "events": [
     {
-      "id": "auto-a2b9c9466b6e",
+      "id": "auto-2ce1f96f2aa8",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:55:36+00:00",
-      "title_he": "ویدیوهای منتشر شده در سانه‌های اجتماعی، وضعیت پتروشیمی شازند اراک پس از حمله هوایی روز شنبه را نشان می‌دهد.",
-      "summary_he": "ویدیوهای منتشر شده در سانه‌های اجتماعی، وضعیت پتروشیمی شازند اراک پس از حمله هوایی روز شنبه را نشان می‌دهد.",
-      "event_type": "strike_iran",
+      "occurred_at": "2027-01-02T12:03:12+00:00",
+      "title_he": "עיראק: 28 בני אדם נהרגו ו-120 נפצעו מתקיפות איראניות ב-10 מחוזות",
+      "summary_he": "עיראק: 28 בני אדם נהרגו ו-120 נפצעו מתקיפות איראניות ב-10 מחוזות",
+      "event_type": "hit",
       "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "אראכ",
-      "impact_lat": 34.0954,
-      "impact_lng": 49.7013,
-      "geo_precision": "city",
-      "origin_name": "חיל האוויר הישראלי (ממערב)",
-      "origin_lat": 31.85,
-      "origin_lng": 34.8,
-      "verification_tier": "single_source",
+      "theater": "iraq",
+      "location_name": "בגדאד / עיראק",
+      "impact_lat": 33.3152,
+      "impact_lng": 44.3661,
+      "geo_precision": "region",
+      "origin_name": "מערב איראן (כרמאנשאה / חמאדן)",
+      "origin_lat": 34.3142,
+      "origin_lng": 47.065,
+      "verification_tier": "corroborated",
       "killed": 0,
       "wounded": 0,
       "casualty_nationalities": [],
       "is_featured": false,
       "sources": [
         {
-          "source_name": "Iran International TG",
-          "source_url": "https://t.me/IranintlTV/374210",
-          "platform": "telegram",
-          "lang": "en",
-          "headline": "ویدیوهای منتشر شده در سانه‌های اجتماعی، وضعیت پتروشیمی شازند اراک پس از حمله هوایی روز شنبه را نشان می‌دهد.",
-          "published_at": "2027-01-02T10:02:12+00:00"
+          "source_name": "מעריב",
+          "source_url": "https://www.maariv.co.il/breaking-news/article-1404920",
+          "platform": "news_il",
+          "lang": "he",
+          "headline": "עיראק: 28 בני אדם נהרגו ו-120 נפצעו מתקיפות איראניות ב-10 מחוזות",
+          "published_at": "2027-01-02T11:59:37+00:00"
         },
         {
-          "source_name": "Iran International TG",
-          "source_url": "https://t.me/IranintlTV/374223",
+          "source_name": "ידיעות אחרונות (מבזקים)",
+          "source_url": "https://t.me/yediotnews25/141310",
           "platform": "telegram",
-          "lang": "en",
-          "headline": "در پی حمله به مجتمع پتروشیمی شازند در اراک، ویدیوی ارسالی به ایران اینترنشنال نشان میدهد دود غلیظی از محل این تاسیسات به هوا برخاست.",
-          "published_at": "2027-01-02T11:55:36+00:00"
+          "lang": "he",
+          "headline": "פעילי מיליציות פרו-איראניות חוסלו בתקיפות ברחבי עיראק פעילים של מיליציית \"חשד א-שאעבי\" חוסלו היום (שבת) בתקיפות במחוזות עיראק, בהם פעילים של חטיבה 19, הידועה גם כמיליציית \"אנסאר אל",
+          "published_at": "2027-01-02T12:03:12+00:00"
         }
       ]
     },
     {
-      "id": "auto-aba829d2f570",
+      "id": "auto-1cff4feb6827",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:53:05+00:00",
-      "title_he": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור שרון אבן יהודה, בית יהושע, בני דרור, געש, יעבץ, יעף, יקום, ניצני עוז, עין ורד, עין שריד, פורת, קדימה צורן, קלנסווה, שער אפרים, תל יצחק, תל ",
-      "summary_he": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור שרון אבן יהודה, בית יהושע, בני דרור, געש, יעבץ, יעף, יקום, ניצני עוז, עין ורד, עין שריד, פורת, קדימה צורן, קלנסווה, שער אפרים, תל יצחק, תל מונד ( דקה וחצי ) היכנסו למרחב המוגן",
-      "event_type": "alert",
-      "weapon_type": "rocket",
-      "theater": "israel",
-      "location_name": "נתניה",
-      "impact_lat": 32.3215,
-      "impact_lng": 34.8532,
-      "geo_precision": "city",
-      "origin_name": null,
-      "origin_lat": null,
-      "origin_lng": null,
+      "occurred_at": "2027-01-02T12:02:42+00:00",
+      "title_he": "Live - US drops ‘mother of all bombs’, Iran threatens ports and undersea cables - Iran International",
+      "summary_he": "Live - US drops ‘mother of all bombs’, Iran threatens ports and undersea cables Iran International",
+      "event_type": "launch",
+      "weapon_type": "unknown",
+      "theater": "iran",
+      "location_name": "איראן",
+      "impact_lat": 33.5,
+      "impact_lng": 52.0,
+      "geo_precision": "region",
+      "origin_name": "כוחות ארה\"ב (ים ערבי / המפרץ)",
+      "origin_lat": 24.5,
+      "origin_lng": 60.0,
       "verification_tier": "confirmed",
       "killed": 0,
       "wounded": 0,
@@ -305,91 +327,51 @@
       "is_featured": false,
       "sources": [
         {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36520",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור שרון אבן יהודה, בית יהושע, בני דרור, געש, יעבץ, יעף, יקום, ניצני עוז, עין ורד, עין שריד, פורת, קדימה צורן, קלנסווה, שער אפרים, תל יצחק, תל ",
-          "published_at": "2027-01-02T11:33:46+00:00"
+          "source_name": "Google News (Gulf)",
+          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ2NBSEhYQ0l2NzQxZmZsTUo5TXFIVVdxMWxaV2pTb1NVWnNocGZTTlB2SDhGNlh6S3JhRHNocVY1NUNtZXB6WVN5ODQ3eTJDeFpxMUhuY281UVBiOHc?oc=5",
+          "platform": "news_regional",
+          "lang": "en",
+          "headline": "Live - US drops ‘mother of all bombs’, Iran threatens ports and undersea cables - Iran International",
+          "published_at": "2027-01-02T11:18:12+00:00"
         },
         {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36522",
-          "platform": "sensor",
+          "source_name": "דובר צה\"ל (טלגרם)",
+          "source_url": "https://t.me/idfofficial/19728",
+          "platform": "official",
           "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:36 אזור שרון אודים, אזור תעשייה כפר יונה, בארותיים, בורגתה, בחן, בת חפר, גאולים, גן יאשיה, גנות הדר, זמר, חניאל, יד חנה, ינוב, כפר יונה, כפר נטר, מ",
-          "published_at": "2027-01-02T11:36:19+00:00"
+          "headline": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a preca",
+          "published_at": "2027-01-02T11:28:14+00:00"
         },
         {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36523",
-          "platform": "sensor",
+          "source_name": "דובר צה\"ל (טלגרם)",
+          "source_url": "https://t.me/idfofficial/19729",
+          "platform": "official",
           "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:36 אזור שרון בית הלוי, בית יצחק - שער חפר, הדר עם, המרכז האקדמי רופין, כפר ידידיה, כפר מונש ( דקה וחצי ) היכנסו למרחב המוגן",
-          "published_at": "2027-01-02T11:36:28+00:00"
+          "headline": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a preca",
+          "published_at": "2027-01-02T11:45:58+00:00"
         },
         {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36524",
-          "platform": "sensor",
+          "source_name": "דובר צה\"ל (טלגרם)",
+          "source_url": "https://t.me/idfofficial/19730",
+          "platform": "official",
           "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:37 אזור דן בית עלמין מורשה, פתח תקווה ( דקה וחצי ) אזור שרון גני עם, הוד השרון, כפר מל''ל, כפר סבא, מרכז אזורי דרום השרון, נווה ימין, נווה ירק ( דק",
-          "published_at": "2027-01-02T11:37:51+00:00"
+          "headline": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a preca",
+          "published_at": "2027-01-02T12:02:42+00:00"
         },
         {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36525",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:37 אזור דן בני ברק, גבעת שמואל, תל אביב - עבר הירקון ( דקה וחצי ) היכנסו למרחב המוגן",
-          "published_at": "2027-01-02T11:37:53+00:00"
-        },
-        {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36526",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:37 אזור דן רמת גן - מערב ( דקה וחצי ) אזור שרון אלישמע ( דקה וחצי ) היכנסו למרחב המוגן",
-          "published_at": "2027-01-02T11:37:55+00:00"
-        },
-        {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36527",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:37 אזור דן אור יהודה, אזור, בת ים, גבעת השלושה, גבעתיים, גני תקווה, גת רימון, הרצליה - מערב, הרצליה - מרכז וגליל ים, חולון, יהוד מונוסון, כפר סירקי",
-          "published_at": "2027-01-02T11:37:58+00:00"
-        },
-        {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36530",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "⚠️ מבזק (2/1/2027) 13:45 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
-          "published_at": "2027-01-02T11:45:22+00:00"
-        },
-        {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36535",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:51 אזור דן אור יהודה, אזור, בית עלמין מורשה, בני ברק, בת ים, גבעת השלושה, גבעת שמואל, גבעתיים, גני תקווה, גת רימון, הרצליה - מערב, הרצליה - מרכז וג",
-          "published_at": "2027-01-02T11:51:52+00:00"
-        },
-        {
-          "source_name": "חדשות 12 (מבזקים)",
-          "source_url": "https://t.me/N12LIVE/222992",
+          "source_name": "Clash Report",
+          "source_url": "https://t.me/ClashReport/112724",
           "platform": "telegram",
-          "lang": "he",
-          "headline": "מבזקן 12: אזעקות באזור המרכז @N12LIVE",
-          "published_at": "2027-01-02T11:53:05+00:00"
+          "lang": "en",
+          "headline": "French President Macron: Iran must immediately agree to enter negotiations to address the threats posed by its nuclear program and its dangerous activities in the region and among ",
+          "published_at": "2027-01-02T11:59:17+00:00"
         }
       ]
     },
     {
       "id": "auto-3ed7aae6dbcb",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:52:45+00:00",
+      "occurred_at": "2027-01-02T12:02:16+00:00",
       "title_he": "⚠️ מבזק (2/1/2027) 13:45 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
       "summary_he": "⚠️ מבזק (2/1/2027) 13:45 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו עד לקבלת הנחיה מפורשת. אזור שומרון אזור תעשייה אריאל, אזור תעשייה ברקן, אזור תעשייה שער בנימין, אחיה, אעירה השחר, אריאל, אש קודש, בית אל, ב",
       "event_type": "alert",
@@ -433,6 +415,22 @@
           "published_at": "2027-01-02T11:52:45+00:00"
         },
         {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36541",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+          "published_at": "2027-01-02T12:02:15+00:00"
+        },
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36542",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+          "published_at": "2027-01-02T12:02:16+00:00"
+        },
+        {
           "source_name": "ידיעות אחרונות (מבזקים)",
           "source_url": "https://t.me/yediotnews25/141305",
           "platform": "telegram",
@@ -443,17 +441,17 @@
       ]
     },
     {
-      "id": "auto-f65b8e5ac086",
+      "id": "auto-198e0b606a45",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:50:35+00:00",
-      "title_he": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור השפלה בית עובד, בן שמן, נס ציונה, נצר סרני, עיינות ( דקה וחצי ) היכנסו למרחב המוגן",
-      "summary_he": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור השפלה בית עובד, בן שמן, נס ציונה, נצר סרני, עיינות ( דקה וחצי ) היכנסו למרחב המוגן",
+      "occurred_at": "2027-01-02T12:02:13+00:00",
+      "title_he": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+      "summary_he": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו עד לקבלת הנחיה מפורשת. אזור דן אור יהודה, אזור, בית עלמין מורשה, בני ברק, בת ים, גבעת השלושה, גבעת שמואל, גבעתיים, גני תקווה, גת רימון, הרצ",
       "event_type": "alert",
-      "weapon_type": "rocket",
+      "weapon_type": "unknown",
       "theater": "israel",
-      "location_name": "רחובות",
-      "impact_lat": 31.8928,
-      "impact_lng": 34.8113,
+      "location_name": "בני ברק",
+      "impact_lat": 32.0833,
+      "impact_lng": 34.8333,
       "geo_precision": "city",
       "origin_name": null,
       "origin_lat": null,
@@ -466,98 +464,18 @@
       "sources": [
         {
           "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36521",
+          "source_url": "https://t.me/PikudHaOref_all/36540",
           "platform": "sensor",
           "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור השפלה בית עובד, בן שמן, נס ציונה, נצר סרני, עיינות ( דקה וחצי ) היכנסו למרחב המוגן",
-          "published_at": "2027-01-02T11:33:56+00:00"
-        },
-        {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36528",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:38 אזור השפלה אזור תעשייה נשר - רמלה, אחיסמך, אירוס, באר יעקב, בית חנן, בית חשמונאי, בית עוזיאל, גזר, גיבתון, גינתון, גן שורק, גן שלמה, גני הדר, גנ",
-          "published_at": "2027-01-02T11:38:37+00:00"
-        },
-        {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36529",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:38 אזור השפלה גאליה ( דקה ) אזור לכיש אביגדור, אורות, אזור תעשייה באר טוביה, אזור תעשייה עד הלום, אזור תעשייה תימורים, אחווה, אל עזי, אמונים, אשדוד",
-          "published_at": "2027-01-02T11:38:39+00:00"
-        },
-        {
-          "source_name": "חדשות 12 (מבזקים)",
-          "source_url": "https://t.me/N12LIVE/222983",
-          "platform": "telegram",
-          "lang": "he",
-          "headline": "מבזקן 12: אזעקות צפויות בשומרון, דן, ירקון, השפלה, שרון, בקעה @N12LIVE",
-          "published_at": "2027-01-02T11:29:19+00:00"
-        },
-        {
-          "source_name": "חדשות 12 (מבזקים)",
-          "source_url": "https://t.me/N12LIVE/222989",
-          "platform": "telegram",
-          "lang": "he",
-          "headline": "מבזקן 12: בדקות הקרובות צפויות אזעקות באזורים דן, ירקון, השפלה, שומרון, שרון @N12LIVE",
-          "published_at": "2027-01-02T11:47:15+00:00"
-        },
-        {
-          "source_name": "חדשות 12 (מבזקים)",
-          "source_url": "https://t.me/N12LIVE/222991",
-          "platform": "telegram",
-          "lang": "he",
-          "headline": "מבזקן 12: אזעקות צפויות גם באזור לכיש @N12LIVE",
-          "published_at": "2027-01-02T11:50:35+00:00"
-        },
-        {
-          "source_name": "ידיעות אחרונות (מבזקים)",
-          "source_url": "https://t.me/yediotnews25/141292",
-          "platform": "telegram",
-          "lang": "he",
-          "headline": "זוהו שיגורים מאיראן למרכז הארץ, השפלה והשומרון: פורסמו התראות מוקדמות",
-          "published_at": "2027-01-02T11:28:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "auto-69c270e02011",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:48:50+00:00",
-      "title_he": "⚠️ מבזק (2/1/2027) 13:48 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
-      "summary_he": "⚠️ מבזק (2/1/2027) 13:48 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו עד לקבלת הנחיה מפורשת. אזור לכיש יבנה, כפר הנגיד, פלמחים",
-      "event_type": "alert",
-      "weapon_type": "unknown",
-      "theater": "israel",
-      "location_name": "פלמחים",
-      "impact_lat": 31.9306,
-      "impact_lng": 34.7003,
-      "geo_precision": "exact",
-      "origin_name": null,
-      "origin_lat": null,
-      "origin_lng": null,
-      "verification_tier": "confirmed",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "פיקוד העורף (התרעות חיות)",
-          "source_url": "https://t.me/PikudHaOref_all/36533",
-          "platform": "sensor",
-          "lang": "he",
-          "headline": "⚠️ מבזק (2/1/2027) 13:48 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
-          "published_at": "2027-01-02T11:48:50+00:00"
+          "headline": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+          "published_at": "2027-01-02T12:02:13+00:00"
         }
       ]
     },
     {
       "id": "auto-0c32966772b1",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:48:40+00:00",
+      "occurred_at": "2027-01-02T11:58:49+00:00",
       "title_he": "גורם ישראלי: \"המבצע לחיסול מוג'תבא הצליח\". באיראן טוענים מנגד: הוא שרד",
       "summary_he": "דובר צה\"ל אמר בהצהרתו כי יותר מ-200 מטוסי קרב השלימו מהלומה על אתרי שיגור הטילים ומערכות ההגנה האווירית באיראן, ואישר כי ישראל ניסתה לחסל את מוג'תבא חמינאי: \"תוצאות התקיפה בבדיקה\". על הנשק הכימי: \"לא איום ממשי על אזרחי ישראל\". על חיזבאללה: \"אם יעשה טעות - ישלם\"",
       "event_type": "assassination",
@@ -659,6 +577,278 @@
       ]
     },
     {
+      "id": "auto-dad62c8db265",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T11:56:54+00:00",
+      "title_he": "The IAEA said Iran’s Isfahan nuclear complex was “subjected to aerial and missile attacks,” citing Iranian authorities. “No increase in off-site radiation levels has been reported,",
+      "summary_he": "The IAEA said Iran’s Isfahan nuclear complex was “subjected to aerial and missile attacks,” citing Iranian authorities. “No increase in off-site radiation levels has been reported,” the agency added.",
+      "event_type": "launch",
+      "weapon_type": "unknown",
+      "theater": "iran",
+      "location_name": "אספהאן",
+      "impact_lat": 32.6546,
+      "impact_lng": 51.668,
+      "geo_precision": "city",
+      "origin_name": "חיל האוויר הישראלי (ממערב)",
+      "origin_lat": 31.85,
+      "origin_lng": 34.8,
+      "verification_tier": "single_source",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "Clash Report",
+          "source_url": "https://t.me/ClashReport/112723",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "The IAEA said Iran’s Isfahan nuclear complex was “subjected to aerial and missile attacks,” citing Iranian authorities. “No increase in off-site radiation levels has been reported,",
+          "published_at": "2027-01-02T11:56:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "auto-a2b9c9466b6e",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T11:55:36+00:00",
+      "title_he": "ویدیوهای منتشر شده در سانه‌های اجتماعی، وضعیت پتروشیمی شازند اراک پس از حمله هوایی روز شنبه را نشان می‌دهد.",
+      "summary_he": "ویدیوهای منتشر شده در سانه‌های اجتماعی، وضعیت پتروشیمی شازند اراک پس از حمله هوایی روز شنبه را نشان می‌دهد.",
+      "event_type": "strike_iran",
+      "weapon_type": "unknown",
+      "theater": "iran",
+      "location_name": "אראכ",
+      "impact_lat": 34.0954,
+      "impact_lng": 49.7013,
+      "geo_precision": "city",
+      "origin_name": "חיל האוויר הישראלי (ממערב)",
+      "origin_lat": 31.85,
+      "origin_lng": 34.8,
+      "verification_tier": "single_source",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "Iran International TG",
+          "source_url": "https://t.me/IranintlTV/374210",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "ویدیوهای منتشر شده در سانه‌های اجتماعی، وضعیت پتروشیمی شازند اراک پس از حمله هوایی روز شنبه را نشان می‌دهد.",
+          "published_at": "2027-01-02T10:02:12+00:00"
+        },
+        {
+          "source_name": "Iran International TG",
+          "source_url": "https://t.me/IranintlTV/374223",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "در پی حمله به مجتمع پتروشیمی شازند در اراک، ویدیوی ارسالی به ایران اینترنشنال نشان میدهد دود غلیظی از محل این تاسیسات به هوا برخاست.",
+          "published_at": "2027-01-02T11:55:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "auto-aba829d2f570",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T11:53:05+00:00",
+      "title_he": "🚨 ירי רקטות וטילים (2/1/2027) 13:36 אזור שרון בית הלוי, בית יצחק - שער חפר, הדר עם, המרכז האקדמי רופין, כפר ידידיה, כפר מונש ( דקה וחצי ) היכנסו למרחב המוגן",
+      "summary_he": "🚨 ירי רקטות וטילים (2/1/2027) 13:36 אזור שרון בית הלוי, בית יצחק - שער חפר, הדר עם, המרכז האקדמי רופין, כפר ידידיה, כפר מונש ( דקה וחצי ) היכנסו למרחב המוגן",
+      "event_type": "alert",
+      "weapon_type": "rocket",
+      "theater": "israel",
+      "location_name": "נתניה",
+      "impact_lat": 32.3215,
+      "impact_lng": 34.8532,
+      "geo_precision": "city",
+      "origin_name": null,
+      "origin_lat": null,
+      "origin_lng": null,
+      "verification_tier": "confirmed",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36523",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:36 אזור שרון בית הלוי, בית יצחק - שער חפר, הדר עם, המרכז האקדמי רופין, כפר ידידיה, כפר מונש ( דקה וחצי ) היכנסו למרחב המוגן",
+          "published_at": "2027-01-02T11:36:28+00:00"
+        },
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36524",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:37 אזור דן בית עלמין מורשה, פתח תקווה ( דקה וחצי ) אזור שרון גני עם, הוד השרון, כפר מל''ל, כפר סבא, מרכז אזורי דרום השרון, נווה ימין, נווה ירק ( דק",
+          "published_at": "2027-01-02T11:37:51+00:00"
+        },
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36525",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:37 אזור דן בני ברק, גבעת שמואל, תל אביב - עבר הירקון ( דקה וחצי ) היכנסו למרחב המוגן",
+          "published_at": "2027-01-02T11:37:53+00:00"
+        },
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36526",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:37 אזור דן רמת גן - מערב ( דקה וחצי ) אזור שרון אלישמע ( דקה וחצי ) היכנסו למרחב המוגן",
+          "published_at": "2027-01-02T11:37:55+00:00"
+        },
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36527",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:37 אזור דן אור יהודה, אזור, בת ים, גבעת השלושה, גבעתיים, גני תקווה, גת רימון, הרצליה - מערב, הרצליה - מרכז וגליל ים, חולון, יהוד מונוסון, כפר סירקי",
+          "published_at": "2027-01-02T11:37:58+00:00"
+        },
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36530",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "⚠️ מבזק (2/1/2027) 13:45 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+          "published_at": "2027-01-02T11:45:22+00:00"
+        },
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36535",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:51 אזור דן אור יהודה, אזור, בית עלמין מורשה, בני ברק, בת ים, גבעת השלושה, גבעת שמואל, גבעתיים, גני תקווה, גת רימון, הרצליה - מערב, הרצליה - מרכז וג",
+          "published_at": "2027-01-02T11:51:52+00:00"
+        },
+        {
+          "source_name": "חדשות 12 (מבזקים)",
+          "source_url": "https://t.me/N12LIVE/222992",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "מבזקן 12: אזעקות באזור המרכז @N12LIVE",
+          "published_at": "2027-01-02T11:53:05+00:00"
+        },
+        {
+          "source_name": "ידיעות אחרונות (מבזקים)",
+          "source_url": "https://t.me/yediotnews25/141307",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "אזעקות נשמעות באזור המרכז",
+          "published_at": "2027-01-02T11:52:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "auto-f65b8e5ac086",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T11:50:35+00:00",
+      "title_he": "🚨 ירי רקטות וטילים (2/1/2027) 13:38 אזור השפלה אזור תעשייה נשר - רמלה, אחיסמך, אירוס, באר יעקב, בית חנן, בית חשמונאי, בית עוזיאל, גזר, גיבתון, גינתון, גן שורק, גן שלמה, גני הדר, גנ",
+      "summary_he": "🚨 ירי רקטות וטילים (2/1/2027) 13:38 אזור השפלה אזור תעשייה נשר - רמלה, אחיסמך, אירוס, באר יעקב, בית חנן, בית חשמונאי, בית עוזיאל, גזר, גיבתון, גינתון, גן שורק, גן שלמה, גני הדר, גני יוחנן, זיתן, חולדה, יד רמב''ם, יסודות, יציץ, ישרש, כפר ביל''ו, כפר בן נון, כפר נוער בן שמן, כפר שמואל, כרמי יוסף, לוד, מזכרת בתיה, מצליח, ",
+      "event_type": "alert",
+      "weapon_type": "rocket",
+      "theater": "israel",
+      "location_name": "רחובות",
+      "impact_lat": 31.8928,
+      "impact_lng": 34.8113,
+      "geo_precision": "city",
+      "origin_name": null,
+      "origin_lat": null,
+      "origin_lng": null,
+      "verification_tier": "confirmed",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36528",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:38 אזור השפלה אזור תעשייה נשר - רמלה, אחיסמך, אירוס, באר יעקב, בית חנן, בית חשמונאי, בית עוזיאל, גזר, גיבתון, גינתון, גן שורק, גן שלמה, גני הדר, גנ",
+          "published_at": "2027-01-02T11:38:37+00:00"
+        },
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36529",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "🚨 ירי רקטות וטילים (2/1/2027) 13:38 אזור השפלה גאליה ( דקה ) אזור לכיש אביגדור, אורות, אזור תעשייה באר טוביה, אזור תעשייה עד הלום, אזור תעשייה תימורים, אחווה, אל עזי, אמונים, אשדוד",
+          "published_at": "2027-01-02T11:38:39+00:00"
+        },
+        {
+          "source_name": "חדשות 12 (מבזקים)",
+          "source_url": "https://t.me/N12LIVE/222983",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "מבזקן 12: אזעקות צפויות בשומרון, דן, ירקון, השפלה, שרון, בקעה @N12LIVE",
+          "published_at": "2027-01-02T11:29:19+00:00"
+        },
+        {
+          "source_name": "חדשות 12 (מבזקים)",
+          "source_url": "https://t.me/N12LIVE/222989",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "מבזקן 12: בדקות הקרובות צפויות אזעקות באזורים דן, ירקון, השפלה, שומרון, שרון @N12LIVE",
+          "published_at": "2027-01-02T11:47:15+00:00"
+        },
+        {
+          "source_name": "חדשות 12 (מבזקים)",
+          "source_url": "https://t.me/N12LIVE/222991",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "מבזקן 12: אזעקות צפויות גם באזור לכיש @N12LIVE",
+          "published_at": "2027-01-02T11:50:35+00:00"
+        },
+        {
+          "source_name": "ידיעות אחרונות (מבזקים)",
+          "source_url": "https://t.me/yediotnews25/141292",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "זוהו שיגורים מאיראן למרכז הארץ, השפלה והשומרון: פורסמו התראות מוקדמות",
+          "published_at": "2027-01-02T11:28:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "auto-69c270e02011",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T11:48:50+00:00",
+      "title_he": "⚠️ מבזק (2/1/2027) 13:48 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+      "summary_he": "⚠️ מבזק (2/1/2027) 13:48 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו עד לקבלת הנחיה מפורשת. אזור לכיש יבנה, כפר הנגיד, פלמחים",
+      "event_type": "alert",
+      "weapon_type": "unknown",
+      "theater": "israel",
+      "location_name": "פלמחים",
+      "impact_lat": 31.9306,
+      "impact_lng": 34.7003,
+      "geo_precision": "exact",
+      "origin_name": null,
+      "origin_lat": null,
+      "origin_lng": null,
+      "verification_tier": "confirmed",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "פיקוד העורף (התרעות חיות)",
+          "source_url": "https://t.me/PikudHaOref_all/36533",
+          "platform": "sensor",
+          "lang": "he",
+          "headline": "⚠️ מבזק (2/1/2027) 13:48 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+          "published_at": "2027-01-02T11:48:50+00:00"
+        }
+      ]
+    },
+    {
       "id": "auto-fdf9f4ac6282",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T11:47:40+00:00",
@@ -691,50 +881,34 @@
       ]
     },
     {
-      "id": "auto-1cff4feb6827",
+      "id": "auto-c5743b9c5bcf",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:45:58+00:00",
-      "title_he": "Live - US drops ‘mother of all bombs’, Iran threatens ports and undersea cables - Iran International",
-      "summary_he": "Live - US drops ‘mother of all bombs’, Iran threatens ports and undersea cables Iran International",
+      "occurred_at": "2027-01-02T11:46:32+00:00",
+      "title_he": "Iran war disrupts oil and gas shipments on both sides of Hormuz",
+      "summary_he": "Qatar ordered oil and gas carriers out of two major ports, Iraq suspended crude loading at an offshore platform and shipowners canceled sailings on Saturday as renewed US-Israeli strikes on Iran put the region’s energy exports at risk.",
       "event_type": "launch",
       "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "איראן",
-      "impact_lat": 33.5,
-      "impact_lng": 52.0,
-      "geo_precision": "region",
-      "origin_name": "כוחות ארה\"ב (ים ערבי / המפרץ)",
-      "origin_lat": 24.5,
-      "origin_lng": 60.0,
-      "verification_tier": "confirmed",
+      "theater": "gulf",
+      "location_name": "דוחה / אל-עודייד (קטאר)",
+      "impact_lat": 25.2854,
+      "impact_lng": 51.531,
+      "geo_precision": "city",
+      "origin_name": null,
+      "origin_lat": null,
+      "origin_lng": null,
+      "verification_tier": "single_source",
       "killed": 0,
       "wounded": 0,
       "casualty_nationalities": [],
       "is_featured": false,
       "sources": [
         {
-          "source_name": "Google News (Gulf)",
-          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ2NBSEhYQ0l2NzQxZmZsTUo5TXFIVVdxMWxaV2pTb1NVWnNocGZTTlB2SDhGNlh6S3JhRHNocVY1NUNtZXB6WVN5ODQ3eTJDeFpxMUhuY281UVBiOHc?oc=5",
+          "source_name": "Iran International",
+          "source_url": "https://www.iranintl.com/en/202701021584",
           "platform": "news_regional",
           "lang": "en",
-          "headline": "Live - US drops ‘mother of all bombs’, Iran threatens ports and undersea cables - Iran International",
-          "published_at": "2027-01-02T11:18:12+00:00"
-        },
-        {
-          "source_name": "דובר צה\"ל (טלגרם)",
-          "source_url": "https://t.me/idfofficial/19728",
-          "platform": "official",
-          "lang": "he",
-          "headline": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a preca",
-          "published_at": "2027-01-02T11:28:14+00:00"
-        },
-        {
-          "source_name": "דובר צה\"ל (טלגרם)",
-          "source_url": "https://t.me/idfofficial/19729",
-          "platform": "official",
-          "lang": "he",
-          "headline": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a preca",
-          "published_at": "2027-01-02T11:45:58+00:00"
+          "headline": "Iran war disrupts oil and gas shipments on both sides of Hormuz",
+          "published_at": "2027-01-02T11:46:32+00:00"
         }
       ]
     },
@@ -845,7 +1019,7 @@
     {
       "id": "auto-3d46a11a96ab",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:27:48+00:00",
+      "occurred_at": "2027-01-02T11:28:48+00:00",
       "title_he": "שגרירות רוסיה בטהרן מגיבה לתקיפות: \"פעולה בלתי מוצדקת ובלתי חוקית\"",
       "summary_he": "שגרירות רוסיה בטהרן מגיבה לתקיפות: \"פעולה בלתי מוצדקת ובלתי חוקית\"",
       "event_type": "strike_iran",
@@ -905,12 +1079,12 @@
           "published_at": "2027-01-02T09:59:31+00:00"
         },
         {
-          "source_name": "Clash Report",
-          "source_url": "https://t.me/ClashReport/112704",
-          "platform": "telegram",
+          "source_name": "Google News (Gulf)",
+          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT0FueTBZSHJkRmkzOTNXQ1BYRDVhck1PNzJWRU93OGFEWFhNWnlheF9jS3RIVmIwYy1pYnJJR0ZVeDFyUnNEQl9LTGo4RnpHRW1wWEliVDVZR2xnMzk3OW1PYVJ3WnlWQXA3Y0hnTko0WFVrMnVwbm5VbmQ4MTlCMUNNWkdyUnhpcXAtQXBNMA?oc=5",
+          "platform": "news_regional",
           "lang": "en",
-          "headline": "NEW: Iran decided to target ports, oil terminals and undersea internet infrastructure if attacks against the country continue, a senior Iranian official told Reuters. The official ",
-          "published_at": "2027-01-02T10:28:14+00:00"
+          "headline": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes - DW.com",
+          "published_at": "2027-01-02T11:28:48+00:00"
         }
       ]
     },
@@ -985,6 +1159,14 @@
           "published_at": "2027-01-02T11:08:43+00:00"
         },
         {
+          "source_name": "Jerusalem Post",
+          "source_url": "https://www.jpost.com/middle-east/iran-news/article-920108",
+          "platform": "news_il",
+          "lang": "en",
+          "headline": "Israel strikes Iran's Natanz nuclear facility, IAEA confirms attacks on Isfahan and Fordow",
+          "published_at": "2027-01-02T11:16:35+00:00"
+        },
+        {
           "source_name": "דובר צה\"ל (טלגרם)",
           "source_url": "https://t.me/idfofficial/19724",
           "platform": "official",
@@ -999,14 +1181,6 @@
           "lang": "he",
           "headline": "IDF: Initial: The IDF is now conducting an extensive strike targeting the largest uranium enrichment facility in Iran in the area of Natanz. Since the facility was severely damaged",
           "published_at": "2027-01-02T11:06:43+00:00"
-        },
-        {
-          "source_name": "ידיעות אחרונות (מבזקים)",
-          "source_url": "https://t.me/yediotnews25/141289",
-          "platform": "telegram",
-          "lang": "he",
-          "headline": "סיכום 12 השעות הראשונות למלחמה: \"ברית עולם\" | 02.01.2027 מתקפת פתיחה אמריקאית־ישראלית באיראן: הלילה פתחו ישראל וארצות הברית במבצע משותף נגד איראן, שכלל תקיפות נרחבות על מערך הטילים",
-          "published_at": "2027-01-02T11:15:17+00:00"
         },
         {
           "source_name": "Mannie Fabian (ToI)",
@@ -1075,46 +1249,6 @@
       ]
     },
     {
-      "id": "auto-b7854b731793",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T11:21:27+00:00",
-      "title_he": "סבא\"א: גם מתחם הגרעין באיספהאן הותקף",
-      "summary_he": "הסוכנות הבינלאומית לאנרגיה אטומית (סבא\"א) הודיעה היום (שבת) כי איראן עדכנה אותה שגם מתחם הגרעין באיספהאן הותקף הבוקר מהאוויר ובאמצעות טילים. לפי הרשויות באיראן, לא דווח על עלייה ברמות הקרינה מחוץ למתחם.",
-      "event_type": "launch",
-      "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "אספהאן",
-      "impact_lat": 32.6546,
-      "impact_lng": 51.668,
-      "geo_precision": "city",
-      "origin_name": "חיל האוויר הישראלי (ממערב)",
-      "origin_lat": 31.85,
-      "origin_lng": 34.8,
-      "verification_tier": "corroborated",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "וואלה חדשות",
-          "source_url": "https://www.walla.co.il/news/breaking-news/383969134",
-          "platform": "news_il",
-          "lang": "he",
-          "headline": "סבא\"א: גם מתחם הגרעין באיספהאן הותקף",
-          "published_at": "2027-01-02T11:13:18+00:00"
-        },
-        {
-          "source_name": "ידיעות אחרונות (מבזקים)",
-          "source_url": "https://t.me/yediotnews25/141290",
-          "platform": "telegram",
-          "lang": "he",
-          "headline": "באיראן מדווחים על תקיפת מתקני הגרעין באיספהאן",
-          "published_at": "2027-01-02T11:21:27+00:00"
-        }
-      ]
-    },
-    {
       "id": "auto-1cff4feb6827",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T11:15:10+00:00",
@@ -1143,6 +1277,38 @@
           "lang": "he",
           "headline": "מפלגת בל\"ד תוקפת את ממשלת אייזנקוט על רקע חידוש הלחימה באיראן ורואה בה שותפה ישירה בייזום המלחמה הודעת בל\"ד : טראמפ ואייזנקוט מהמרים על גורל עמי האזור ודוחפים אותם למלחמה כוללת בל\"",
           "published_at": "2027-01-02T11:15:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "auto-b7854b731793",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T11:13:18+00:00",
+      "title_he": "סבא\"א: גם מתחם הגרעין באיספהאן הותקף",
+      "summary_he": "הסוכנות הבינלאומית לאנרגיה אטומית (סבא\"א) הודיעה היום (שבת) כי איראן עדכנה אותה שגם מתחם הגרעין באיספהאן הותקף הבוקר מהאוויר ובאמצעות טילים. לפי הרשויות באיראן, לא דווח על עלייה ברמות הקרינה מחוץ למתחם.",
+      "event_type": "launch",
+      "weapon_type": "unknown",
+      "theater": "iran",
+      "location_name": "אספהאן",
+      "impact_lat": 32.6546,
+      "impact_lng": 51.668,
+      "geo_precision": "city",
+      "origin_name": "חיל האוויר הישראלי (ממערב)",
+      "origin_lat": 31.85,
+      "origin_lng": 34.8,
+      "verification_tier": "single_source",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "וואלה חדשות",
+          "source_url": "https://www.walla.co.il/news/breaking-news/383969134",
+          "platform": "news_il",
+          "lang": "he",
+          "headline": "סבא\"א: גם מתחם הגרעין באיספהאן הותקף",
+          "published_at": "2027-01-02T11:13:18+00:00"
         }
       ]
     },
@@ -1253,7 +1419,7 @@
     {
       "id": "auto-81ba6feca751",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T10:45:11+00:00",
+      "occurred_at": "2027-01-02T10:46:41+00:00",
       "title_he": "Iran warns of expanding war as Gulf nations face missile and drone attacks - Ynetnews",
       "summary_he": "Iran warns of expanding war as Gulf nations face missile and drone attacks Ynetnews",
       "event_type": "launch",
@@ -1266,7 +1432,7 @@
       "origin_name": "חיל האוויר הישראלי (ממערב)",
       "origin_lat": 31.85,
       "origin_lng": 34.8,
-      "verification_tier": "single_source",
+      "verification_tier": "corroborated",
       "killed": 0,
       "wounded": 0,
       "casualty_nationalities": [],
@@ -1279,6 +1445,14 @@
           "lang": "en",
           "headline": "Iran warns of expanding war as Gulf nations face missile and drone attacks - Ynetnews",
           "published_at": "2027-01-02T10:45:11+00:00"
+        },
+        {
+          "source_name": "Google News (AR)",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUWxYYnEzWWVDa3R0bHlsOWFWMW1QR0tSc2ZyVWdmZFVQdGx5eFpKWGNjSUw1ckprWWtvYUNWSm0tNFhkZE1nY0VJUlVmZWdFeVRlTzZaTGpkS3RhTVF5cUUwQXc4QmpXMzZ5VG5BY0V5SFhJVGlDQlcxdlljTjFmYzRhbGZnYUpaZm04SmdtbWdDWmZ1ZTJKU2s3bTZocWVTRFY4Z2pXUnUwQmNqTTdfYVBzZmIxUWdDYUFUbmQyaGhIcm04a2w5czBRLXlZRmk1QVpNSHNmU3lra0F4bmJYLUxJb1o3dW4xekRjelZQVGVNaGlBN3ZtUmVINS1zVEtHczZ0bFJuQmxDTWxDcFNBcFVTaW1qQ0RPaTZvM29ma1R1SHlHdjRLN0VSRUVEdng1WFoxcS1NdG9aWGlFSkkzN3c5cw?oc=5",
+          "platform": "news_regional",
+          "lang": "ar",
+          "headline": "هجوم أمريكي إسرائيلي واسع على إيران ورد صاروخي يطال إسرائيل ودولا عربية - Anadolu Ajansı",
+          "published_at": "2027-01-02T10:46:41+00:00"
         }
       ]
     },
@@ -1379,38 +1553,6 @@
       ]
     },
     {
-      "id": "auto-52f9f8e0c3e4",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T10:29:21+00:00",
-      "title_he": "📸 Three of Iran's top security and nuclear figures are dead. Tehran confirms Jalili, Bagheri Kani and Daneshjoo were killed overnight.",
-      "summary_he": "📸 Three of Iran's top security and nuclear figures are dead. Tehran confirms Jalili, Bagheri Kani and Daneshjoo were killed overnight.",
-      "event_type": "launch",
-      "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "טהראן",
-      "impact_lat": 35.6892,
-      "impact_lng": 51.389,
-      "geo_precision": "city",
-      "origin_name": "חיל האוויר הישראלי (ממערב)",
-      "origin_lat": 31.85,
-      "origin_lng": 34.8,
-      "verification_tier": "single_source",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "Clash Report",
-          "source_url": "https://t.me/ClashReport/112705",
-          "platform": "telegram",
-          "lang": "en",
-          "headline": "📸 Three of Iran's top security and nuclear figures are dead. Tehran confirms Jalili, Bagheri Kani and Daneshjoo were killed overnight.",
-          "published_at": "2027-01-02T10:29:21+00:00"
-        }
-      ]
-    },
-    {
       "id": "auto-32ad69eaeb90",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T10:13:24+00:00",
@@ -1479,38 +1621,6 @@
           "lang": "en",
           "headline": "افی دفرین، سخنگوی ارتش اسرائیل، در نشستی خبری در تل‌آویو اعلام کرد مجتبی خامنه‌ای، رهبر جمهوری اسلامی، در جریان حملات مشترک آمریکا و اسرائیل در مشهد هدف قرار گرفته است و هدف از این",
           "published_at": "2027-01-02T10:13:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "auto-24f0000bbcc3",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T10:11:04+00:00",
-      "title_he": "EU's von der Leyen: Iran must never posses a nuclear weapon. READ MORE",
-      "summary_he": "EU's von der Leyen: Iran must never posses a nuclear weapon. READ MORE",
-      "event_type": "launch",
-      "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "איראן",
-      "impact_lat": 33.5,
-      "impact_lng": 52.0,
-      "geo_precision": "region",
-      "origin_name": "חיל האוויר הישראלי (ממערב)",
-      "origin_lat": 31.85,
-      "origin_lng": 34.8,
-      "verification_tier": "single_source",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "Clash Report",
-          "source_url": "https://t.me/ClashReport/112702",
-          "platform": "telegram",
-          "lang": "en",
-          "headline": "EU's von der Leyen: Iran must never posses a nuclear weapon. READ MORE",
-          "published_at": "2027-01-02T10:11:04+00:00"
         }
       ]
     },
@@ -1622,7 +1732,7 @@
           "platform": "news_intl",
           "lang": "en",
           "headline": "U.S. and Israel launch major strikes against Iran - Axios",
-          "published_at": "2027-01-02T06:52:59+00:00"
+          "published_at": "2027-01-02T06:00:48+00:00"
         },
         {
           "source_name": "Google News (EN)",
@@ -1758,10 +1868,10 @@
       "id": "auto-78a645ab0d2f",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T09:07:48+00:00",
-      "title_he": "Fire breaks out in US Embassy in Riyadh following Iranian strike - report",
+      "title_he": "Fire breaks out in US Embassy in Riyadh following Iranian drone strike",
       "summary_he": "According to the report, a person in the area said he heard three explosions and then saw smoke coming from the area of the embassy.",
       "event_type": "launch",
-      "weapon_type": "unknown",
+      "weapon_type": "uav",
       "theater": "gulf",
       "location_name": "ריאד / ערב הסעודית",
       "impact_lat": 24.7136,
@@ -1781,7 +1891,7 @@
           "source_url": "https://www.jpost.com/middle-east/article-920103",
           "platform": "news_il",
           "lang": "en",
-          "headline": "Fire breaks out in US Embassy in Riyadh following Iranian strike - report",
+          "headline": "Fire breaks out in US Embassy in Riyadh following Iranian drone strike",
           "published_at": "2027-01-02T09:07:48+00:00"
         }
       ]
@@ -2608,21 +2718,21 @@
       ]
     },
     {
-      "id": "auto-21545ae22768",
+      "id": "auto-1860bfe87324",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T05:55:13+00:00",
-      "title_he": "هجوم أمريكي إسرائيلي واسع على إيران ورد صاروخي يطال إسرائيل ودولا عربية - Anadolu Ajansı",
-      "summary_he": "هجوم أمريكي إسرائيلي واسع على إيران ورد صاروخي يطال إسرائيل ودولا عربية Anadolu Ajansı",
+      "occurred_at": "2027-01-02T05:59:55+00:00",
+      "title_he": "السعودية تعترض وتدمر 5 صواريخ باليستية إيرانية - Sharjah24",
+      "summary_he": "السعودية تعترض وتدمر 5 صواريخ باليستية إيرانية Sharjah24",
       "event_type": "launch",
       "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "איראן",
-      "impact_lat": 33.5,
-      "impact_lng": 52.0,
+      "theater": "gulf",
+      "location_name": "ריאד / ערב הסעודית",
+      "impact_lat": 24.7136,
+      "impact_lng": 46.6753,
       "geo_precision": "region",
-      "origin_name": "חיל האוויר הישראלי (ממערב)",
-      "origin_lat": 31.85,
-      "origin_lng": 34.8,
+      "origin_name": null,
+      "origin_lat": null,
+      "origin_lng": null,
       "verification_tier": "single_source",
       "killed": 0,
       "wounded": 0,
@@ -2631,11 +2741,11 @@
       "sources": [
         {
           "source_name": "Google News (AR)",
-          "source_url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUWxYYnEzWWVDa3R0bHlsOWFWMW1QR0tSc2ZyVWdmZFVQdGx5eFpKWGNjSUw1ckprWWtvYUNWSm0tNFhkZE1nY0VJUlVmZWdFeVRlTzZaTGpkS3RhTVF5cUUwQXc4QmpXMzZ5VG5BY0V5SFhJVGlDQlcxdlljTjFmYzRhbGZnYUpaZm04SmdtbWdDWmZ1ZTJKU2s3bTZocWVTRFY4Z2pXUnUwQmNqTTdfYVBzZmIxUWdDYUFUbmQyaGhIcm04a2w5czBRLXlZRmk1QVpNSHNmU3lra0F4bmJYLUxJb1o3dW4xekRjelZQVGVNaGlBN3ZtUmVINS1zVEtHczZ0bFJuQmxDTWxDcFNBcFVTaW1qQ0RPaTZvM29ma1R1SHlHdjRLN0VSRUVEdng1WFoxcS1NdG9aWGlFSkkzN3c5cw?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vU2x1YmxfZ2dWdS1id3VCZU03OW9icVJXWFlUSXc4N2lpNUNsTzdrdDFZMGRhQWlKeGZDRm15b1AxalF5YWZrSS1oVGhYd3l5RE9oMFhiWmdVdw?oc=5",
           "platform": "news_regional",
           "lang": "ar",
-          "headline": "هجوم أمريكي إسرائيلي واسع على إيران ورد صاروخي يطال إسرائيل ودولا عربية - Anadolu Ajansı",
-          "published_at": "2027-01-02T05:55:13+00:00"
+          "headline": "السعودية تعترض وتدمر 5 صواريخ باليستية إيرانية - Sharjah24",
+          "published_at": "2027-01-02T05:59:55+00:00"
         }
       ]
     },
@@ -3170,18 +3280,18 @@
       ]
     },
     {
-      "id": "auto-f930a649393c",
+      "id": "auto-51319d037fe4",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T03:03:33+00:00",
-      "title_he": "IDF: Initial footage of the strike in Iran: The Israeli Air Force is currently continuing additional waves of strikes in Iran, during which hundreds of military targets in western ",
-      "summary_he": "IDF: Initial footage of the strike in Iran: The Israeli Air Force is currently continuing additional waves of strikes in Iran, during which hundreds of military targets in western and central Iran were struck, including launch sites, weapons storage facilities and air defense systems belonging to the Iranian terror reg",
+      "title_he": "צה\"ל: התחלנו בתקיפה נרחבת באתר העשרת האורניום בנתנז - אתר החדשות דבר - אתר החדשות דבר",
+      "summary_he": "צה\"ל: התחלנו בתקיפה נרחבת באתר העשרת האורניום בנתנז - אתר החדשות דבר אתר החדשות דבר",
       "event_type": "strike_iran",
       "weapon_type": "unknown",
       "theater": "iran",
-      "location_name": "מרכז איראן",
-      "impact_lat": 33.8,
-      "impact_lng": 51.4,
-      "geo_precision": "region",
+      "location_name": "נתנז",
+      "impact_lat": 33.7244,
+      "impact_lng": 51.7272,
+      "geo_precision": "exact",
       "origin_name": "חיל האוויר הישראלי (ממערב)",
       "origin_lat": 31.85,
       "origin_lng": 34.8,
@@ -3191,6 +3301,14 @@
       "casualty_nationalities": [],
       "is_featured": false,
       "sources": [
+        {
+          "source_name": "Google News (עברית)",
+          "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHRFU2ZFJXV2FoVG1fRnhIRVBYT3JkUWVva1RHcUdWMVhtd0phR3hRT0swNlJpbXVESlVCY3YzSFJLb3ZrdG1z?oc=5",
+          "platform": "news_il",
+          "lang": "he",
+          "headline": "צה\"ל: התחלנו בתקיפה נרחבת באתר העשרת האורניום בנתנז - אתר החדשות דבר - אתר החדשות דבר",
+          "published_at": "2027-01-01T23:18:00+00:00"
+        },
         {
           "source_name": "דובר צה\"ל (טלגרם)",
           "source_url": "https://t.me/idfofficial/19713",
@@ -3245,8 +3363,8 @@
       "id": "ta27-006-iran-barrages-telaviv",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T02:48:00Z",
-      "title_he": "15+ גלי שיגור ועשרות טילים בליסטיים מאיראן לעבר כל חלקי ישראל (מעל 9 שעות)",
-      "summary_he": "לאורך כל הלילה והבוקר (מ-01:20 ועד אחרי 10:00) זוהו 15+ גלי שיגור רצופים ועשרות טילים בליסטיים לעבר גוש דן, חיפה, ירושלים, הצפון והדרום. מערכות ההגנה יירטו טילים רבים; מד\"א טיפל ב-108 פצועים קל בדרך לממ\"ד (67 פונו).",
+      "title_he": "מטחי טילים בליסטיים רצופים מאיראן לעבר כלל ישראל (18+ מטחים מהלילה)",
+      "summary_he": "לאורך הלילה והבוקר (מ-01:20 ונמשך אל תוך הצהריים) זיהה דובר צה\"ל 18+ מטחים רצופים של טילים בליסטיים מאיראן לעבר גוש דן (21+ התרעות בת\"א ב-8 שעות), חיפה, ירושלים, הצפון והדרום. מערכות ההגנה יירטו את רוב הטילים; מד\"א טיפל ב-108 פצועים קל בדרך לממ\"ד (67 פונו).",
       "event_type": "intercept",
       "weapon_type": "ballistic",
       "theater": "israel",
@@ -3566,6 +3684,46 @@
       ]
     },
     {
+      "id": "auto-729dec4a06a4",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T01:09:11+00:00",
+      "title_he": "Eisenkot confirms joint US-Israeli operation targeting Iran’s nuclear, military capabilities",
+      "summary_he": "Eisenkot said the operation, dubbed Operation True Alliance, came after he and US President Donald Trump concluded that diplomatic efforts to reach peace with Tehran had been “fully exhausted.”",
+      "event_type": "launch",
+      "weapon_type": "unknown",
+      "theater": "iran",
+      "location_name": "טהראן",
+      "impact_lat": 35.6892,
+      "impact_lng": 51.389,
+      "geo_precision": "city",
+      "origin_name": "כוחות ארה\"ב (ים ערבי / המפרץ)",
+      "origin_lat": 24.5,
+      "origin_lng": 60.0,
+      "verification_tier": "corroborated",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "Jerusalem Post",
+          "source_url": "https://www.jpost.com/israel-news/defense-news/article-920076",
+          "platform": "news_il",
+          "lang": "en",
+          "headline": "Eisenkot confirms joint US-Israeli operation targeting Iran’s nuclear, military capabilities",
+          "published_at": "2027-01-02T00:56:54+00:00"
+        },
+        {
+          "source_name": "Google News (EN)",
+          "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1CaU1LYXBycGdpQnNYREZtVGNNQ1h3cXRyN1ZIR3BIbTU0eVM3LUNsclNKdFlVS1o2V1NveUtPdFlIQQ?oc=5",
+          "platform": "news_intl",
+          "lang": "en",
+          "headline": "US, Israel Launch Major Attack on Iran; Tehran Fires Missiles at Israel - الحرة",
+          "published_at": "2027-01-02T01:09:11+00:00"
+        }
+      ]
+    },
+    {
       "id": "auto-9b27707f5119",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T01:07:44+00:00",
@@ -3634,38 +3792,6 @@
           "lang": "en",
           "headline": "Iran conflict spreads as UAE, Jordan report missile threats and Iraq attacks - Middle East Online",
           "published_at": "2027-01-02T01:02:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "auto-729dec4a06a4",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T00:56:54+00:00",
-      "title_he": "Eisenkot confirms joint US-Israeli operation targeting Iran’s nuclear, military capabilities",
-      "summary_he": "Eisenkot said the operation, dubbed Operation True Alliance, came after he and US President Donald Trump concluded that diplomatic efforts to reach peace with Tehran had been “fully exhausted.”",
-      "event_type": "launch",
-      "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "טהראן",
-      "impact_lat": 35.6892,
-      "impact_lng": 51.389,
-      "geo_precision": "city",
-      "origin_name": "כוחות ארה\"ב (ים ערבי / המפרץ)",
-      "origin_lat": 24.5,
-      "origin_lng": 60.0,
-      "verification_tier": "single_source",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "Jerusalem Post",
-          "source_url": "https://www.jpost.com/israel-news/defense-news/article-920076",
-          "platform": "news_il",
-          "lang": "en",
-          "headline": "Eisenkot confirms joint US-Israeli operation targeting Iran’s nuclear, military capabilities",
-          "published_at": "2027-01-02T00:56:54+00:00"
         }
       ]
     },
@@ -3798,9 +3924,73 @@
       ]
     },
     {
+      "id": "auto-1ea66ffdbf60",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-01T23:26:39+00:00",
+      "title_he": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel - The Times of Israel",
+      "summary_he": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel The Times of Israel",
+      "event_type": "alert",
+      "weapon_type": "ballistic",
+      "theater": "israel",
+      "location_name": "מרכז ישראל",
+      "impact_lat": 32.05,
+      "impact_lng": 34.85,
+      "geo_precision": "region",
+      "origin_name": "מערב איראן (כרמאנשאה / חמאדן)",
+      "origin_lat": 34.3142,
+      "origin_lng": 47.065,
+      "verification_tier": "single_source",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "Google News (EN)",
+          "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWnMtbFRhb0JEV1JwS0NYcW9qMnFRSHl2d3ZlSHNpQkx1Z2oySk8ybjdzMWFqNUFZOW9zUklxTlRFR1Zhd2NSZ2FxeUtPMkE3TkJxM1laX0cxeHhsamZiN2NpQXJ6MVVESHZRdm1zNVBrV2lfRTZJcHZqcWZ4NGV5akpabW9aZTJObTJGbWQ5LXVYZ3BESEExbHc5Mm5XY3pubnQwTGQxbjdLa05IYWpHcmRjY3ZRY1ZPUThTQ2ZRbkJjLTdEWXE3eEFlckFYbDFxTjFj?oc=5",
+          "platform": "news_intl",
+          "lang": "en",
+          "headline": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel - The Times of Israel",
+          "published_at": "2027-01-01T23:26:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "auto-c0def7137049",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-01T23:18:29+00:00",
+      "title_he": "صواريخ إيران تتوالى على إسرائيل وصفارات الإنذار تدوي - قناة الغد",
+      "summary_he": "صواريخ إيران تتوالى على إسرائيل وصفارات الإنذار تدوي قناة الغد",
+      "event_type": "launch",
+      "weapon_type": "unknown",
+      "theater": "iran",
+      "location_name": "איראן",
+      "impact_lat": 33.5,
+      "impact_lng": 52.0,
+      "geo_precision": "region",
+      "origin_name": "חיל האוויר הישראלי (ממערב)",
+      "origin_lat": 31.85,
+      "origin_lng": 34.8,
+      "verification_tier": "single_source",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": false,
+      "sources": [
+        {
+          "source_name": "Google News (AR)",
+          "source_url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPSVBzV2pFU0xIY05LX2Z3QWJySEZZNkpJY1huY3FWMU93TkhvME1pMUEwMzBOajV6V2FoQmtjbXBPbjc0MTZfVC1WanpZT3U3TUpXWC1UZ1RaSHhvZFJxWmhIU3AwQ01OVko0ZV9SMFFscENOS3hLT1NaQVNNd0Z0QjM4LVQ5RGh5M2FHT19vNXduX2VCSHVmZjZaUUNpMUdhbnhGc3V3R3ZSSHk4QjEyX0Q4NE4tdHN4U0RZeXpKMjMtRjBVLV9yV0ZwSUdNYnVZSUFtb3hpcm9hUWx2U1pYXzdVRFB0RUV4TGJnOE9iM2VIUmdlc1k3NWxKNURWNW5HUjRGRHZvSjRwX0dmZlZTRExRMjVreWhwUThoRUdwS2FoYXlXTEUya2JDdGlVb2kyMEpKRGxkVHRhQ3A5Z0xoRzZ2ZVY2aTVBckh2eHRjWGlhcGdaLW5GajJHcF8xWDJJZmFGNHc2dTkzX25lWElrMElfVEplN21ITTZEUlBEZzlkNFpyYzhUUF9qdjc5bXJITGdSSTlEU1FsQlNVVjU1eHh4NGl1bW1xZ0xWaXNEZncxLXFwbzdOY2NuSVk?oc=5",
+          "platform": "news_regional",
+          "lang": "ar",
+          "headline": "صواريخ إيران تتوالى على إسرائيل وصفارات الإنذار تدوي - قناة الغد",
+          "published_at": "2027-01-01T23:18:29+00:00"
+        }
+      ]
+    },
+    {
       "id": "auto-15c82d070c09",
       "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-01T23:48:46+00:00",
+      "occurred_at": "2027-01-01T23:16:01+00:00",
       "title_he": "פחות ממלחמה רחבה, יותר ממבצע נקודתי: הספירה לאחור - וההמתנה להחלטת טראמפ",
       "summary_he": "שעון החול התהפך, אבל בישראל מודים: \"לא יודעים מה יחליט טראמפ\". המערכה עשויה להימשך ימים ואף מעבר, משך הזמן תלוי בתגובת איראן ובגמישות שייתן הקונגרס החדש. בין האפשרויות: תקיפה בהר המכוש. זהו שינוי הגישה בישראל",
       "event_type": "strike_iran",
@@ -3842,94 +4032,6 @@
           "lang": "en",
           "headline": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated' - PBS",
           "published_at": "2027-01-01T23:16:01+00:00"
-        },
-        {
-          "source_name": "Google News (Gulf)",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zNTZwVzh2VUNCSjVmNm5tRFVUYzRXM2Z0a1Y4bVgwRlpSc19oZGtmd0MtcDZ0QnJmQVJRSUN4VjlRZUJlUDR3SEdBSzF3NmwxeTAxVThGbDA3ZVhPYjBTekVyZ3hZVmIzYU5XYWNScV9tVFVQ?oc=5",
-          "platform": "news_regional",
-          "lang": "en",
-          "headline": "The U.S. and Israel have launched new strikes against Iran - NPR",
-          "published_at": "2027-01-01T23:48:46+00:00"
-        }
-      ]
-    },
-    {
-      "id": "auto-1ea66ffdbf60",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-01T23:26:39+00:00",
-      "title_he": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel - The Times of Israel",
-      "summary_he": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel The Times of Israel",
-      "event_type": "alert",
-      "weapon_type": "ballistic",
-      "theater": "israel",
-      "location_name": "מרכז ישראל",
-      "impact_lat": 32.05,
-      "impact_lng": 34.85,
-      "geo_precision": "region",
-      "origin_name": "מערב איראן (כרמאנשאה / חמאדן)",
-      "origin_lat": 34.3142,
-      "origin_lng": 47.065,
-      "verification_tier": "single_source",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "Google News (EN)",
-          "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWnMtbFRhb0JEV1JwS0NYcW9qMnFRSHl2d3ZlSHNpQkx1Z2oySk8ybjdzMWFqNUFZOW9zUklxTlRFR1Zhd2NSZ2FxeUtPMkE3TkJxM1laX0cxeHhsamZiN2NpQXJ6MVVESHZRdm1zNVBrV2lfRTZJcHZqcWZ4NGV5akpabW9aZTJObTJGbWQ5LXVYZ3BESEExbHc5Mm5XY3pubnQwTGQxbjdLa05IYWpHcmRjY3ZRY1ZPUThTQ2ZRbkJjLTdEWXE3eEFlckFYbDFxTjFj?oc=5",
-          "platform": "news_intl",
-          "lang": "en",
-          "headline": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel - The Times of Israel",
-          "published_at": "2027-01-01T23:26:39+00:00"
-        },
-        {
-          "source_name": "Google News (EN)",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGhTWTBvbVJVeThhMFl6RnpBR2xVMDRrTkJwbGN6RHdHcXFXRzVSMnVPNGlLeGdnX20tVkVLc2NSb2t4RE9oTjlhREtHbEhkY1RsTnp4LVpyc0hwa3BzUGNvakZXampXV1lYNzU0eGpTYk1rSTBkZzVyZDI3OVkxemJmNW04Q1N1S0dLbFZzNy1zdHVMcWp5Z0pRajFxS0haV1N5Q1ItSQ?oc=5",
-          "platform": "news_intl",
-          "lang": "en",
-          "headline": "Sirens sound in central Israel amid Iranian missile attack - The Times of Israel",
-          "published_at": "2027-01-01T23:26:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "auto-222f09bbdb4f",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-01T23:18:29+00:00",
-      "title_he": "ישראל וארה\"ב תקפו באיראן; אזעקות ברחבי הארץ - אתר החדשות דבר - אתר החדשות דבר",
-      "summary_he": "ישראל וארה\"ב תקפו באיראן; אזעקות ברחבי הארץ - אתר החדשות דבר אתר החדשות דבר",
-      "event_type": "alert",
-      "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "איראן",
-      "impact_lat": 33.5,
-      "impact_lng": 52.0,
-      "geo_precision": "region",
-      "origin_name": "כוחות ארה\"ב (ים ערבי / המפרץ)",
-      "origin_lat": 24.5,
-      "origin_lng": 60.0,
-      "verification_tier": "corroborated",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "Google News (עברית)",
-          "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHRFU2ZFJXV2FoVG1fRnhIRVBYT3JkUWVva1RHcUdWMVhtd0phR3hRT0swNlJpbXVESlVCY3YzSFJLb3ZrdG1z?oc=5",
-          "platform": "news_il",
-          "lang": "he",
-          "headline": "ישראל וארה\"ב תקפו באיראן; אזעקות ברחבי הארץ - אתר החדשות דבר - אתר החדשות דבר",
-          "published_at": "2027-01-01T23:18:00+00:00"
-        },
-        {
-          "source_name": "Google News (AR)",
-          "source_url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPSVBzV2pFU0xIY05LX2Z3QWJySEZZNkpJY1huY3FWMU93TkhvME1pMUEwMzBOajV6V2FoQmtjbXBPbjc0MTZfVC1WanpZT3U3TUpXWC1UZ1RaSHhvZFJxWmhIU3AwQ01OVko0ZV9SMFFscENOS3hLT1NaQVNNd0Z0QjM4LVQ5RGh5M2FHT19vNXduX2VCSHVmZjZaUUNpMUdhbnhGc3V3R3ZSSHk4QjEyX0Q4NE4tdHN4U0RZeXpKMjMtRjBVLV9yV0ZwSUdNYnVZSUFtb3hpcm9hUWx2U1pYXzdVRFB0RUV4TGJnOE9iM2VIUmdlc1k3NWxKNURWNW5HUjRGRHZvSjRwX0dmZlZTRExRMjVreWhwUThoRUdwS2FoYXlXTEUya2JDdGlVb2kyMEpKRGxkVHRhQ3A5Z0xoRzZ2ZVY2aTVBckh2eHRjWGlhcGdaLW5GajJHcF8xWDJJZmFGNHc2dTkzX25lWElrMElfVEplN21ITTZEUlBEZzlkNFpyYzhUUF9qdjc5bXJITGdSSTlEU1FsQlNVVjU1eHh4NGl1bW1xZ0xWaXNEZncxLXFwbzdOY2NuSVk?oc=5",
-          "platform": "news_regional",
-          "lang": "ar",
-          "headline": "صواريخ إيران تتوالى على إسرائيل وصفارات الإنذار تدوي - قناة الغد",
-          "published_at": "2027-01-01T23:18:29+00:00"
         }
       ]
     },
@@ -4238,46 +4340,6 @@
           "lang": "en",
           "headline": "What’s in a name? Iran’s tug of war over what to call its children",
           "published_at": "2026-12-31T16:12:54+00:00"
-        },
-        {
-          "source_name": "Iran International",
-          "source_url": "https://www.iranintl.com/en/202612315202",
-          "platform": "news_regional",
-          "lang": "en",
-          "headline": "Pezeshkian says oil sales halted, rial falls past 3 million to dollar",
-          "published_at": "2026-12-31T12:20:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "auto-ae230c40b577",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2026-12-31T14:31:00+00:00",
-      "title_he": "مع عودة خيار ضرب إيران.. إسرائيل تستعد لسيناريو الصواريخ - سكاي نيوز عربية",
-      "summary_he": "مع عودة خيار ضرب إيران.. إسرائيل تستعد لسيناريو الصواريخ سكاي نيوز عربية",
-      "event_type": "launch",
-      "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "איראן",
-      "impact_lat": 33.5,
-      "impact_lng": 52.0,
-      "geo_precision": "region",
-      "origin_name": "חיל האוויר הישראלי (ממערב)",
-      "origin_lat": 31.85,
-      "origin_lng": 34.8,
-      "verification_tier": "single_source",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "Google News (AR)",
-          "source_url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPdWxoQ0VFdTRCWlFNSnIzWVJmN0lrek5ydjRZbmRJYm1pdDc2NFRWeTNieUNkT2RMazE5amN4NlRNTTdwSVhJdUFMMEMzMkc5eTVRSmFkQ25iTDBnOUlZdUotWVY0NDJ6c19aNWhKUGU3TzY1bC1ZeWZBdzVpRENwOG9NTkdSakhyYm5PQnplU2RZZkNRNVp0UDJXeDdXYVpPZGZySWIxV1p3cmQyWlVVYktWR1VTZ0d4aG00SUZMWlhhWk95b0RCcWxvWVdJLWxGWGFPNHZhTGx2amwwNzZoUFh4Slh6MkI2OXZhbE1Pam1sbngxZnBFS1h5ZzZpd2xrUDFSN2ZpOUttRXNuRjA0LWJLU2U5YmVZZHRSNkRVM25HQ3dKdkhYRFVhdWxZN3RjMUhDellwWmU0LWJkX285WVl5UV9fY3dRekNjQUlzekt1UVNwLTYyMnVnOUgtUXdqeWlLWGJSOHlmWDVXZWQwTG5TOUVySDZIRUJDcWJVNmRJcVV3OHRIQkVtT0ZoaDFvNzBMM1R6LXloVzF2VGlMV1llXzJNcXBrNVVlNU9aTzc3bE4tUjFfRFhKWEVkWVNr0gHGA0FVX3lxTFBnWlQtV0NoaFM4WFBmdzcwTUxHYkRTZTQ0S2haZnhfb1EtNWZEUUN4Z0pQNUgwTm9IN3hMcWdRRXRxVzRGQ2E4bFVHU1dfbVl5eGZpRXVPVDZKMXBnR2ppQkswMDZiWnNiYUNGdWVhN2VRYzQybUNNZjZvTWpyTmJBSV9tbThCbVB4SUloNmdaVm9IWElPc3BFdzJST01RU2ZRYWFEeTVzZGExSzNXbnRUUnFJZzdLVk5Cdy1oREdKb19VZWY0NHU5MGNDRW1FRmVHWi1JQm52SGRVLTIweVRvUlNuWU8wTDBDNDNteVlaTExpazlWdF9NakNFS1AxNGJEMWhsajBabThmRDVUQ2xWZXE5M0drQzlIWXRyRkV6MGNVZDlxM1psVzdaTlAzZEJpSlEtQ2d3MGlGaEE3Y0ZrSlB5WnVyUk03cmx0Z0ptcjE5ODVjY3RFS3EzdzFLUk5nSnRydDFxV2o1Uk45SFhTZ3JrUEVQTm1tM25vcXY4eWNkdEVNNVgya1BOemVrV0ItMDMxZVhWUUZsMFpXeTJwNUpsN01WYzgxVjVyaFBtakJDQm5CRlJPVnJnWlF4YVBOVUZaY3c?oc=5",
-          "platform": "news_regional",
-          "lang": "ar",
-          "headline": "مع عودة خيار ضرب إيران.. إسرائيل تستعد لسيناريو الصواريخ - سكاي نيوز عربية",
-          "published_at": "2026-12-31T14:31:00+00:00"
         }
       ]
     },
@@ -5251,6 +5313,188 @@
   ],
   "osint_feed": [
     {
+      "id": "feed-dcadeef9db13",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "ידיעות אחרונות (מבזקים)",
+      "source_handle": "@yediotnews25",
+      "title": "פעילי מיליציות פרו-איראניות חוסלו בתקיפות ברחבי עיראק פעילים של מיליציית \"חשד א-שאעבי\" חוסלו היום (שבת) בתקיפות במחוזות עיראק, בהם פעילים של חטיבה 19, הידועה גם כמיליציית \"אנסאר אל",
+      "excerpt": "פעילי מיליציות פרו-איראניות חוסלו בתקיפות ברחבי עיראק פעילים של מיליציית \"חשד א-שאעבי\" חוסלו היום (שבת) בתקיפות במחוזות עיראק, בהם פעילים של חטיבה 19, הידועה גם כמיליציית \"אנסאר אללה אל-אופיאא\". \"אנסאר אללה אל-אופיאא\" היא מיליציה שיעית הנתמכת איראנית וחלק מ\"התנגדות האסלאמית בעיראק\". ארה\"ב הכריזה עליה ארגון טרור ב-2024,",
+      "url": "https://t.me/yediotnews25/141310",
+      "lang": "he",
+      "theater": "iraq",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T12:03:12+00:00"
+    },
+    {
+      "id": "feed-180c72115df5",
+      "campaign_id": "true_alliance_2027",
+      "platform": "official",
+      "source_name": "דובר צה\"ל (טלגרם)",
+      "source_handle": "@idfofficial",
+      "title": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a preca",
+      "excerpt": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they ",
+      "url": "https://t.me/idfofficial/19730",
+      "lang": "he",
+      "theater": "iran",
+      "verification_tier": "confirmed",
+      "published_at": "2027-01-02T12:02:42+00:00"
+    },
+    {
+      "id": "feed-70871fe764e0",
+      "campaign_id": "true_alliance_2027",
+      "platform": "sensor",
+      "source_name": "פיקוד העורף (התרעות חיות)",
+      "source_handle": "@PikudHaOref_all",
+      "title": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+      "excerpt": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו עד לקבלת הנחיה מפורשת. אזור שומרון אביתר, אבני חפץ, אזור תעשייה בראון, אזור תעשייה שחק, איתמר, אלון מורה, גבעת פורת יוסף, דורות עילית, הר ב",
+      "url": "https://t.me/PikudHaOref_all/36542",
+      "lang": "he",
+      "theater": "israel",
+      "verification_tier": "confirmed",
+      "published_at": "2027-01-02T12:02:16+00:00"
+    },
+    {
+      "id": "feed-4c004dd364d1",
+      "campaign_id": "true_alliance_2027",
+      "platform": "sensor",
+      "source_name": "פיקוד העורף (התרעות חיות)",
+      "source_handle": "@PikudHaOref_all",
+      "title": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+      "excerpt": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו עד לקבלת הנחיה מפורשת. אזור שומרון אזור תעשייה אריאל, אזור תעשייה ברקן, אזור תעשייה שער בנימין, אחיה, אעירה השחר, אריאל, אש קודש, בית אל, ב",
+      "url": "https://t.me/PikudHaOref_all/36541",
+      "lang": "he",
+      "theater": "israel",
+      "verification_tier": "confirmed",
+      "published_at": "2027-01-02T12:02:15+00:00"
+    },
+    {
+      "id": "feed-f69de9b50c06",
+      "campaign_id": "true_alliance_2027",
+      "platform": "sensor",
+      "source_name": "פיקוד העורף (התרעות חיות)",
+      "source_handle": "@PikudHaOref_all",
+      "title": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו",
+      "excerpt": "⚠️ מבזק (2/1/2027) 14:02 התקרבו למרחב מוגן בדקות הקרובות צפויות להתקבל התרעות באזורך. עליך לשפר את מיקומך למיגון המיטבי בקרבתך. במקרה של קבלת התרעה, יש להיכנס למרחב המוגן ולשהות בו עד לקבלת הנחיה מפורשת. אזור דן אור יהודה, אזור, בית עלמין מורשה, בני ברק, בת ים, גבעת השלושה, גבעת שמואל, גבעתיים, גני תקווה, גת רימון, הרצ",
+      "url": "https://t.me/PikudHaOref_all/36540",
+      "lang": "he",
+      "theater": "israel",
+      "verification_tier": "confirmed",
+      "published_at": "2027-01-02T12:02:13+00:00"
+    },
+    {
+      "id": "feed-69be7ed00503",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "חדשות 12 (מבזקים)",
+      "source_handle": "@N12LIVE",
+      "title": "מבזקן 12: מד\"א על האזעקות בשלב זה לא התקבלו קריאות במוקד 101 של מד\"א כלל, למעט אנשים שנחבלו בדרכם למרחב המוגן @N12LIVE",
+      "excerpt": "מבזקן 12: מד\"א על האזעקות בשלב זה לא התקבלו קריאות במוקד 101 של מד\"א כלל, למעט אנשים שנחבלו בדרכם למרחב המוגן @N12LIVE",
+      "url": "https://t.me/N12LIVE/222995",
+      "lang": "he",
+      "theater": "regional",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T12:00:35+00:00"
+    },
+    {
+      "id": "feed-a149424e2973",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_il",
+      "source_name": "מעריב",
+      "source_handle": null,
+      "title": "עיראק: 28 בני אדם נהרגו ו-120 נפצעו מתקיפות איראניות ב-10 מחוזות",
+      "excerpt": "",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404920",
+      "lang": "he",
+      "theater": "iraq",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:59:37+00:00"
+    },
+    {
+      "id": "feed-06fcfd709ec9",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Clash Report",
+      "source_handle": "@clashreport",
+      "title": "French President Macron: Iran must immediately agree to enter negotiations to address the threats posed by its nuclear program and its dangerous activities in the region and among ",
+      "excerpt": "French President Macron: Iran must immediately agree to enter negotiations to address the threats posed by its nuclear program and its dangerous activities in the region and among its international partners.",
+      "url": "https://t.me/ClashReport/112724",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:59:17+00:00"
+    },
+    {
+      "id": "feed-c619545bf968",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_intl",
+      "source_name": "BBC Middle East",
+      "source_handle": null,
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "excerpt": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:58:49+00:00"
+    },
+    {
+      "id": "feed-43fd35f76a3f",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_il",
+      "source_name": "וואלה חדשות",
+      "source_handle": null,
+      "title": "הממשלה אישרה: עד 50 מיליון שקל לסיוע לתושבים שבתיהם נפגעו במלחמה",
+      "excerpt": "הממשלה אישרה לפני זמן קצר (שבת) פה אחד הקצאת תקציב של עד 50 מיליון שקל לסיוע לתושבים שבתיהם נפגעו במבצע \"ברית אמת\" ואינם ראויים למגורים. במסגרת ההחלטה, הרשויות המקומיות יקבלו 1,500 שקל עבור כל תושב שנפגע לצורך מתן מענה מיידי, ו-500 שקל נוספים יועברו ישירות לכל תושב. הסיוע יינתן נוסף על הפיצויים מכוח חוק מס רכוש וקרן הפ",
+      "url": "https://www.walla.co.il/news/breaking-news/383969139",
+      "lang": "he",
+      "theater": "regional",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:57:02+00:00"
+    },
+    {
+      "id": "feed-35c418e62cd8",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Clash Report",
+      "source_handle": "@clashreport",
+      "title": "The IAEA said Iran’s Isfahan nuclear complex was “subjected to aerial and missile attacks,” citing Iranian authorities. “No increase in off-site radiation levels has been reported,",
+      "excerpt": "The IAEA said Iran’s Isfahan nuclear complex was “subjected to aerial and missile attacks,” citing Iranian authorities. “No increase in off-site radiation levels has been reported,” the agency added.",
+      "url": "https://t.me/ClashReport/112723",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:56:54+00:00"
+    },
+    {
+      "id": "feed-91e172ea07bb",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Clash Report",
+      "source_handle": "@clashreport",
+      "title": "Iran’s National Petrochemical Company says U.S.-Israeli strikes have hit petrochemical facilities in Abadan and Mahshahr, with firefighters working to contain the resulting fires. ",
+      "excerpt": "Iran’s National Petrochemical Company says U.S.-Israeli strikes have hit petrochemical facilities in Abadan and Mahshahr, with firefighters working to contain the resulting fires. The Shazand petrochemical complex was also struck earlier today, the company said. READ MORE",
+      "url": "https://t.me/ClashReport/112722",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:56:30+00:00"
+    },
+    {
+      "id": "feed-d690d2543fde",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "חדשות 12 (מבזקים)",
+      "source_handle": "@N12LIVE",
+      "title": "ספיר ליפקין: במשמרות המהפכה מאיימים: \"ארה\"ב פתחה את הדלת לתקיפת תשתיות זיקוק הנפט והתעשייה הפטרוכימית - התגובה בדרך\" @N12LIVE",
+      "excerpt": "ספיר ליפקין: במשמרות המהפכה מאיימים: \"ארה\"ב פתחה את הדלת לתקיפת תשתיות זיקוק הנפט והתעשייה הפטרוכימית - התגובה בדרך\" @N12LIVE",
+      "url": "https://t.me/N12LIVE/222994",
+      "lang": "he",
+      "theater": "regional",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:56:28+00:00"
+    },
+    {
       "id": "feed-0f17e1422a2d",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -5363,6 +5607,20 @@
       "published_at": "2027-01-02T11:48:50+00:00"
     },
     {
+      "id": "feed-29ea6fdc60f1",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_intl",
+      "source_name": "Google News (EN)",
+      "source_handle": null,
+      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes - Al Jazeera",
+      "excerpt": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGlVaExWaWw0TXRhYmM0bGJuaFpDNkc0TmJtVXM3cTQ2YVlSSE9Qemt1d0p3NXZHWHV6YWRzeXlNcnFjOFhNVDRZSHp2cVUtMFB1cmtnd3l3X19pX0psekJCUFdDWERjZGVBMzA5ZkNtWndYRF8wOS1HN0JYaDNyaWJlUGdtNUdLSEZfNXkyTXhiRzhBTE1XU0JOQk5mRDJxSktyUXl6bTdtREpPY3ZUemNFdnlHd9IBuwFBVV95cUxObXNoRXhPSWxaQ21HOEk0RWd3THlQX01fdm0zLW5iVzVpbDBYQmZFMUhJZFUzckhLaHZqc1gtSlFxbDhPbWFaeTVvTWo4SjVXMGFLZWtFMnBIMENPZzdHcVYzMEtMRVJsVE92ZHZGOXhubEIxeHBCYl9PbGhRNVFsYkppUXZPT3VrNmNqRERsWVpYVnNyaUtDT2hzQTlUTXRhSEUyZGxaUTg3V1NoUUxvYWJkVEsxS1hIaTBN?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:48:45+00:00"
+    },
+    {
       "id": "feed-729eac8bc8fe",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -5417,6 +5675,20 @@
       "theater": "israel",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T11:47:15+00:00"
+    },
+    {
+      "id": "feed-ff74214022c2",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Iran International",
+      "source_handle": null,
+      "title": "Iran war disrupts oil and gas shipments on both sides of Hormuz",
+      "excerpt": "Qatar ordered oil and gas carriers out of two major ports, Iraq suspended crude loading at an offshore platform and shipowners canceled sailings on Saturday as renewed US-Israeli strikes on Iran put the region’s energy exports at risk.",
+      "url": "https://www.iranintl.com/en/202701021584",
+      "lang": "en",
+      "theater": "gulf",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:46:32+00:00"
     },
     {
       "id": "feed-9f000fcfda1f",
@@ -5601,6 +5873,20 @@
       "published_at": "2027-01-02T11:39:37+00:00"
     },
     {
+      "id": "feed-7933c008361f",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (Gulf)",
+      "source_handle": null,
+      "title": "The U.S. and Israel have launched new strikes against Iran - NPR",
+      "excerpt": "The U.S. and Israel have launched new strikes against Iran NPR",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zNTZwVzh2VUNCSjVmNm5tRFVUYzRXM2Z0a1Y4bVgwRlpSc19oZGtmd0MtcDZ0QnJmQVJRSUN4VjlRZUJlUDR3SEdBSzF3NmwxeTAxVThGbDA3ZVhPYjBTekVyZ3hZVmIzYU5XYWNScV9tVFVQ?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:39:19+00:00"
+    },
+    {
       "id": "feed-18a1a3284950",
       "campaign_id": "true_alliance_2027",
       "platform": "news_intl",
@@ -5727,20 +6013,6 @@
       "published_at": "2027-01-02T11:36:28+00:00"
     },
     {
-      "id": "feed-0488178dcd7d",
-      "campaign_id": "true_alliance_2027",
-      "platform": "sensor",
-      "source_name": "פיקוד העורף (התרעות חיות)",
-      "source_handle": "@PikudHaOref_all",
-      "title": "🚨 ירי רקטות וטילים (2/1/2027) 13:36 אזור שרון אודים, אזור תעשייה כפר יונה, בארותיים, בורגתה, בחן, בת חפר, גאולים, גן יאשיה, גנות הדר, זמר, חניאל, יד חנה, ינוב, כפר יונה, כפר נטר, מ",
-      "excerpt": "🚨 ירי רקטות וטילים (2/1/2027) 13:36 אזור שרון אודים, אזור תעשייה כפר יונה, בארותיים, בורגתה, בחן, בת חפר, גאולים, גן יאשיה, גנות הדר, זמר, חניאל, יד חנה, ינוב, כפר יונה, כפר נטר, מכון וינגייט, נורדיה, נתניה - מזרח, נתניה - מערב, עולש, פרדסיה, צור משה, תנובות ( דקה וחצי ) היכנסו למרחב המוגן",
-      "url": "https://t.me/PikudHaOref_all/36522",
-      "lang": "he",
-      "theater": "israel",
-      "verification_tier": "confirmed",
-      "published_at": "2027-01-02T11:36:19+00:00"
-    },
-    {
       "id": "feed-3fcbd5da35d4",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -5767,34 +6039,6 @@
       "theater": "gulf",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T11:34:45+00:00"
-    },
-    {
-      "id": "feed-51a87a4c0bf4",
-      "campaign_id": "true_alliance_2027",
-      "platform": "sensor",
-      "source_name": "פיקוד העורף (התרעות חיות)",
-      "source_handle": "@PikudHaOref_all",
-      "title": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור השפלה בית עובד, בן שמן, נס ציונה, נצר סרני, עיינות ( דקה וחצי ) היכנסו למרחב המוגן",
-      "excerpt": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור השפלה בית עובד, בן שמן, נס ציונה, נצר סרני, עיינות ( דקה וחצי ) היכנסו למרחב המוגן",
-      "url": "https://t.me/PikudHaOref_all/36521",
-      "lang": "he",
-      "theater": "israel",
-      "verification_tier": "confirmed",
-      "published_at": "2027-01-02T11:33:56+00:00"
-    },
-    {
-      "id": "feed-5518f13a710d",
-      "campaign_id": "true_alliance_2027",
-      "platform": "sensor",
-      "source_name": "פיקוד העורף (התרעות חיות)",
-      "source_handle": "@PikudHaOref_all",
-      "title": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור שרון אבן יהודה, בית יהושע, בני דרור, געש, יעבץ, יעף, יקום, ניצני עוז, עין ורד, עין שריד, פורת, קדימה צורן, קלנסווה, שער אפרים, תל יצחק, תל ",
-      "excerpt": "🚨 ירי רקטות וטילים (2/1/2027) 13:33 אזור שרון אבן יהודה, בית יהושע, בני דרור, געש, יעבץ, יעף, יקום, ניצני עוז, עין ורד, עין שריד, פורת, קדימה צורן, קלנסווה, שער אפרים, תל יצחק, תל מונד ( דקה וחצי ) היכנסו למרחב המוגן",
-      "url": "https://t.me/PikudHaOref_all/36520",
-      "lang": "he",
-      "theater": "israel",
-      "verification_tier": "confirmed",
-      "published_at": "2027-01-02T11:33:46+00:00"
     },
     {
       "id": "feed-35fdb64914a8",
@@ -5851,6 +6095,20 @@
       "theater": "israel",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T11:29:19+00:00"
+    },
+    {
+      "id": "feed-dffcddc382dc",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (Gulf)",
+      "source_handle": null,
+      "title": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes - DW.com",
+      "excerpt": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes DW.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT0FueTBZSHJkRmkzOTNXQ1BYRDVhck1PNzJWRU93OGFEWFhNWnlheF9jS3RIVmIwYy1pYnJJR0ZVeDFyUnNEQl9LTGo4RnpHRW1wWEliVDVZR2xnMzk3OW1PYVJ3WnlWQXA3Y0hnTko0WFVrMnVwbm5VbmQ4MTlCMUNNWkdyUnhpcXAtQXBNMA?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:28:48+00:00"
     },
     {
       "id": "feed-0c898368b9b7",
@@ -5993,20 +6251,6 @@
       "published_at": "2027-01-02T11:25:08+00:00"
     },
     {
-      "id": "feed-43416d279e81",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "ידיעות אחרונות (מבזקים)",
-      "source_handle": "@yediotnews25",
-      "title": "משרד הבריאות האיראני מוסר רשמית כי 97 בני אדם נהרגו כתוצאה מהתקיפות של ארה\"ב וישראל מאז פרצה הלחימה",
-      "excerpt": "משרד הבריאות האיראני מוסר רשמית כי 97 בני אדם נהרגו כתוצאה מהתקיפות של ארה\"ב וישראל מאז פרצה הלחימה",
-      "url": "https://t.me/yediotnews25/141291",
-      "lang": "he",
-      "theater": "regional",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T11:24:23+00:00"
-    },
-    {
       "id": "feed-1650b4485735",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -6019,20 +6263,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T11:22:05+00:00"
-    },
-    {
-      "id": "feed-5e0f6e9e8478",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "ידיעות אחרונות (מבזקים)",
-      "source_handle": "@yediotnews25",
-      "title": "באיראן מדווחים על תקיפת מתקני הגרעין באיספהאן",
-      "excerpt": "באיראן מדווחים על תקיפת מתקני הגרעין באיספהאן",
-      "url": "https://t.me/yediotnews25/141290",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T11:21:27+00:00"
     },
     {
       "id": "feed-1d952bebf64c",
@@ -6049,6 +6279,20 @@
       "published_at": "2027-01-02T11:18:12+00:00"
     },
     {
+      "id": "feed-a47f07790de8",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_il",
+      "source_name": "Jerusalem Post",
+      "source_handle": null,
+      "title": "Israel strikes Iran's Natanz nuclear facility, IAEA confirms attacks on Isfahan and Fordow",
+      "excerpt": "The IDF said Iran had been working to rebuild its uranium enrichment capabilities in Natanz after the facility was severely damaged in a previous operation.",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-920108",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T11:16:35+00:00"
+    },
+    {
       "id": "feed-e7c68ba54e6f",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -6061,20 +6305,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T11:16:35+00:00"
-    },
-    {
-      "id": "feed-10964f22456a",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "ידיעות אחרונות (מבזקים)",
-      "source_handle": "@yediotnews25",
-      "title": "סיכום 12 השעות הראשונות למלחמה: \"ברית עולם\" | 02.01.2027 מתקפת פתיחה אמריקאית־ישראלית באיראן: הלילה פתחו ישראל וארצות הברית במבצע משותף נגד איראן, שכלל תקיפות נרחבות על מערך הטילים",
-      "excerpt": "סיכום 12 השעות הראשונות למלחמה: \"ברית עולם\" | 02.01.2027 מתקפת פתיחה אמריקאית־ישראלית באיראן: הלילה פתחו ישראל וארצות הברית במבצע משותף נגד איראן, שכלל תקיפות נרחבות על מערך הטילים הבליסטיים, מערכות ההגנה האווירית ויעדים של משטר האייתוללות. בצהריים הודיע צה\"ל כי הוא תוקף את אתר העשרת האורניום הגדול במרחב נתנז, שלפי צה\"",
-      "url": "https://t.me/yediotnews25/141289",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T11:15:17+00:00"
     },
     {
       "id": "feed-92b8f40eedd1",
@@ -6315,20 +6545,6 @@
       "published_at": "2027-01-02T11:01:22+00:00"
     },
     {
-      "id": "feed-2af0611af5a2",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "חדשות 12 (מבזקים)",
-      "source_handle": "@N12LIVE",
-      "title": "אסף רוזנצוייג: באיראן מדווחים על תקיפה במפעל הפטרוכימי ובית הזיקוק בעיר אבאדאן בדרום-מערב המדינה @N12LIVE",
-      "excerpt": "אסף רוזנצוייג: באיראן מדווחים על תקיפה במפעל הפטרוכימי ובית הזיקוק בעיר אבאדאן בדרום-מערב המדינה @N12LIVE",
-      "url": "https://t.me/N12LIVE/222973",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T11:00:34+00:00"
-    },
-    {
       "id": "feed-2a9116cd1a63",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -6411,6 +6627,20 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T10:47:23+00:00"
+    },
+    {
+      "id": "feed-a35f6926f307",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (AR)",
+      "source_handle": null,
+      "title": "هجوم أمريكي إسرائيلي واسع على إيران ورد صاروخي يطال إسرائيل ودولا عربية - Anadolu Ajansı",
+      "excerpt": "هجوم أمريكي إسرائيلي واسع على إيران ورد صاروخي يطال إسرائيل ودولا عربية Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUWxYYnEzWWVDa3R0bHlsOWFWMW1QR0tSc2ZyVWdmZFVQdGx5eFpKWGNjSUw1ckprWWtvYUNWSm0tNFhkZE1nY0VJUlVmZWdFeVRlTzZaTGpkS3RhTVF5cUUwQXc4QmpXMzZ5VG5BY0V5SFhJVGlDQlcxdlljTjFmYzRhbGZnYUpaZm04SmdtbWdDWmZ1ZTJKU2s3bTZocWVTRFY4Z2pXUnUwQmNqTTdfYVBzZmIxUWdDYUFUbmQyaGhIcm04a2w5czBRLXlZRmk1QVpNSHNmU3lra0F4bmJYLUxJb1o3dW4xekRjelZQVGVNaGlBN3ZtUmVINS1zVEtHczZ0bFJuQmxDTWxDcFNBcFVTaW1qQ0RPaTZvM29ma1R1SHlHdjRLN0VSRUVEdng1WFoxcS1NdG9aWGlFSkkzN3c5cw?oc=5",
+      "lang": "ar",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T10:46:41+00:00"
     },
     {
       "id": "feed-843c69b040da",
@@ -6539,34 +6769,6 @@
       "published_at": "2027-01-02T10:29:30+00:00"
     },
     {
-      "id": "feed-82b6f70004f1",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "Clash Report",
-      "source_handle": "@clashreport",
-      "title": "📸 Three of Iran's top security and nuclear figures are dead. Tehran confirms Jalili, Bagheri Kani and Daneshjoo were killed overnight.",
-      "excerpt": "📸 Three of Iran's top security and nuclear figures are dead. Tehran confirms Jalili, Bagheri Kani and Daneshjoo were killed overnight.",
-      "url": "https://t.me/ClashReport/112705",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T10:29:21+00:00"
-    },
-    {
-      "id": "feed-7af1440a33cc",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "Clash Report",
-      "source_handle": "@clashreport",
-      "title": "NEW: Iran decided to target ports, oil terminals and undersea internet infrastructure if attacks against the country continue, a senior Iranian official told Reuters. The official ",
-      "excerpt": "NEW: Iran decided to target ports, oil terminals and undersea internet infrastructure if attacks against the country continue, a senior Iranian official told Reuters. The official said Tehran would also strike other regional facilities and intensify its attacks on vessels. READ MORE",
-      "url": "https://t.me/ClashReport/112704",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T10:28:14+00:00"
-    },
-    {
       "id": "feed-59530bc75b95",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -6693,20 +6895,6 @@
       "published_at": "2027-01-02T10:11:14+00:00"
     },
     {
-      "id": "feed-d801f4fa1e49",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "Clash Report",
-      "source_handle": "@clashreport",
-      "title": "EU's von der Leyen: Iran must never posses a nuclear weapon. READ MORE",
-      "excerpt": "EU's von der Leyen: Iran must never posses a nuclear weapon. READ MORE",
-      "url": "https://t.me/ClashReport/112702",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T10:11:04+00:00"
-    },
-    {
       "id": "feed-09f8101a8f3e",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
@@ -6817,20 +7005,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T09:59:31+00:00"
-    },
-    {
-      "id": "feed-c619545bf968",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "BBC Middle East",
-      "source_handle": null,
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "excerpt": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T09:57:02+00:00"
     },
     {
       "id": "feed-96ff998a861e",
@@ -7062,7 +7236,7 @@
       "platform": "news_il",
       "source_name": "Jerusalem Post",
       "source_handle": null,
-      "title": "Fire breaks out in US Embassy in Riyadh following Iranian strike - report",
+      "title": "Fire breaks out in US Embassy in Riyadh following Iranian drone strike",
       "excerpt": "According to the report, a person in the area said he heard three explosions and then saw smoke coming from the area of the embassy.",
       "url": "https://www.jpost.com/middle-east/article-920103",
       "lang": "en",
@@ -7097,20 +7271,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T08:54:22+00:00"
-    },
-    {
-      "id": "feed-29ea6fdc60f1",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "Google News (EN)",
-      "source_handle": null,
-      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes - Al Jazeera",
-      "excerpt": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGlVaExWaWw0TXRhYmM0bGJuaFpDNkc0TmJtVXM3cTQ2YVlSSE9Qemt1d0p3NXZHWHV6YWRzeXlNcnFjOFhNVDRZSHp2cVUtMFB1cmtnd3l3X19pX0psekJCUFdDWERjZGVBMzA5ZkNtWndYRF8wOS1HN0JYaDNyaWJlUGdtNUdLSEZfNXkyTXhiRzhBTE1XU0JOQk5mRDJxSktyUXl6bTdtREpPY3ZUemNFdnlHd9IBuwFBVV95cUxObXNoRXhPSWxaQ21HOEk0RWd3THlQX01fdm0zLW5iVzVpbDBYQmZFMUhJZFUzckhLaHZqc1gtSlFxbDhPbWFaeTVvTWo4SjVXMGFLZWtFMnBIMENPZzdHcVYzMEtMRVJsVE92ZHZGOXhubEIxeHBCYl9PbGhRNVFsYkppUXZPT3VrNmNqRERsWVpYVnNyaUtDT2hzQTlUTXRhSEUyZGxaUTg3V1NoUUxvYWJkVEsxS1hIaTBN?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T08:53:55+00:00"
     },
     {
       "id": "feed-520603c5ec42",
@@ -7827,20 +7987,6 @@
       "published_at": "2027-01-02T06:53:12+00:00"
     },
     {
-      "id": "feed-d605cd6a37d3",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "Google News (EN)",
-      "source_handle": null,
-      "title": "U.S. and Israel launch major strikes against Iran - Axios",
-      "excerpt": "U.S. and Israel launch major strikes against Iran Axios",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T06:52:59+00:00"
-    },
-    {
       "id": "feed-d54f3ab755d5",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -7981,18 +8127,32 @@
       "published_at": "2027-01-02T06:15:01+00:00"
     },
     {
-      "id": "feed-a35f6926f307",
+      "id": "feed-d605cd6a37d3",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_intl",
+      "source_name": "Google News (EN)",
+      "source_handle": null,
+      "title": "U.S. and Israel launch major strikes against Iran - Axios",
+      "excerpt": "U.S. and Israel launch major strikes against Iran Axios",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T06:00:48+00:00"
+    },
+    {
+      "id": "feed-97574c074ca3",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
       "source_name": "Google News (AR)",
       "source_handle": null,
-      "title": "هجوم أمريكي إسرائيلي واسع على إيران ورد صاروخي يطال إسرائيل ودولا عربية - Anadolu Ajansı",
-      "excerpt": "هجوم أمريكي إسرائيلي واسع على إيران ورد صاروخي يطال إسرائيل ودولا عربية Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUWxYYnEzWWVDa3R0bHlsOWFWMW1QR0tSc2ZyVWdmZFVQdGx5eFpKWGNjSUw1ckprWWtvYUNWSm0tNFhkZE1nY0VJUlVmZWdFeVRlTzZaTGpkS3RhTVF5cUUwQXc4QmpXMzZ5VG5BY0V5SFhJVGlDQlcxdlljTjFmYzRhbGZnYUpaZm04SmdtbWdDWmZ1ZTJKU2s3bTZocWVTRFY4Z2pXUnUwQmNqTTdfYVBzZmIxUWdDYUFUbmQyaGhIcm04a2w5czBRLXlZRmk1QVpNSHNmU3lra0F4bmJYLUxJb1o3dW4xekRjelZQVGVNaGlBN3ZtUmVINS1zVEtHczZ0bFJuQmxDTWxDcFNBcFVTaW1qQ0RPaTZvM29ma1R1SHlHdjRLN0VSRUVEdng1WFoxcS1NdG9aWGlFSkkzN3c5cw?oc=5",
+      "title": "السعودية تعترض وتدمر 5 صواريخ باليستية إيرانية - Sharjah24",
+      "excerpt": "السعودية تعترض وتدمر 5 صواريخ باليستية إيرانية Sharjah24",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vU2x1YmxfZ2dWdS1id3VCZU03OW9icVJXWFlUSXc4N2lpNUNsTzdrdDFZMGRhQWlKeGZDRm15b1AxalF5YWZrSS1oVGhYd3l5RE9oMFhiWmdVdw?oc=5",
       "lang": "ar",
-      "theater": "iran",
+      "theater": "gulf",
       "verification_tier": "single_source",
-      "published_at": "2027-01-02T05:55:13+00:00"
+      "published_at": "2027-01-02T05:59:55+00:00"
     },
     {
       "id": "feed-60ad34b27cab",
@@ -8471,6 +8631,20 @@
       "published_at": "2027-01-02T01:12:54+00:00"
     },
     {
+      "id": "feed-4ba100c05a5e",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_intl",
+      "source_name": "Google News (EN)",
+      "source_handle": null,
+      "title": "US, Israel Launch Major Attack on Iran; Tehran Fires Missiles at Israel - الحرة",
+      "excerpt": "US, Israel Launch Major Attack on Iran; Tehran Fires Missiles at Israel الحرة",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1CaU1LYXBycGdpQnNYREZtVGNNQ1h3cXRyN1ZIR3BIbTU0eVM3LUNsclNKdFlVS1o2V1NveUtPdFlIQQ?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T01:09:11+00:00"
+    },
+    {
       "id": "feed-52e434a0d654",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
@@ -8611,20 +8785,6 @@
       "published_at": "2027-01-02T00:13:00+00:00"
     },
     {
-      "id": "feed-1456d764057a",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (Gulf)",
-      "source_handle": null,
-      "title": "Trump announces joint US-Israel strikes on Iran, explosions reported across the country - DW.com",
-      "excerpt": "Trump announces joint US-Israel strikes on Iran, explosions reported across the country DW.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NNEpDc3B2TGRXcjhVOVVrRENMUm14VjBKQnd4YS1YdGhEMm42RlhSdWQ1U3hvOXVFamlQUU1jOTlPZnJFLXpRbW50SmFaSmxfMXBMMmJZN0drWjdwZTJpTzhLb2haUEZKZVFXM0R5Z3dwcjJGTUZva1didkE?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T00:12:54+00:00"
-    },
-    {
       "id": "feed-8cb73771a232",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
@@ -8651,104 +8811,6 @@
       "theater": "regional",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T00:06:31+00:00"
-    },
-    {
-      "id": "feed-9d020bf8529e",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "Google News (EN)",
-      "source_handle": null,
-      "title": "US, Israel resume large-scale strikes on Iran as Tehran retaliates with waves of missile attacks - Anadolu Ajansı",
-      "excerpt": "US, Israel resume large-scale strikes on Iran as Tehran retaliates with waves of missile attacks Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUXN2V1pEcm5NWkRpUGQwMVk5a3BWcUhLdE5kcE9KY2xkMmR1MERzWFc4ekxYVWpjeHk3Smd2WGtVSXpSSW12NlhycURHTjlmWGJDNENHSlMtZ2J0RktneV80ZzRwS2daV1VFQzFVUWNNcUVoRFg2TTdMOTNsb1Z3MGh1bEZ4a1I1bWhJZDNJWFM2OU1OUDRralhvWk1id0JHUTZZd0ttMFRWeEZPckhsQ2N6SFVEVXNCQUd1Z2tnX0s3ZWY1enJ2b0RiNC00WkRkcld3?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T00:03:48+00:00"
-    },
-    {
-      "id": "feed-adb7c8762d48",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "Google News (EN)",
-      "source_handle": null,
-      "title": "Live updates: U.S., Israel launch new strikes against Iran - PBS",
-      "excerpt": "Live updates: U.S., Israel launch new strikes against Iran PBS",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T00:00:21+00:00"
-    },
-    {
-      "id": "feed-7912f8d10482",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "Google News (EN)",
-      "source_handle": null,
-      "title": "No reports of direct injuries from Iranian missile attacks to date - The Times of Israel",
-      "excerpt": "No reports of direct injuries from Iranian missile attacks to date The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkxScDR5dlZ4WHU4c1FRekNuRGh5Tl9rbnZHYjRjT0FtakhzUWEwZHNIaFllSnYtdkFZU0FkeGNRRDNJUHNDY0w4VlFwOGRfUGFEN2p3NWNNalVJMVZSMVdPaFpyUGJtVEJIeF91VlRvdjRhRHpJTFRqQWREZ2dncUlYOWV1ai05ZHNtd3RmdkhER0k1N3hJMEtZRWVMTDF3dUtFNHN2U0tvNEZtQ3RaU0hn?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-01T23:56:39+00:00"
-    },
-    {
-      "id": "feed-4ce36da1df4f",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_il",
-      "source_name": "Jerusalem Post",
-      "source_handle": null,
-      "title": "Israel, US believe Iran's Mojtaba Khamenei was likely killed in Mashhad strikes",
-      "excerpt": "'If he was in that building, he's dead': Israel informed US following the strike that Khamenei was likely inside the targeted compound • Saeed Jalili, Ali Bagheri Kani reportedly killed",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-920072",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-01T23:54:11+00:00"
-    },
-    {
-      "id": "feed-7933c008361f",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (Gulf)",
-      "source_handle": null,
-      "title": "The U.S. and Israel have launched new strikes against Iran - NPR",
-      "excerpt": "The U.S. and Israel have launched new strikes against Iran NPR",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zNTZwVzh2VUNCSjVmNm5tRFVUYzRXM2Z0a1Y4bVgwRlpSc19oZGtmd0MtcDZ0QnJmQVJRSUN4VjlRZUJlUDR3SEdBSzF3NmwxeTAxVThGbDA3ZVhPYjBTekVyZ3hZVmIzYU5XYWNScV9tVFVQ?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-01T23:48:46+00:00"
-    },
-    {
-      "id": "feed-0c4a0ff4bf87",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (AR)",
-      "source_handle": null,
-      "title": "إيران تعلن إطلاق الموجة الأولى من الصواريخ باتجاه إسرائيل - المصري اليوم",
-      "excerpt": "إيران تعلن إطلاق الموجة الأولى من الصواريخ باتجاه إسرائيل المصري اليوم",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91dnZqQ21IVGE3ZTA4ZmhFTGdvREFhWWo3d3lGUWU1R0FVbjN4VDREMUd3LTVieDNLbVpSVmFLUzd1MVl3WWRRVzQzM3dRRzlfNHM4RkF1S2NLVjBYczZB?oc=5",
-      "lang": "ar",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-01T23:47:00+00:00"
-    },
-    {
-      "id": "feed-d6ed625b6874",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_il",
-      "source_name": "ynet",
-      "source_handle": null,
-      "title": "ההסלמה מול איראן: המרחב האווירי של ישראל נסגר",
-      "excerpt": "בעקבות התקיפות הישראליות והאמריקניות באיראן והשיגורים לעבר ישראל, נמל התעופה בן גוריון נסגר עד להודעה חדשה ולא יתאפשרו טיסות נוסעים אל ומהמדינה",
-      "url": "https://www.ynet.co.il/news/article/9tpicwyfl",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-01T23:27:36+00:00"
     },
     {
       "id": "feed-3212827d388c",

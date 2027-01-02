@@ -1624,18 +1624,20 @@
 
       let cObj = state.campaigns.find(c => c.id === state.campaign);
       if (!cObj && state.campaign === "all") {
+        const ta27 = state.campaigns.find(c => c.id === "true_alliance_2027");
+        const taWaves = (ta27 && ta27.stats && ta27.stats.idf_barrage_count) || 18;
         cObj = {
           status: "active",
           banner_title: "🌐 תמונת מצב מצטברת — כלל המערכה מול איראן (פבר׳ 2026 – ינואר 2027)",
           banner_summary: "איחוד שלב א׳ (מבצע שאגת הארי / Epic Fury, פבר׳–יוני 2026) ושלב ב׳ הפעיל כעת (מבצע ברית אמת, ינואר 2027). כל אירוע ושורת נפגעים מגובים בקישור מקור.",
           stats: {
-            missile_waves_il: "700+ טילים · 500+ כטב\"מים",
-            missile_waves_sub: "227+ גלים בשלב א׳ + 15+ מטחים ב-2.1.2027",
+            missile_waves_il: `245+ מטחים · 700+ טילים`,
+            missile_waves_sub: `227+ גלים בשאגת הארי + ${taWaves} מטחים בברית אמת (ספירה חיה)`,
             killed_il: "73",
             killed_il_sub: "אזרחים, נתינים זרים וחיילי צה\"ל (2026–2027)",
             wounded_il: "7,950+",
             wounded_il_sub: "7,841 בשאגת הארי + 109+ בברית אמת",
-            killed_iran_axis: "7,526–13,000+",
+            killed_iran_axis: "7,610–13,100+",
             killed_iran_axis_sub: "איראן (כולל בכירים), חיזבאללה, עיראק ותימן",
             targets_struck: "17,500+ מטרות",
             targets_sub: "כולל מאות מטרות ב-28 מחוזות איראן בינואר 2027",
