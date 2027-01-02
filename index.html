@@ -719,6 +719,242 @@
       .banner-main p { font-size: 0.78rem; }
       footer { padding-bottom: 24px; }
     }
+
+    /* ─── AI CHAT DRAWER & FLOATING BUTTON ────────────────────────────────── */
+    .ai-fab {
+      position: fixed;
+      left: 18px;
+      bottom: 20px;
+      z-index: 960;
+      border: 1px solid rgba(34, 197, 94, 0.55);
+      background: linear-gradient(135deg, #16a34a, #0d9488);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 11px 16px;
+      border-radius: 999px;
+      box-shadow: 0 8px 26px rgba(16, 185, 129, 0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .ai-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(16, 185, 129, 0.45); }
+    @media (max-width: 768px) {
+      .ai-fab { left: 12px; bottom: calc(var(--nav-h) + 14px); padding: 10px 14px; font-size: 0.8rem; }
+    }
+
+    .drawer-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 980;
+      background: rgba(3, 7, 12, 0.72);
+      backdrop-filter: blur(4px);
+    }
+    .drawer-backdrop.open { display: block; }
+
+    .ai-drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 440px;
+      max-width: 100vw;
+      z-index: 990;
+      background: var(--bg-elev);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(-105%);
+      transition: transform 0.22s ease;
+      box-shadow: 12px 0 40px rgba(0, 0, 0, 0.55);
+    }
+    .ai-drawer.open { transform: translateX(0); }
+    @media (max-width: 768px) {
+      .ai-drawer {
+        top: auto;
+        right: 0;
+        left: 0;
+        width: 100vw;
+        height: 86vh;
+        height: 86dvh;
+        border-right: none;
+        border-top: 1px solid var(--border);
+        border-radius: 16px 16px 0 0;
+        transform: translateY(105%);
+      }
+      .ai-drawer.open { transform: translateY(0); }
+    }
+    .ai-head {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(16, 27, 42, 0.95);
+    }
+    .ai-head h3 { font-size: 0.95rem; font-weight: 800; color: #fff; display: flex; align-items: center; gap: 7px; }
+    .ai-head small { display: block; font-size: 0.7rem; color: var(--text-dim); font-weight: 400; }
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text-dim);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+    }
+    .icon-btn:hover { color: #fff; border-color: var(--accent); }
+    .ai-quick {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      background: rgba(6, 11, 17, 0.5);
+    }
+    .ai-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .msg-bubble {
+      max-width: 92%;
+      padding: 10px 13px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .msg-user {
+      align-self: flex-start;
+      background: var(--accent-soft);
+      border: 1px solid rgba(249, 115, 22, 0.4);
+      color: #fff;
+    }
+    .msg-ai {
+      align-self: flex-end;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .msg-ai a { color: #38bdf8; text-decoration: underline; font-weight: 600; }
+    .msg-ai ul { padding-right: 18px; margin: 6px 0; }
+    .msg-meta { font-family: var(--mono); font-size: 0.66rem; color: var(--text-muted); margin-top: 6px; }
+    .ai-form {
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 8px;
+      background: var(--panel);
+    }
+    .ai-input {
+      flex: 1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: #fff;
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      min-height: 42px;
+    }
+    .ai-input:focus { outline: none; border-color: var(--emerald); }
+    .ai-send {
+      border: none;
+      background: var(--emerald);
+      color: #052e16;
+      font-weight: 800;
+      padding: 0 16px;
+      border-radius: 9px;
+      font-size: 0.84rem;
+      min-height: 42px;
+    }
+    .ai-send:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    /* ─── ALERTS MODAL & LIVE TOAST ───────────────────────────────────────── */
+    .modal-card {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 995;
+      width: 470px;
+      max-width: calc(100vw - 24px);
+      max-height: 86vh;
+      overflow-y: auto;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.7);
+    }
+    .modal-card.open { display: block; }
+    .alert-opt {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    .alert-opt h4 { font-size: 0.88rem; color: #fff; margin-bottom: 4px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .alert-opt p { font-size: 0.78rem; color: var(--text-dim); line-height: 1.45; margin-bottom: 8px; }
+    .copy-box {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: #5eead4;
+      justify-content: space-between;
+    }
+    .live-toast {
+      position: fixed;
+      top: 78px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 998;
+      background: rgba(16, 27, 42, 0.96);
+      border: 1px solid var(--emerald);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+      transition: all 0.25s ease;
+      max-width: calc(100vw - 24px);
+    }
+    .live-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .pill-btn {
+      font-family: var(--sans);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 115, 22, 0.45);
+      background: var(--accent-soft);
+      color: #fdba74;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+    .pill-btn.on { border-color: rgba(34, 197, 94, 0.55); background: var(--emerald-soft); color: #86efac; }
   </style>
 </head>
 <body>
@@ -751,6 +987,7 @@
       <div class="status-pills">
         <span id="dbStatusPill" class="pill info">טוען נתונים...</span>
         <span id="freshnessPill" class="pill ok">27/27 מקורות</span>
+        <button id="alertsToggleBtn" class="pill-btn" type="button">🔔 התרעות</button>
       </div>
     </div>
 
@@ -772,8 +1009,8 @@
         <p id="bannerSummary"></p>
       </div>
       <div class="banner-actions">
+        <button type="button" class="btn-action" style="border-color:rgba(34,197,94,0.55);background:var(--emerald-soft);color:#86efac;" onclick="openAiDrawer()">🤖 שאל את סוכן ה-AI</button>
         <a id="bannerSourceLink" href="#" target="_blank" rel="noopener" class="btn-action">↗ מקור רשמי</a>
-        <a href="https://github.com/noamrozenfeld/shaagat-haari/actions/workflows/ingest_social.yml" target="_blank" rel="noopener" class="btn-action btn-orange">➕ הוסף פוסט IG / FB / X</a>
       </div>
     </section>
 
@@ -999,8 +1236,8 @@
   </main>
 
   <footer>
-    דשבורד OSINT פתוח וחינמי ($0) · מופעל ע"י Supabase + GitHub Actions (ללא API בתשלום) · כל פריט מידע מגובה בקישור מקור.<br />
-    מפה: &copy; OpenStreetMap &amp; CARTO | נתונים ממקורות גלויים בלבד — יש להתייחס לדיווחים המסומנים "טרם אומת" בזהירות הנדרשת.
+    Iran Radar — דשבורד OSINT פתוח וחינמי ($0) · מופעל ע"י Cloudflare D1 + Workers AI + סריקת OSINT רב-מקורית · כל פריט מגובה בקישור מקור.<br />
+    מפה: &copy; Esri &amp; OpenStreetMap | נתונים ממקורות גלויים בלבד — יש להתייחס לדיווחים המסומנים "טרם אומת" בזהירות הנדרשת.
   </footer>
 
   <!-- Mobile Bottom Navigation Bar -->
@@ -1011,6 +1248,92 @@
     <button class="mnav-btn" data-view="casualties"><span class="ico">🏥</span><span>נפגעים</span></button>
     <button class="mnav-btn" data-view="osint"><span class="ico">📡</span><span>OSINT</span></button>
   </nav>
+
+  <!-- Floating AI Q&A Agent Button -->
+  <button class="ai-fab" type="button" onclick="openAiDrawer()" aria-label="שאל את סוכן ה-AI">
+    <span>🤖</span><span>שאל AI</span>
+  </button>
+
+  <!-- Backdrop for Drawer & Modal -->
+  <div id="overlayBackdrop" class="drawer-backdrop" onclick="closeOverlays()"></div>
+
+  <!-- AI OSINT Q&A Drawer -->
+  <aside id="aiDrawer" class="ai-drawer" aria-label="סוכן AI לשאלות OSINT">
+    <div class="ai-head">
+      <div>
+        <h3>🤖 סוכן OSINT AI</h3>
+        <small>מבוסס Cloudflare Workers AI ($0) · עונה עם קישורי מקור בלבד</small>
+      </div>
+      <div style="display:flex;gap:6px;">
+        <button class="icon-btn" type="button" onclick="clearAiChat()" title="נקה שיחה">🗑️</button>
+        <button class="icon-btn" type="button" onclick="closeOverlays()" title="סגור">✕</button>
+      </div>
+    </div>
+    <div class="ai-quick">
+      <button class="chip" type="button" onclick="askQuick('מה התחדש בשעות האחרונות במבצע ברית אמת?')">🔥 מה התחדש היום?</button>
+      <button class="chip" type="button" onclick="askQuick('תן סיכום נפגעים לפי מדינה ולאום כולל נתינים זרים')">🏥 נפגעים לפי לאום</button>
+      <button class="chip" type="button" onclick="askQuick('איפה היו נפילות ויירוטים היום בישראל ובמפרץ?')">🚀 נפילות ויירוטים</button>
+      <button class="chip" type="button" onclick="askQuick('מה הותקף באיראן ומי חוסל עד כה?')">🎯 תקיפות באיראן</button>
+    </div>
+    <div id="aiMessages" class="ai-messages">
+      <div class="msg-bubble msg-ai">
+        שלום! אני סוכן ה-OSINT של <b>Iran Radar</b>. שאל אותי כל שאלה על המערכה הנוכחית (ברית אמת) או על שאגת הארי — אענה אך ורק לפי הנתונים המאומתים במאגר ועם קישורי מקור ישירים.
+      </div>
+    </div>
+    <form id="aiForm" class="ai-form" onsubmit="submitAiQuestion(event)">
+      <input id="aiInput" class="ai-input" type="text" placeholder="שאל שאלה על המערכה, נפגעים, מיקומים או מקורות..." autocomplete="off" maxlength="600" />
+      <button id="aiSendBtn" class="ai-send" type="submit">שלח</button>
+    </form>
+  </aside>
+
+  <!-- Live Alerts Configuration Modal -->
+  <section id="alertsModal" class="modal-card" role="dialog" aria-label="הגדרות התרעות עדכונים">
+    <div class="ai-head">
+      <div>
+        <h3>🔔 התרעות עדכונים — 100% חינמי ($0)</h3>
+        <small>קבל עדכון אוטומטי כשנכנס אירוע OSINT חדש</small>
+      </div>
+      <button class="icon-btn" type="button" onclick="closeOverlays()" title="סגור">✕</button>
+    </div>
+    <div style="padding:14px;">
+      <div class="alert-opt">
+        <h4>
+          <span>🌐 התרעות חיות בדפדפן + צליל</span>
+          <span id="browserNotifStatus" class="tag v-single_source">כבוי</span>
+        </h4>
+        <p>בודק אוטומטית כל 2 דקות אם נכנסו אירועים חדשים ושולח התראת מערכת + חלונית צפה.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="enableBrowserAlertsBtn" class="btn-action" type="button" onclick="toggleBrowserAlerts()">🔔 הפעל התרעות דפדפן</button>
+          <button class="btn-action btn-orange" type="button" onclick="checkUpdatesNow(true)">🔄 בדוק עדכונים עכשיו</button>
+        </div>
+      </div>
+
+      <div class="alert-opt">
+        <h4>
+          <span>📱 התרעות Push לנייד גם כשהאתר סגור (ntfy)</span>
+          <span class="tag v-confirmed">מוכן לשימוש</span>
+        </h4>
+        <p>התקן את אפליקציית <b>ntfy</b> החינמית (iOS / Android — ללא הרשמה), לחץ על <b>+</b> והירשם לערוץ הפרטי שלך לקבלת Push מיידי בכל עדכון חדש:</p>
+        <div class="copy-box">
+          <span id="ntfyTopicText">iran-radar-live-7k4m9x</span>
+          <button class="chip" type="button" onclick="copyNtfyTopic()" style="min-height:28px;padding:3px 9px;">📋 העתק</button>
+        </div>
+        <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="https://ntfy.sh/iran-radar-live-7k4m9x" target="_blank" rel="noopener" class="src-chip official">↗ פתח ערוץ התרעות בדפדפן</a>
+          <a href="https://apps.apple.com/us/app/ntfy/id1625396347" target="_blank" rel="noopener" class="src-chip">📱 iOS App</a>
+          <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener" class="src-chip">🤖 Android App</a>
+        </div>
+      </div>
+
+      <div class="alert-opt" style="margin-bottom:0;">
+        <h4><span>🔄 ריענון אוטומטי</span><span id="lastPollLabel" style="font-family:var(--mono);font-size:0.7rem;color:var(--text-dim);">כל 2 דקות</span></h4>
+        <p style="margin-bottom:0;">מאגר ה-OSINT נסרק אוטומטית כל 20 דקות מ-27 מקורות ומסונכרן ל-Cloudflare D1.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Toast Notification -->
+  <div id="liveToast" class="live-toast" role="status" aria-live="polite"></div>
 
   <!-- Libraries -->
   <script src="./config.js"></script>
@@ -1158,21 +1481,40 @@
         }
       }
 
-      // Fallback: static JSON snapshot generated by collect_osint.py
-      try {
-        const res = await fetch((cfg.FALLBACK_JSON || "./data/dashboard_data.json") + "?v=" + Date.now());
-        const snap = await res.json();
-        state.campaigns = snap.campaigns || [];
-        state.events = (snap.events || []).filter(e => (e.sources || []).length > 0);
-        state.casualties = snap.casualties || [];
-        state.osintFeed = snap.osint_feed || [];
-        state.pipeline = snap.pipeline || null;
-        state.dataMode = "snapshot";
-        renderAll();
-      } catch (err) {
-        document.getElementById("bannerTitle").textContent = "שגיאה בטעינת נתונים";
-        document.getElementById("bannerSummary").textContent = String(err);
+      // Primary Cloud DB: Cloudflare D1 live endpoint (/api/data), fallback to static JSON snapshot
+      const endpoints = [
+        { url: "/api/data?v=" + Date.now(), mode: "d1" },
+        { url: (cfg.FALLBACK_JSON || "./data/dashboard_data.json") + "?v=" + Date.now(), mode: "snapshot" },
+      ];
+      let snap = null;
+      let mode = "snapshot";
+      for (const ep of endpoints) {
+        try {
+          const res = await fetch(ep.url);
+          if (!res.ok) continue;
+          const json = await res.json();
+          if (json && Array.isArray(json.events)) {
+            snap = json;
+            mode = ep.mode;
+            break;
+          }
+        } catch (e) {}
       }
+      if (!snap) {
+        document.getElementById("bannerTitle").textContent = "שגיאה בטעינת נתונים";
+        return;
+      }
+
+      const incomingEvents = (snap.events || []).filter(e => (e.sources || []).length > 0);
+      detectNewUpdates(incomingEvents);
+
+      state.campaigns = snap.campaigns || [];
+      state.events = incomingEvents;
+      state.casualties = snap.casualties || [];
+      state.osintFeed = snap.osint_feed || [];
+      state.pipeline = snap.pipeline || null;
+      state.dataMode = mode;
+      renderAll();
     }
 
     function setupRealtime(client) {
@@ -1223,9 +1565,12 @@
       if (state.dataMode === "supabase") {
         dbPill.className = "pill ok";
         dbPill.innerHTML = `<span class="live-dot" style="background:#10b981;box-shadow:0 0 6px #10b981;"></span> Supabase Live`;
+      } else if (state.dataMode === "d1") {
+        dbPill.className = "pill ok";
+        dbPill.innerHTML = `<span class="live-dot" style="background:#22c55e;box-shadow:0 0 6px #22c55e;"></span> Cloudflare D1 + AI`;
       } else {
         dbPill.className = "pill info";
-        dbPill.textContent = "📦 Snapshot חי (מוכן ל-Supabase)";
+        dbPill.textContent = "📦 Snapshot חי";
       }
 
       const freshPill = document.getElementById("freshnessPill");
@@ -1825,7 +2170,223 @@
       });
     });
 
+    document.getElementById("alertsToggleBtn").addEventListener("click", () => openAlertsModal());
+
+    // ─── LIVE ALERTS & 2-MINUTE AUTO-POLLING ─────────────────────────────────
+    const SEEN_KEY = "iran_radar_seen_ids_v1";
+    const ALERTS_KEY = "iran_radar_browser_alerts_v1";
+    let alertsEnabled = localStorage.getItem(ALERTS_KEY) === "1";
+
+    function updateAlertsUi() {
+      const btn = document.getElementById("alertsToggleBtn");
+      const status = document.getElementById("browserNotifStatus");
+      const toggleBtn = document.getElementById("enableBrowserAlertsBtn");
+      if (btn) {
+        btn.classList.toggle("on", alertsEnabled);
+        btn.textContent = alertsEnabled ? "🔔 התרעות פעילות" : "🔔 התרעות";
+      }
+      if (status) {
+        status.className = "tag " + (alertsEnabled ? "v-confirmed" : "v-single_source");
+        status.textContent = alertsEnabled ? "פעיל" : "כבוי";
+      }
+      if (toggleBtn) {
+        toggleBtn.textContent = alertsEnabled ? "🔕 כבה התרעות דפדפן" : "🔔 הפעל התרעות דפדפן";
+      }
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("liveToast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.remove("show"), 4500);
+    }
+
+    function playChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(740, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(980, ctx.currentTime + 0.14);
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.25);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.26);
+      } catch (e) {}
+    }
+
+    function detectNewUpdates(incomingEvents) {
+      try {
+        const stored = JSON.parse(localStorage.getItem(SEEN_KEY) || "[]");
+        const seen = new Set(stored);
+        const idsNow = incomingEvents.map(e => e.id);
+        if (seen.size > 0) {
+          const fresh = incomingEvents.filter(e => !seen.has(e.id));
+          if (fresh.length > 0) {
+            const top = fresh[0];
+            showToast(`🔔 ${fresh.length} עדכוני OSINT חדשים: ${top.location_name} — ${top.title_he.slice(0, 65)}`);
+            if (alertsEnabled) {
+              playChime();
+              if ("Notification" in window && Notification.permission === "granted") {
+                new Notification(`Iran Radar: ${fresh.length} עדכונים חדשים`, {
+                  body: `${top.location_name} — ${top.title_he}`,
+                  tag: "iran-radar-update",
+                });
+              }
+            }
+          }
+        }
+        localStorage.setItem(SEEN_KEY, JSON.stringify(idsNow.slice(0, 400)));
+      } catch (e) {}
+    }
+
+    window.openAlertsModal = function () {
+      document.getElementById("aiDrawer").classList.remove("open");
+      document.getElementById("alertsModal").classList.add("open");
+      document.getElementById("overlayBackdrop").classList.add("open");
+      updateAlertsUi();
+    };
+
+    window.toggleBrowserAlerts = async function () {
+      if (alertsEnabled) {
+        alertsEnabled = false;
+        localStorage.setItem(ALERTS_KEY, "0");
+        updateAlertsUi();
+        showToast("🔕 התרעות דפדפן כובו");
+        return;
+      }
+      if ("Notification" in window && Notification.permission === "default") {
+        try { await Notification.requestPermission(); } catch (e) {}
+      }
+      alertsEnabled = true;
+      localStorage.setItem(ALERTS_KEY, "1");
+      updateAlertsUi();
+      playChime();
+      showToast("🔔 התרעות חיות הופעלו! הדשבורד יבדוק עדכונים אוטומטית כל 2 דקות.");
+    };
+
+    window.checkUpdatesNow = async function (manual) {
+      await loadData();
+      const lbl = document.getElementById("lastPollLabel");
+      if (lbl) lbl.textContent = "נבדק ב-" + new Date().toLocaleTimeString("he-IL", { hour: "2-digit", minute: "2-digit" });
+      if (manual) showToast("✅ הנתונים רועננו מ-Cloudflare D1");
+    };
+
+    window.copyNtfyTopic = function () {
+      const topic = document.getElementById("ntfyTopicText").textContent.trim();
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(topic).then(() => showToast("📋 שם הערוץ הועתק: " + topic));
+      } else {
+        showToast("ערוץ ntfy: " + topic);
+      }
+    };
+
+    // ─── AI OSINT Q&A AGENT (CLOUDFLARE WORKERS AI — $0) ─────────────────────
+    const aiHistory = [];
+    const AI_ENDPOINT = location.hostname.endsWith("pages.dev")
+      ? "/api/ask"
+      : "https://iran-radar.pages.dev/api/ask";
+
+    function renderMarkdownSafe(text) {
+      let safe = esc(text);
+      safe = safe.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">↗ $1</a>');
+      safe = safe.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+      safe = safe.replace(/\n/g, "<br>");
+      return safe;
+    }
+
+    window.openAiDrawer = function () {
+      document.getElementById("alertsModal").classList.remove("open");
+      document.getElementById("aiDrawer").classList.add("open");
+      document.getElementById("overlayBackdrop").classList.add("open");
+      setTimeout(() => {
+        const inp = document.getElementById("aiInput");
+        if (inp && window.innerWidth > 768) inp.focus();
+      }, 150);
+    };
+
+    window.closeOverlays = function () {
+      document.getElementById("aiDrawer").classList.remove("open");
+      document.getElementById("alertsModal").classList.remove("open");
+      document.getElementById("overlayBackdrop").classList.remove("open");
+    };
+
+    window.clearAiChat = function () {
+      aiHistory.length = 0;
+      document.getElementById("aiMessages").innerHTML = `
+        <div class="msg-bubble msg-ai">
+          השיחה נוקתה. שאל אותי כל שאלה על המערכה הנוכחית (ברית אמת), שאגת הארי, נפגעים לפי לאום או מקורות המידע.
+        </div>`;
+    };
+
+    window.askQuick = function (q) {
+      document.getElementById("aiInput").value = q;
+      submitAiQuestion({ preventDefault() {} });
+    };
+
+    window.submitAiQuestion = async function (ev) {
+      ev.preventDefault();
+      const input = document.getElementById("aiInput");
+      const sendBtn = document.getElementById("aiSendBtn");
+      const box = document.getElementById("aiMessages");
+      const q = (input.value || "").trim();
+      if (!q || sendBtn.disabled) return;
+
+      input.value = "";
+      sendBtn.disabled = true;
+
+      const userDiv = document.createElement("div");
+      userDiv.className = "msg-bubble msg-user";
+      userDiv.textContent = q;
+      box.appendChild(userDiv);
+
+      const loadDiv = document.createElement("div");
+      loadDiv.className = "msg-bubble msg-ai";
+      loadDiv.textContent = "🤖 סורק את מאגר ה-OSINT ומכין תשובה מגובה במקורות...";
+      box.appendChild(loadDiv);
+      box.scrollTop = box.scrollHeight;
+
+      try {
+        const res = await fetch(AI_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            question: q,
+            campaign: state.campaign,
+            history: aiHistory.slice(-4),
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok || data.error) throw new Error(data.error || "שגיאת שרת");
+
+        loadDiv.innerHTML =
+          renderMarkdownSafe(data.answer) +
+          `<div class="msg-meta">🤖 Cloudflare AI · מבוסס על ${data.events_count || 0} אירועים · עודכן ${esc(fmtTime(data.updated_at))}</div>`;
+        aiHistory.push({ role: "user", content: q }, { role: "assistant", content: data.answer });
+      } catch (err) {
+        loadDiv.innerHTML = `<span style="color:#fca5a5;">⚠️ לא ניתן היה לענות כרגע: ${esc(err.message)}</span>`;
+      } finally {
+        sendBtn.disabled = false;
+        box.scrollTop = box.scrollHeight;
+      }
+    };
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeOverlays();
+    });
+
+    updateAlertsUi();
     loadData();
+    setInterval(() => {
+      if (!document.hidden) checkUpdatesNow(false);
+    }, 120000);
   })();
   </script>
 </body>

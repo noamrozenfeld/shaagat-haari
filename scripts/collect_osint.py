@@ -642,6 +642,21 @@ def main():
         "notes": "Zero-cost multi-source OSINT collection (RSS + Telegram + Bluesky + USGS + Manual Social)",
     }
 
+    # Detect brand-new events compared to previous snapshot (for Push / Email alerts)
+    prev_ids = set()
+    if SNAPSHOT_FILE.exists():
+        try:
+            prev_snap = json.loads(SNAPSHOT_FILE.read_text(encoding="utf-8"))
+            prev_ids = {e.get("id") for e in prev_snap.get("events", []) if e.get("id")}
+        except Exception:
+            pass
+
+    brand_new = [
+        e for e in events
+        if e["id"] not in prev_ids and e["campaign_id"] == "true_alliance_2027"
+    ]
+    run_meta["new_events_this_run"] = len(brand_new)
+
     # Keep top 250 items while guaranteeing social/sensor items aren't crowded out by news bursts
     top_feed = feed_items[:250]
     top_urls = {x["url"] for x in top_feed}
@@ -654,7 +669,7 @@ def main():
 
     sync_to_supabase(campaigns, events, casualties, final_feed, run_meta)
 
-    # Save unified snapshot for instant GitHub Pages loading / offline fallback
+    # Save unified snapshot for instant GitHub Pages / Cloudflare D1 loading
     snapshot = {
         "updated_at": now_iso,
         "pipeline": run_meta,
@@ -664,8 +679,76 @@ def main():
         "osint_feed": final_feed,
     }
     SNAPSHOT_FILE.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # Send Push / Email alerts ONLY when brand-new events are detected (zero spam)
+    if brand_new:
+        send_push_and_email_alerts(brand_new)
+
     print(f"\n✅ נשמר {SNAPSHOT_FILE}")
-    print(f"   מקורות פעילים: {ok_sources}/{len(source_health)} | אירועים מאומתים: {len(events)} | פיד OSINT: {len(feed_items)}")
+    print(f"   מקורות פעילים: {ok_sources}/{len(source_health)} | אירועים מאומתים: {len(events)} ({len(brand_new)} חדשים) | פיד OSINT: {len(feed_items)}")
+
+
+def send_push_and_email_alerts(new_events: list):
+    """שולח התראת Push חינמית לנייד (ntfy.sh) ואופציונלית למייל כשנכנס אירוע חדש."""
+    high_signal = [
+        e for e in new_events
+        if e.get("verification_tier") in ("confirmed", "corroborated")
+        or e.get("event_type") in ("hit", "frag", "assassination", "strike_iran", "intercept")
+    ] or new_events
+
+    # 1. ntfy.sh free iOS/Android Push
+    ntfy_topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if ntfy_topic:
+        for ev in high_signal[:3]:
+            try:
+                title = f"Iran Radar | {ev.get('location_name', 'עדכון')}"
+                src_url = (ev.get("sources") or [{}])[0].get("source_url", "https://iran-radar.pages.dev/")
+                body = f"{ev.get('title_he', '')}\n\nמקור: {src_url}\nדשבורד: https://iran-radar.pages.dev/"
+                req = urllib.request.Request(
+                    f"https://ntfy.sh/{urllib.parse.quote(ntfy_topic)}",
+                    data=body.encode("utf-8"),
+                    method="POST",
+                    headers={
+                        "Title": title.encode("ascii", "ignore").decode() or "Iran Radar OSINT Alert",
+                        "Priority": "high" if ev.get("event_type") in ("hit", "assassination") else "default",
+                        "Tags": "rotating_light,radar",
+                        "Click": "https://iran-radar.pages.dev/",
+                    },
+                )
+                with urllib.request.urlopen(req, timeout=8, context=SSL_CTX):
+                    pass
+                print(f"  🔔 נשלחה התראת Push (ntfy): {ev.get('location_name')}")
+            except Exception as e:
+                print(f"  ⚠ ntfy alert error: {e}")
+
+    # 2. Optional Gmail Alert (only if explicitly enabled via ALERT_EMAIL_ENABLED=true)
+    if os.environ.get("ALERT_EMAIL_ENABLED", "").lower() == "true":
+        g_user = os.environ.get("GMAIL_USER", "").strip()
+        g_pass = os.environ.get("GMAIL_APP_PASSWORD", "").strip()
+        if g_user and g_pass:
+            try:
+                import smtplib
+                from email.mime.text import MIMEText
+                lines = [
+                    f"<h3>🔔 {len(high_signal)} עדכוני OSINT חדשים — Iran Radar</h3><ul>"
+                ]
+                for ev in high_signal[:6]:
+                    s_url = (ev.get("sources") or [{}])[0].get("source_url", "https://iran-radar.pages.dev/")
+                    lines.append(
+                        f"<li><b>{ev.get('location_name')}</b>: {ev.get('title_he')} — "
+                        f"<a href='{s_url}'>מקור</a></li>"
+                    )
+                lines.append("</ul><p><a href='https://iran-radar.pages.dev/'>פתח את Iran Radar</a></p>")
+                msg = MIMEText("".join(lines), "html", "utf-8")
+                msg["Subject"] = f"🔔 Iran Radar: {len(high_signal)} עדכונים חדשים ({high_signal[0].get('location_name', '')})"
+                msg["From"] = g_user
+                msg["To"] = g_user
+                with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=SSL_CTX) as srv:
+                    srv.login(g_user, g_pass)
+                    srv.sendmail(g_user, g_user, msg.as_string())
+                print(f"  📧 נשלחה התראת מייל אל {g_user}")
+            except Exception as e:
+                print(f"  ⚠ Email alert error: {e}")
 
 
 if __name__ == "__main__":
