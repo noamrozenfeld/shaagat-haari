@@ -501,7 +501,8 @@ function mergeEdgeItemsIntoSnapshot(base, rawItems, healthList, nowIso) {
 async function readD1Snapshot(env) {
   if (!env.DB) return null;
   try {
-    const row = await env.DB.prepare("SELECT ran_at, payload FROM snapshots ORDER BY id DESC LIMIT 1").first();
+    const row = await env.DB.prepare("SELECT updated_at, payload FROM snapshots WHERE id = 'latest' LIMIT 1").first()
+      || await env.DB.prepare("SELECT updated_at, payload FROM snapshots ORDER BY updated_at DESC LIMIT 1").first();
     if (row && row.payload) {
       return JSON.parse(row.payload);
     }
@@ -514,9 +515,10 @@ async function readD1Snapshot(env) {
 async function saveD1Snapshot(env, snapshot) {
   if (!env.DB) return;
   try {
-    const ranAt = (snapshot.pipeline && snapshot.pipeline.ran_at) || new Date().toISOString();
-    await env.DB.prepare("INSERT INTO snapshots (ran_at, payload) VALUES (?, ?)").bind(ranAt, JSON.stringify(snapshot)).run();
-    await env.DB.prepare("DELETE FROM snapshots WHERE id NOT IN (SELECT id FROM snapshots ORDER BY id DESC LIMIT 10)").run();
+    const updatedAt = (snapshot.pipeline && snapshot.pipeline.ran_at) || new Date().toISOString();
+    await env.DB.prepare("INSERT OR REPLACE INTO snapshots (id, updated_at, payload) VALUES ('latest', ?, ?)")
+      .bind(updatedAt, JSON.stringify(snapshot))
+      .run();
   } catch (e) {
     console.error("D1 write error:", e);
   }
