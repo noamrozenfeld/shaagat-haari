@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T08:21:32.409897+00:00",
+  "updated_at": "2027-01-02T08:33:07.844571+00:00",
   "pipeline": {
-    "ran_at": "2027-01-02T08:21:32.409897+00:00",
+    "ran_at": "2027-01-02T08:33:07.844571+00:00",
     "sources_checked": 27,
     "sources_ok": 27,
-    "items_ingested": 213,
+    "items_ingested": 212,
     "events_upserted": 54,
     "source_health": [
       {
@@ -17,19 +17,19 @@
         "name": "מעריב",
         "platform": "news_il",
         "status": "ok",
-        "count": 6
+        "count": 5
       },
       {
         "name": "וואלה חדשות",
         "platform": "news_il",
         "status": "ok",
-        "count": 14
+        "count": 13
       },
       {
         "name": "Jerusalem Post",
         "platform": "news_il",
         "status": "ok",
-        "count": 8
+        "count": 6
       },
       {
         "name": "Haaretz EN",
@@ -65,7 +65,7 @@
         "name": "Iran International",
         "platform": "news_regional",
         "status": "ok",
-        "count": 11
+        "count": 12
       },
       {
         "name": "Google News (EN)",
@@ -101,7 +101,7 @@
         "name": "דובר צה\"ל (טלגרם)",
         "platform": "official",
         "status": "ok",
-        "count": 19
+        "count": 17
       },
       {
         "name": "כאן חדשות (טלגרם)",
@@ -113,7 +113,7 @@
         "name": "אבו עלי אקספרס",
         "platform": "telegram",
         "status": "ok",
-        "count": 6
+        "count": 7
       },
       {
         "name": "עמית סגל",
@@ -149,13 +149,13 @@
         "name": "OSINTdefender",
         "platform": "telegram",
         "status": "ok",
-        "count": 4
+        "count": 6
       },
       {
         "name": "Iran International TG",
         "platform": "telegram",
         "status": "ok",
-        "count": 12
+        "count": 13
       },
       {
         "name": "Middle East Spectator",
@@ -228,7 +228,7 @@
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T08:19:35+00:00",
       "title_he": "NEW: The U.S. military has suspended security support for vessels transiting the Strait of Hormuz following renewed airstrikes against Iran, warning that it cannot guarantee the sa",
-      "summary_he": "NEW: The U.S. military has suspended security support for vessels transiting the Strait of Hormuz following renewed airstrikes against Iran, warning that it cannot guarantee the safety of ships or crews. No timeline was given for resuming assistance. Source: Bloomberg",
+      "summary_he": "NEW: The U.S. military has suspended security support for vessels transiting the Strait of Hormuz following renewed airstrikes against Iran, warning that it cannot guarantee the safety of ships or crews. No timeline was given for resuming assistance. Source: Bloomberg READ MORE",
       "event_type": "maritime",
       "weapon_type": "airstrike",
       "theater": "hormuz",
@@ -292,14 +292,6 @@
           "lang": "en",
           "headline": "Trump and Israeli Prime Minister Gadi Eisenkot secretly agreed on December 22 to launch a new military campaign against Iran, Axios reports. Qatar, Saudi Arabia and the UK unsucces",
           "published_at": "2027-01-02T07:07:07+00:00"
-        },
-        {
-          "source_name": "Middle East Spectator",
-          "source_url": "https://t.me/Middle_East_Spectator/39101",
-          "platform": "telegram",
-          "lang": "en",
-          "headline": "— ❗️ 🇶🇦 / 🇮🇷 NEW: Qatar confirms Iranian drones impacted at an industrial area, causing damage @Middle_East_Spectator",
-          "published_at": "2027-01-02T06:48:02+00:00"
         }
       ]
     },
@@ -422,14 +414,6 @@
           "published_at": "2027-01-02T01:12:54+00:00"
         },
         {
-          "source_name": "מעריב",
-          "source_url": "https://www.maariv.co.il/breaking-news/article-1404826",
-          "platform": "news_il",
-          "lang": "he",
-          "headline": "דונלד טראמפ מסביר את היציאה למבצע נגד איראן: \"רצונם העז הוא להרוג את כולנו\"",
-          "published_at": "2027-01-02T06:02:26+00:00"
-        },
-        {
           "source_name": "וואלה חדשות",
           "source_url": "https://www.walla.co.il/news/breaking-news/383969095",
           "platform": "news_il",
@@ -476,6 +460,14 @@
           "lang": "en",
           "headline": "Iran airstrikes condemned by U.S. Democrats, who vow to use majority in Congress to end war",
           "published_at": "2027-01-02T01:55:41+00:00"
+        },
+        {
+          "source_name": "BBC Middle East",
+          "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "platform": "news_intl",
+          "lang": "en",
+          "headline": "What we know about US and Israel's latest strikes on Iran",
+          "published_at": "2027-01-02T08:23:17+00:00"
         }
       ]
     },
@@ -495,7 +487,7 @@
       "origin_name": "חיל האוויר הישראלי (ממערב)",
       "origin_lat": 31.85,
       "origin_lng": 34.8,
-      "verification_tier": "single_source",
+      "verification_tier": "corroborated",
       "killed": 0,
       "wounded": 0,
       "casualty_nationalities": [],
@@ -516,6 +508,22 @@
           "lang": "he",
           "headline": "פיצוצים במשהד שבאיראן: דיווח על ניסיון התנקשות במלון בעיר - i24NEWS",
           "published_at": "2027-01-02T08:16:03+00:00"
+        },
+        {
+          "source_name": "אבו עלי אקספרס",
+          "source_url": "https://t.me/abualiexpress/136417",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "דובר צה\"ל מאשר: התקיפה במשהד בתחילת המבצע הלילה. נועדה לחסל את המנהיג העליון של איראן - תוצאותיה נבדקות. דובר צה\"ל מאיים: אם חזבאללה יצטרף למערכה הוא יוכה קשות. כדי להגיב לכתבה לחצ",
+          "published_at": "2027-01-02T08:27:41+00:00"
+        },
+        {
+          "source_name": "Clash Report",
+          "source_url": "https://t.me/ClashReport/112684",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "The IDF spokesperson confirmed that the strike in Mashhad was intended to kill Iran’s supreme leader, adding that its outcome was being assessed.",
+          "published_at": "2027-01-02T08:29:19+00:00"
         }
       ]
     },
@@ -856,28 +864,12 @@
           "published_at": "2027-01-02T05:31:47+00:00"
         },
         {
-          "source_name": "Jerusalem Post",
-          "source_url": "https://www.jpost.com/israel-news/article-920098",
-          "platform": "news_il",
-          "lang": "en",
-          "headline": "At least two people wounded from Iranian missile debris after war resumes with Tehran",
-          "published_at": "2027-01-02T08:09:04+00:00"
-        },
-        {
           "source_name": "Google News (עברית)",
           "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZjFBQU5zbnhNekFmX2Rvd0hCTTRxTjNBNFdXUkZyWk1BNHA2VkthNjAyYktKdm5kR0hRWVh5X2VrR0lzNTRZMTFwWXRsaHpwMGNmZER1UG5NTEVIT0JqRDE4ci1DQkdHaTJB?oc=5",
           "platform": "news_il",
           "lang": "he",
           "headline": "עשרות טילים נורו מאיראן, רובם יורטו; פצוע קשה בירושלים - היום",
           "published_at": "2027-01-02T07:43:20+00:00"
-        },
-        {
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-          "platform": "news_intl",
-          "lang": "en",
-          "headline": "Explosions reported in Tel Aviv and Jerusalem",
-          "published_at": "2027-01-02T00:24:43+00:00"
         },
         {
           "source_name": "Google News (EN)",
@@ -1049,19 +1041,19 @@
         },
         {
           "source_name": "Google News (Gulf)",
-          "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOY1B4VmlpbzQtbkdxY3BHNWlyQVA0TldlcENkVkk4NFZKQ2p2dkhSLVlHYk53X242YlM4VFN4X1R5ZVlQclpxU1VyYUtiN0dYYzNlczFLVlJIeDhzd0stZFhtSzlhanEyOGhvNGppOHRNNU9fWTM3VDBaWENYR0lkQ2VRREx5VVZPN2hKTjNHaVVjNVZ6VjVnR3l3d01Ua09KSkh6SzAxMW1tSUVGWkhTZUJJSkNJbzhBUVlCcjBzX3ZGYWx5eE1vaGFoZzRGVW40bGVrdWpOLUtSWlZQRjZOcy1rT3AtRG4wc0ZaMENzaWJHcFBKTi1yektwVFNmQQ?oc=5",
-          "platform": "news_regional",
-          "lang": "en",
-          "headline": "Blasts over Dubai, Missiles Over Kuwait: Iran's Revenge Strikes Reach The Gulf, Flights to India Hit Dubai - Gujarat Samachar",
-          "published_at": "2027-01-02T03:25:24+00:00"
-        },
-        {
-          "source_name": "Google News (Gulf)",
           "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVRJejliSW9tNDl2WlFIMnZCY0RqZWRCb0JxVE1HMlJHcTNQTnhWd2JhRE9KVFNZcFJMeENNWjlVTzlTcjdRcGFrUk5jQ1hhbmw4T09XaXBWaGpZVFRmNFFHZXRqQ01xNXNkTVdvWkNGTXhZQldCY09zX1ZkdUdpbVpqSC1BdkRYU2N5M1p0TFFNU01sTld2cHB1bXEtQnhyOWs3dVM1VGk1M0dhaHFhbjlpc2ktMHfSAcwBQVVfeXFMT2JxYkRza2d4SUxwcXQ5MmpHZTNQd2VqRDRDb0JmSmZ5RHpjQzZ6Yk5yM1Z3RDUzaVhBTVg5bHRIVnpsOTBFSkNtQ0MwdjlkczFTMnc4dTY1U2VFdVNXcU4xcmM0UWt4Q0lHZHg2YU1lMTh2a1BJRVdmZldzM0tvOU56UVczdVdvZkQxQ3ktS091azktLXo0dUtoUkJfbkE5eHBlTm9ON0ROTXh3RTluUUkyS0VhZFNEaGlveHR2TWZaazZjWmx4bVJPeVlB?oc=5",
           "platform": "news_regional",
           "lang": "en",
           "headline": "Kuwait says air defences are intercepting Iranian missile attacks - Gulf News",
           "published_at": "2027-01-02T07:20:47+00:00"
+        },
+        {
+          "source_name": "Google News (Gulf)",
+          "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOY1B4VmlpbzQtbkdxY3BHNWlyQVA0TldlcENkVkk4NFZKQ2p2dkhSLVlHYk53X242YlM4VFN4X1R5ZVlQclpxU1VyYUtiN0dYYzNlczFLVlJIeDhzd0stZFhtSzlhanEyOGhvNGppOHRNNU9fWTM3VDBaWENYR0lkQ2VRREx5VVZPN2hKTjNHaVVjNVZ6VjVnR3l3d01Ua09KSkh6SzAxMW1tSUVGWkhTZUJJSkNJbzhBUVlCcjBzX3ZGYWx5eE1vaGFoZzRGVW40bGVrdWpOLUtSWlZQRjZOcy1rT3AtRG4wc0ZaMENzaWJHcFBKTi1yektwVFNmQQ?oc=5",
+          "platform": "news_regional",
+          "lang": "en",
+          "headline": "Blasts over Dubai, Missiles Over Kuwait: Iran's Revenge Strikes Reach The Gulf, Flights to India Hit Dubai - Gujarat Samachar",
+          "published_at": "2027-01-02T03:25:24+00:00"
         }
       ]
     },
@@ -1158,6 +1150,22 @@
           "lang": "he",
           "headline": "IDF: Initial footage of the strike in Iran: The Israeli Air Force is currently continuing additional waves of strikes in Iran, during which hundreds of military targets in western ",
           "published_at": "2027-01-02T03:03:33+00:00"
+        },
+        {
+          "source_name": "דובר צה\"ל (טלגרם)",
+          "source_url": "https://t.me/idfofficial/19724",
+          "platform": "official",
+          "lang": "he",
+          "headline": "IDF: Over 200 IDF aircraft completed a large-scale wave of strikes targeting missile launch command centers and air defense systems in western and central Iran Earlier today (Satur",
+          "published_at": "2027-01-02T08:32:46+00:00"
+        },
+        {
+          "source_name": "OSINTdefender",
+          "source_url": "https://t.me/OSINTdefender/21037",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "#USA #Israel #Iran Overnight, Israeli and U.S. air forces carried out strikes on targets across most of Iran. Iran responded with missile attacks on Israel and several Middle Easte",
+          "published_at": "2027-01-02T08:29:30+00:00"
         }
       ]
     },
@@ -1242,14 +1250,6 @@
           "published_at": "2027-01-02T07:11:23+00:00"
         },
         {
-          "source_name": "Jerusalem Post",
-          "source_url": "https://www.jpost.com/israel-news/article-920079",
-          "platform": "news_il",
-          "lang": "en",
-          "headline": "United flight to Israel turns back midair after renewed Iran strikes, passenger documents ordeal",
-          "published_at": "2027-01-02T01:48:22+00:00"
-        },
-        {
           "source_name": "Google News (EN)",
           "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMWdRaVFjTzJ6QS0wWk1na010THhUOFRYNlh1WmttVW9RS2hvZ2dRbldCRXRIUjctcU9oR2hsLVlPQ2hmcFJEUE1JdVBPUVY4VjFCSXpHQmVPUC1uWnlhdktKY2NIMlhoLUlnU2ZXWVFpd19HVmtpUlRHOEpHU0JTMUVSVjROZV9pdTNrclc0UkFKUDZ3alFVRi1pVQ?oc=5",
           "platform": "news_intl",
@@ -1264,6 +1264,14 @@
           "lang": "en",
           "headline": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel - The Times of Israel",
           "published_at": "2027-01-01T23:26:39+00:00"
+        },
+        {
+          "source_name": "Google News (Gulf)",
+          "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR1RTTFY1c01ETlpFNTh2VHNSNmYxallXWEk1eHJYUjB3OHJlNHc4MjUweEl2eloyQ2dZVmZjaEdLeUdUZ3ptejdaUlRnR3dPSS1teFBVUGI5VmladWFMVlpZV1RPZ2QwaFJLUHpVRWViVXpBME52X0t5d19zWUM0UERuWVVOZGRGZDRiZlNKNl9BOUItX0ZQSERhUzlVMTNCM3ZMUFBHaEY2MEZYSjI1c1gtUG9ScDJQTGZlaGFBNjZtMVNpLW81eXNzSUlsNy1Va3dSeF8yZTA3ODRoRmpnWldNWU1ZUDk5YXNjZnhiRDBlc0Z3VS1RZWJ2Q0V1QjRyZ0RiUEhoZHBxYlQxWlHSAZMCQVVfeXFMUHA4cGpoMW1fempvY2gySDk1YnJiTGV6MG1qdFRpYWV5TWJuLVh3YkdCMkNKSlBOdng2LUNZZjF4TWFINFdaWHY1bU9YOGtSemY2TVFiRWxWbk5RdTdjUkhmUVlmRmZkWEZIVnB5VDJmbjVpakJpNC1FUTZpRUFpcUhEMmtrdGFhWklvT0NtRFo2dXhzY2RxbzllWmNXVmg0bkYyTFp4QlQzT2ROT25JVENrV2dwTUhOVVJzamxUajltRkxfdXNzeWZzSWZEN2NtMV93bk5yQVc1N0p1WUNibUxJbnlvWEZHOWNxWnBaR25mYzA2ZWFCcE16YmhOZjVsV2J4Q1VwWU5TajEzR1VtYmlkNVE?oc=5",
+          "platform": "news_regional",
+          "lang": "en",
+          "headline": "Iran hits tower in Tel Aviv with missile, strikes at US Navy Fifth Fleet in Bahrain in retaliation - The Economic Times",
+          "published_at": "2027-01-02T08:12:16+00:00"
         }
       ]
     },
@@ -1646,14 +1654,6 @@
           "published_at": "2027-01-02T07:50:00Z"
         },
         {
-          "source_name": "וואלה חדשות",
-          "source_url": "https://www.walla.co.il/news/breaking-news/383969068",
-          "platform": "news_il",
-          "lang": "he",
-          "headline": "חיל האוויר תוקף אתרי שיגור באיראן",
-          "published_at": "2027-01-02T04:02:22+00:00"
-        },
-        {
           "source_name": "Jerusalem Post",
           "source_url": "https://www.jpost.com/middle-east/iran-news/article-920091",
           "platform": "news_il",
@@ -1708,6 +1708,14 @@
           "lang": "en",
           "headline": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news - Oregon Public Broadcasting - OPB",
           "published_at": "2027-01-02T00:15:22+00:00"
+        },
+        {
+          "source_name": "Google News (EN)",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2V1eklCbzYxOHl5RWVKRUphMVd6ZWVXeXNMb1hTa1hOS295Q2k4UnMzUFpjUlZBZkhjbzBPcTNfUVZ0RkxuNXp2M1JraGU5OVh5eWN1R0RMa0gydVo5aUFTX1A1VE4ydFZlTHd4Ylh3d0Y5ZjVXZnIweGE0ajVSWDlMUTUzNWV4RHpXZHJBRHB1eVhCcXBRYnlscXdBR01uU0tISDlUWmVUdG4wVkJVT1NoZ2pkZw?oc=5",
+          "platform": "news_intl",
+          "lang": "en",
+          "headline": "US and Israel launch strikes on Iran, Tehran responds with missiles - France 24",
+          "published_at": "2027-01-02T02:04:40+00:00"
         }
       ]
     },
@@ -3139,6 +3147,146 @@
   ],
   "osint_feed": [
     {
+      "id": "feed-26b58efe69d9",
+      "campaign_id": "true_alliance_2027",
+      "platform": "official",
+      "source_name": "דובר צה\"ל (טלגרם)",
+      "source_handle": "@idfofficial",
+      "title": "IDF: Over 200 IDF aircraft completed a large-scale wave of strikes targeting missile launch command centers and air defense systems in western and central Iran Earlier today (Satur",
+      "excerpt": "IDF: Over 200 IDF aircraft completed a large-scale wave of strikes targeting missile launch command centers and air defense systems in western and central Iran Earlier today (Saturday), more than 200 Israeli Air Force aircraft conducted strikes against military targets, including missile launch sites and air defense sy",
+      "url": "https://t.me/idfofficial/19724",
+      "lang": "he",
+      "theater": "iran",
+      "verification_tier": "confirmed",
+      "published_at": "2027-01-02T08:32:46+00:00"
+    },
+    {
+      "id": "feed-49639e34dd28",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Iran International TG",
+      "source_handle": "@IranintlTV",
+      "title": "مرتضی کاظمیان، عضو تحریریه ایران‌اینترنشنال، گفت موج تازه حملات آمریکا و اسرائیل از نظر شدت و گستردگی فراتر از جنگ‌های پیشین است. او افزود کشته شدن سعید جلیلی و علی باقری کنی احتما",
+      "excerpt": "مرتضی کاظمیان، عضو تحریریه ایران‌اینترنشنال، گفت موج تازه حملات آمریکا و اسرائیل از نظر شدت و گستردگی فراتر از جنگ‌های پیشین است. او افزود کشته شدن سعید جلیلی و علی باقری کنی احتمالا رویکرد تقابل‌جویانه سپاه پاسداران را تغییر نخواهد داد. @iranintltv",
+      "url": "https://t.me/IranintlTV/374200",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:30:50+00:00"
+    },
+    {
+      "id": "feed-992c51c78c54",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Iran International TG",
+      "source_handle": "@IranintlTV",
+      "title": "ویدیوی رسیده به ایران‌اینترنشنال، برخاستن دود ناشی از انفجار در منطقه آزاد چابهار در روز شنبه ۱۲ دی را نشان می‌دهد. به‌گفته فرستنده ویدیو، یکی از مراکز سپاه پاسداران در این منطقه ه",
+      "excerpt": "ویدیوی رسیده به ایران‌اینترنشنال، برخاستن دود ناشی از انفجار در منطقه آزاد چابهار در روز شنبه ۱۲ دی را نشان می‌دهد. به‌گفته فرستنده ویدیو، یکی از مراکز سپاه پاسداران در این منطقه هدف حمله قرار گرفت.",
+      "url": "https://t.me/IranintlTV/374198",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:29:44+00:00"
+    },
+    {
+      "id": "feed-fac09d1d5257",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "OSINTdefender",
+      "source_handle": "@OSINTdefender",
+      "title": "#USA #Israel #Iran Overnight, Israeli and U.S. air forces carried out strikes on targets across most of Iran. Iran responded with missile attacks on Israel and several Middle Easte",
+      "excerpt": "#USA #Israel #Iran Overnight, Israeli and U.S. air forces carried out strikes on targets across most of Iran. Iran responded with missile attacks on Israel and several Middle Eastern countries. According to the IDF, hundreds of military targets in western and central Iran were attacked, including missile infrastructure",
+      "url": "https://t.me/OSINTdefender/21037",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:29:30+00:00"
+    },
+    {
+      "id": "feed-9a42b790db79",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Clash Report",
+      "source_handle": "@clashreport",
+      "title": "The IDF spokesperson confirmed that the strike in Mashhad was intended to kill Iran’s supreme leader, adding that its outcome was being assessed.",
+      "excerpt": "The IDF spokesperson confirmed that the strike in Mashhad was intended to kill Iran’s supreme leader, adding that its outcome was being assessed.",
+      "url": "https://t.me/ClashReport/112684",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:29:19+00:00"
+    },
+    {
+      "id": "feed-81d097b6e1bf",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "אבו עלי אקספרס",
+      "source_handle": "@abualiexpress",
+      "title": "דובר צה\"ל מאשר: התקיפה במשהד בתחילת המבצע הלילה. נועדה לחסל את המנהיג העליון של איראן - תוצאותיה נבדקות. דובר צה\"ל מאיים: אם חזבאללה יצטרף למערכה הוא יוכה קשות. כדי להגיב לכתבה לחצ",
+      "excerpt": "דובר צה\"ל מאשר: התקיפה במשהד בתחילת המבצע הלילה. נועדה לחסל את המנהיג העליון של איראן - תוצאותיה נבדקות. דובר צה\"ל מאיים: אם חזבאללה יצטרף למערכה הוא יוכה קשות. כדי להגיב לכתבה לחצו כאן",
+      "url": "https://t.me/abualiexpress/136417",
+      "lang": "he",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:27:41+00:00"
+    },
+    {
+      "id": "feed-126502db4b6a",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "OSINTdefender",
+      "source_handle": "@OSINTdefender",
+      "title": "#USA #Israel #Iran The United States and Israel resumed strikes on Iran, prompting Iranian missile attacks and air-raid sirens across Israel, including Tel Aviv. The strikes report",
+      "excerpt": "#USA #Israel #Iran The United States and Israel resumed strikes on Iran, prompting Iranian missile attacks and air-raid sirens across Israel, including Tel Aviv. The strikes reportedly targeted Iranian Supreme Leader Mojtaba Khamenei and military and nuclear facilities; his condition was not immediately known. Subscrib",
+      "url": "https://t.me/OSINTdefender/21036",
+      "lang": "en",
+      "theater": "israel",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:26:50+00:00"
+    },
+    {
+      "id": "feed-9fb2955f17f9",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Middle East Spectator",
+      "source_handle": "@Middle_East_Spectator",
+      "title": "As time goes by and Israel-U.S. lose the ability to conduct 24/7 close surveillance of every major Iranian launch site, we will see more qualitative attacks against HVTs in the Per",
+      "excerpt": "As time goes by and Israel-U.S. lose the ability to conduct 24/7 close surveillance of every major Iranian launch site, we will see more qualitative attacks against HVTs in the Persian Gulf region & likely Israel. Right now, just like in the previous two wars, Iran always used its older missiles first, to get through t",
+      "url": "https://t.me/Middle_East_Spectator/39120",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "unverified",
+      "published_at": "2027-01-02T08:25:52+00:00"
+    },
+    {
+      "id": "feed-16cf76e2d147",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Iran International",
+      "source_handle": null,
+      "title": "Cheers, fear and fuel lines: Iranians describe first hours of renewed war",
+      "excerpt": "Iranians reported explosions or strikes in 184 cities and other locations across 29 of the country's 31 provinces by late Saturday morning, in messages sent to Iran International as authorities cut off most of the country's internet.",
+      "url": "https://www.iranintl.com/en/202701026539",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:25:19+00:00"
+    },
+    {
+      "id": "feed-4b00f80bd9ff",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_intl",
+      "source_name": "BBC Middle East",
+      "source_handle": null,
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "excerpt": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:23:17+00:00"
+    },
+    {
       "id": "feed-2241220fb7a5",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -3159,7 +3307,7 @@
       "source_name": "Clash Report",
       "source_handle": "@clashreport",
       "title": "NEW: The U.S. military has suspended security support for vessels transiting the Strait of Hormuz following renewed airstrikes against Iran, warning that it cannot guarantee the sa",
-      "excerpt": "NEW: The U.S. military has suspended security support for vessels transiting the Strait of Hormuz following renewed airstrikes against Iran, warning that it cannot guarantee the safety of ships or crews. No timeline was given for resuming assistance. Source: Bloomberg",
+      "excerpt": "NEW: The U.S. military has suspended security support for vessels transiting the Strait of Hormuz following renewed airstrikes against Iran, warning that it cannot guarantee the safety of ships or crews. No timeline was given for resuming assistance. Source: Bloomberg READ MORE",
       "url": "https://t.me/ClashReport/112683",
       "lang": "en",
       "theater": "hormuz",
@@ -3209,6 +3357,34 @@
       "published_at": "2027-01-02T08:16:03+00:00"
     },
     {
+      "id": "feed-7c91b5d5f512",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_intl",
+      "source_name": "Al Jazeera",
+      "source_handle": null,
+      "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "excerpt": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:13:06+00:00"
+    },
+    {
+      "id": "feed-c57b1be5eb4e",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (Gulf)",
+      "source_handle": null,
+      "title": "Iran hits tower in Tel Aviv with missile, strikes at US Navy Fifth Fleet in Bahrain in retaliation - The Economic Times",
+      "excerpt": "Iran hits tower in Tel Aviv with missile, strikes at US Navy Fifth Fleet in Bahrain in retaliation The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR1RTTFY1c01ETlpFNTh2VHNSNmYxallXWEk1eHJYUjB3OHJlNHc4MjUweEl2eloyQ2dZVmZjaEdLeUdUZ3ptejdaUlRnR3dPSS1teFBVUGI5VmladWFMVlpZV1RPZ2QwaFJLUHpVRWViVXpBME52X0t5d19zWUM0UERuWVVOZGRGZDRiZlNKNl9BOUItX0ZQSERhUzlVMTNCM3ZMUFBHaEY2MEZYSjI1c1gtUG9ScDJQTGZlaGFBNjZtMVNpLW81eXNzSUlsNy1Va3dSeF8yZTA3ODRoRmpnWldNWU1ZUDk5YXNjZnhiRDBlc0Z3VS1RZWJ2Q0V1QjRyZ0RiUEhoZHBxYlQxWlHSAZMCQVVfeXFMUHA4cGpoMW1fempvY2gySDk1YnJiTGV6MG1qdFRpYWV5TWJuLVh3YkdCMkNKSlBOdng2LUNZZjF4TWFINFdaWHY1bU9YOGtSemY2TVFiRWxWbk5RdTdjUkhmUVlmRmZkWEZIVnB5VDJmbjVpakJpNC1FUTZpRUFpcUhEMmtrdGFhWklvT0NtRFo2dXhzY2RxbzllWmNXVmg0bkYyTFp4QlQzT2ROT25JVENrV2dwTUhOVVJzamxUajltRkxfdXNzeWZzSWZEN2NtMV93bk5yQVc1N0p1WUNibUxJbnlvWEZHOWNxWnBaR25mYzA2ZWFCcE16YmhOZjVsV2J4Q1VwWU5TajEzR1VtYmlkNVE?oc=5",
+      "lang": "en",
+      "theater": "israel",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:12:16+00:00"
+    },
+    {
       "id": "feed-7065c478272d",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -3249,20 +3425,6 @@
       "theater": "iraq",
       "verification_tier": "unverified",
       "published_at": "2027-01-02T08:09:22+00:00"
-    },
-    {
-      "id": "feed-75312a338e44",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_il",
-      "source_name": "Jerusalem Post",
-      "source_handle": null,
-      "title": "At least two people wounded from Iranian missile debris after war resumes with Tehran",
-      "excerpt": "A 64-year-old man was seriously wounded, and a man aged about 30 was lightly wounded on Saturday morning after interception debris fell in the Jerusalem area.",
-      "url": "https://www.jpost.com/israel-news/article-920098",
-      "lang": "en",
-      "theater": "israel",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T08:09:04+00:00"
     },
     {
       "id": "feed-0ab757281b69",
@@ -3391,20 +3553,6 @@
       "published_at": "2027-01-02T07:51:51+00:00"
     },
     {
-      "id": "feed-4b00f80bd9ff",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "BBC Middle East",
-      "source_handle": null,
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "excerpt": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T07:48:16+00:00"
-    },
-    {
       "id": "feed-ec0635f10f0e",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -3487,6 +3635,20 @@
       "theater": "regional",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T07:34:33+00:00"
+    },
+    {
+      "id": "feed-c27b76a31a19",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_intl",
+      "source_name": "Google News (EN)",
+      "source_handle": null,
+      "title": "Iran fires missiles in response to new joint US-Israeli attack - Al Jazeera",
+      "excerpt": "Iran fires missiles in response to new joint US-Israeli attack Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T07:34:15+00:00"
     },
     {
       "id": "feed-37dea8c34a19",
@@ -3755,20 +3917,6 @@
       "published_at": "2027-01-02T07:05:50+00:00"
     },
     {
-      "id": "feed-0ab23df68d1f",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (Gulf)",
-      "source_handle": null,
-      "title": "The New York Times. . The U.S. and Israel launched widespread strikes on Iran early Saturday, prompting retaliatory attacks from Iranian forces against U.S. military targets in the Middle East. Across Iran, ordinary peop",
-      "excerpt": "The New York Times. . The U.S. and Israel launched widespread strikes on Iran early Saturday, prompting retaliatory attacks from Iranian forces against U.S. military targets in the Middle East. Across Iran, ordinary people spent the night terrified as explosions rocked their homes. Follow live updates. https://nytimes.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2VmYy1SX0hMNmg0M1VDb1VtVG5rY1c1VWw3dmpZd28zS2EtaFI1NU1rTDg2R19vMEtWVHhDbGFIQXBUSER5U3VqVGxqNEpFV2Y4V2lRaHVFWG0xM1RaT3pjdmQwWWpyV0R2aHNNeXdsLTlJMmp1V3RNWktPYjZjSFhScHppbURzaTJiLXBQdzdJNGNjX2t4cWV6QkMzcEp5RjloOWFZbUp6bEpCdzBPYnd0NTFoR3lxU2tkd1RMQTd0RWlsNmI5SEpydUVITEFKMVd2Qg?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T07:05:27+00:00"
-    },
-    {
       "id": "feed-b159a02b30a0",
       "campaign_id": "true_alliance_2027",
       "platform": "telegram",
@@ -4007,20 +4155,6 @@
       "published_at": "2027-01-02T06:49:11+00:00"
     },
     {
-      "id": "feed-596900349108",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "Middle East Spectator",
-      "source_handle": "@Middle_East_Spectator",
-      "title": "— ❗️ 🇶🇦 / 🇮🇷 NEW: Qatar confirms Iranian drones impacted at an industrial area, causing damage @Middle_East_Spectator",
-      "excerpt": "— ❗️ 🇶🇦 / 🇮🇷 NEW: Qatar confirms Iranian drones impacted at an industrial area, causing damage @Middle_East_Spectator",
-      "url": "https://t.me/Middle_East_Spectator/39101",
-      "lang": "en",
-      "theater": "gulf",
-      "verification_tier": "unverified",
-      "published_at": "2027-01-02T06:48:02+00:00"
-    },
-    {
       "id": "feed-cf256350931b",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -4033,6 +4167,20 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T06:47:51+00:00"
+    },
+    {
+      "id": "feed-d605cd6a37d3",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_intl",
+      "source_name": "Google News (EN)",
+      "source_handle": null,
+      "title": "U.S. and Israel launch major strikes against Iran - Axios",
+      "excerpt": "U.S. and Israel launch major strikes against Iran Axios",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T06:30:16+00:00"
     },
     {
       "id": "feed-6f3a56881908",
@@ -4133,20 +4281,6 @@
       "published_at": "2027-01-02T06:18:11+00:00"
     },
     {
-      "id": "feed-d605cd6a37d3",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "Google News (EN)",
-      "source_handle": null,
-      "title": "U.S. and Israel launch major strikes against Iran - Axios",
-      "excerpt": "U.S. and Israel launch major strikes against Iran Axios",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T06:16:12+00:00"
-    },
-    {
       "id": "feed-e4f8be1873e8",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
@@ -4187,20 +4321,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T06:05:34+00:00"
-    },
-    {
-      "id": "feed-4f625704b1e1",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_il",
-      "source_name": "מעריב",
-      "source_handle": null,
-      "title": "דונלד טראמפ מסביר את היציאה למבצע נגד איראן: \"רצונם העז הוא להרוג את כולנו\"",
-      "excerpt": "",
-      "url": "https://www.maariv.co.il/breaking-news/article-1404826",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T06:02:26+00:00"
     },
     {
       "id": "feed-97574c074ca3",
@@ -4257,20 +4377,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T05:43:33+00:00"
-    },
-    {
-      "id": "feed-3100b7e10439",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "Clash Report",
-      "source_handle": "@clashreport",
-      "title": "IRGC Navy Command: From now on, we no longer need to locate vessels violating the ban. We will strike the loading terminals responsible for the violations.",
-      "excerpt": "IRGC Navy Command: From now on, we no longer need to locate vessels violating the ban. We will strike the loading terminals responsible for the violations.",
-      "url": "https://t.me/ClashReport/112665",
-      "lang": "en",
-      "theater": "regional",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T05:35:54+00:00"
     },
     {
       "id": "feed-536fdbf97429",
@@ -4371,20 +4477,6 @@
       "published_at": "2027-01-02T05:01:54+00:00"
     },
     {
-      "id": "feed-c27b76a31a19",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "Google News (EN)",
-      "source_handle": null,
-      "title": "Iran fires missiles after new joint US-Israeli attack - Al Jazeera",
-      "excerpt": "Iran fires missiles after new joint US-Israeli attack Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T05:01:23+00:00"
-    },
-    {
       "id": "feed-6d0f02d0cab3",
       "campaign_id": "true_alliance_2027",
       "platform": "official",
@@ -4439,20 +4531,6 @@
       "theater": "israel",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T04:55:11+00:00"
-    },
-    {
-      "id": "feed-705172a01798",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "Iran International TG",
-      "source_handle": "@IranintlTV",
-      "title": "بیژن کیان، کارشناس امنیت ملی، گفت کشته شدن علی خامنه‌ای انسجام و تمرکز قدرت در جمهوری اسلامی را تضعیف کرد. به گفته او، آمریکا و اسرائیل زمینه را برای پایان دادن مردم ایران به این ح",
-      "excerpt": "بیژن کیان، کارشناس امنیت ملی، گفت کشته شدن علی خامنه‌ای انسجام و تمرکز قدرت در جمهوری اسلامی را تضعیف کرد. به گفته او، آمریکا و اسرائیل زمینه را برای پایان دادن مردم ایران به این حکومت فراهم می‌کنند، اما مسئولیت تغییر حکومت را نمی‌پذیرند. @iranintltv",
-      "url": "https://t.me/IranintlTV/374179",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T04:52:09+00:00"
     },
     {
       "id": "feed-8e9c40915e54",
@@ -4663,20 +4741,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T04:03:12+00:00"
-    },
-    {
-      "id": "feed-2486bd32abd9",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_il",
-      "source_name": "וואלה חדשות",
-      "source_handle": null,
-      "title": "חיל האוויר תוקף אתרי שיגור באיראן",
-      "excerpt": "חיל האוויר ממשיך לתקוף אתרי שיגור באיראן ופועל להשגת עליונות אווירית בדרך לטהראן. הטייסים פועלים באזורים רוויי טילי קרקע-אוויר במטרה להסיר איומים ולהשמיד משגרים לפני שיספיקו לשגר לעבר ישראל.",
-      "url": "https://www.walla.co.il/news/breaking-news/383969068",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T04:02:22+00:00"
     },
     {
       "id": "feed-edf8bc9c838c",
@@ -5001,20 +5065,6 @@
       "published_at": "2027-01-02T01:55:41+00:00"
     },
     {
-      "id": "feed-3e058557d5e5",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_il",
-      "source_name": "Jerusalem Post",
-      "source_handle": null,
-      "title": "United flight to Israel turns back midair after renewed Iran strikes, passenger documents ordeal",
-      "excerpt": "Photographer Shahar Azran shared footage from the Tel Aviv-bound flight as passengers learned they would be returning to Newark.",
-      "url": "https://www.jpost.com/israel-news/article-920079",
-      "lang": "en",
-      "theater": "israel",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T01:48:22+00:00"
-    },
-    {
       "id": "feed-575f1ca3d69b",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
@@ -5267,48 +5317,6 @@
       "published_at": "2027-01-02T00:36:39+00:00"
     },
     {
-      "id": "feed-d60132565a4a",
-      "campaign_id": "true_alliance_2027",
-      "platform": "official",
-      "source_name": "דובר צה\"ל (טלגרם)",
-      "source_handle": "@idfofficial",
-      "title": "IDF: In accordance with the multi-front situational assessment: The IDF is increasing its readiness in the Northern Command and significantly reinforcing its defensive troops Along",
-      "excerpt": "IDF: In accordance with the multi-front situational assessment: The IDF is increasing its readiness in the Northern Command and significantly reinforcing its defensive troops Alongside the IDF's activities as part of Operation ‘True Alliance’, the Chief of the General Staff, LTG Eyal Zamir, instructed a broad reinforce",
-      "url": "https://t.me/idfofficial/19704",
-      "lang": "he",
-      "theater": "regional",
-      "verification_tier": "confirmed",
-      "published_at": "2027-01-02T00:33:31+00:00"
-    },
-    {
-      "id": "feed-f8a42d2f038a",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_intl",
-      "source_name": "Al Jazeera",
-      "source_handle": null,
-      "title": "Explosions reported in Tel Aviv and Jerusalem",
-      "excerpt": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-      "lang": "en",
-      "theater": "israel",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T00:24:43+00:00"
-    },
-    {
-      "id": "feed-f63dbd5ffaa6",
-      "campaign_id": "true_alliance_2027",
-      "platform": "official",
-      "source_name": "דובר צה\"ל (טלגרם)",
-      "source_handle": "@idfofficial",
-      "title": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a preca",
-      "excerpt": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel. In the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they ",
-      "url": "https://t.me/idfofficial/19703",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "confirmed",
-      "published_at": "2027-01-02T00:24:15+00:00"
-    },
-    {
       "id": "feed-5ea6efcf2a71",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -5363,20 +5371,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T00:13:00+00:00"
-    },
-    {
-      "id": "feed-7114b44fae16",
-      "campaign_id": "true_alliance_2027",
-      "platform": "official",
-      "source_name": "דובר צה\"ל (טלגרם)",
-      "source_handle": "@idfofficial",
-      "title": "IDF: First footage of Israeli Air Force aircraft taking off for targeted strikes in Iran Attached is footage: https://bit.ly/3YZfH1t Attached are photos: https://idfanc.activetrail",
-      "excerpt": "IDF: First footage of Israeli Air Force aircraft taking off for targeted strikes in Iran Attached is footage: https://bit.ly/3YZfH1t Attached are photos: https://idfanc.activetrail.biz/ANS020120274567",
-      "url": "https://t.me/idfofficial/19702",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "confirmed",
-      "published_at": "2027-01-02T00:11:00+00:00"
     },
     {
       "id": "feed-8cb73771a232",
