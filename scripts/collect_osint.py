@@ -61,17 +61,20 @@ RSS_SOURCES = [
 
 # ─── ערוצי טלגרם ציבוריים (t.me/s/<channel>, 100% חינמי ללא התחברות) ─────────
 TELEGRAM_CHANNELS = [
-    {"name": "דובר צה\"ל (טלגרם)",     "handle": "idfofficial",           "platform": "official",  "lang": "he", "trust": "official"},
-    {"name": "כאן חדשות (טלגרם)",      "handle": "kann_news",             "platform": "telegram",  "lang": "he", "trust": "news"},
-    {"name": "אבו עלי אקספרס",         "handle": "abualiexpress",         "platform": "telegram",  "lang": "he", "trust": "osint"},
-    {"name": "עמית סגל",               "handle": "amitsegal",             "platform": "telegram",  "lang": "he", "trust": "news"},
-    {"name": "דורון קדוש",             "handle": "doronkadosh",           "platform": "telegram",  "lang": "he", "trust": "news"},
-    {"name": "צבע אדום / כומתה",       "handle": "cumtaalerts",           "platform": "sensor",    "lang": "he", "trust": "official"},
-    {"name": "Aurora Intel",           "handle": "auroraintel",           "platform": "telegram",  "lang": "en", "trust": "osint"},
-    {"name": "Clash Report",           "handle": "clashreport",           "platform": "telegram",  "lang": "en", "trust": "osint"},
-    {"name": "OSINTdefender",          "handle": "OSINTdefender",         "platform": "telegram",  "lang": "en", "trust": "osint"},
-    {"name": "Iran International TG",  "handle": "IranintlTV",            "platform": "telegram",  "lang": "en", "trust": "news"},
-    {"name": "Middle East Spectator",  "handle": "Middle_East_Spectator", "platform": "telegram",  "lang": "en", "trust": "social_unverified"},
+    {"name": "פיקוד העורף (התרעות חיות)", "handle": "PikudHaOref_all",       "platform": "sensor",    "lang": "he", "trust": "official"},
+    {"name": "דובר צה\"ל (טלגרם)",        "handle": "idfofficial",           "platform": "official",  "lang": "he", "trust": "official"},
+    {"name": "חדשות 12 (מבזקים)",         "handle": "N12LIVE",               "platform": "telegram",  "lang": "he", "trust": "news"},
+    {"name": "ידיעות אחרונות (מבזקים)",    "handle": "yediotnews25",          "platform": "telegram",  "lang": "he", "trust": "news"},
+    {"name": "אבו עלי אקספרס",            "handle": "abualiexpress",         "platform": "telegram",  "lang": "he", "trust": "osint"},
+    {"name": "Mannie Fabian (ToI)",       "handle": "manniefabian",          "platform": "telegram",  "lang": "en", "trust": "news"},
+    {"name": "כאן חדשות (טלגרם)",         "handle": "kann_news",             "platform": "telegram",  "lang": "he", "trust": "news"},
+    {"name": "עמית סגל",                  "handle": "amitsegal",             "platform": "telegram",  "lang": "he", "trust": "news"},
+    {"name": "דורון קדוש",                "handle": "doronkadosh",           "platform": "telegram",  "lang": "he", "trust": "news"},
+    {"name": "Aurora Intel",              "handle": "auroraintel",           "platform": "telegram",  "lang": "en", "trust": "osint"},
+    {"name": "Clash Report",              "handle": "clashreport",           "platform": "telegram",  "lang": "en", "trust": "osint"},
+    {"name": "OSINTdefender",             "handle": "OSINTdefender",         "platform": "telegram",  "lang": "en", "trust": "osint"},
+    {"name": "Iran International TG",     "handle": "IranintlTV",            "platform": "telegram",  "lang": "en", "trust": "news"},
+    {"name": "Middle East Spectator",     "handle": "Middle_East_Spectator", "platform": "telegram",  "lang": "en", "trust": "social_unverified"},
 ]
 
 # ─── מסנן רלוונטיות ממוקד למערכה מול איראן (מונע רעש/פשיעה/ג'נין) ──────────
@@ -171,6 +174,8 @@ def detect_campaign(iso_ts: str) -> str:
 
 def classify_event_type(text: str, theater: str) -> str:
     t = text.lower()
+    if any(k in t for k in ["🚨", "ירי רקטות וטילים", "חדירת כלי טיס", "התקרבו למרחב מוגן"]):
+        return "alert"
     if any(k in t for k in ["חוסל", "חיסול", "assassinated", "assassination", "killed senior", "supreme leader"]):
         return "assassination"
     if any(k in t for k in ["פגיעה ישירה", "נפילה", "זירת נפילה", "נפצע", "נהרג", "direct hit", "impact", "struck building", "casualties"]):
@@ -311,8 +316,22 @@ def collect_telegram(ch: dict) -> tuple[list, dict]:
         txt = strip_html(text_m.group(1))
         if len(txt) < 18:
             continue
-        # For cumtaalerts (Red Alert channel), every recent alert is relevant during active campaign
-        if ch["handle"] != "cumtaalerts" and not is_campaign_relevant(txt):
+        pub_iso = parse_dt(time_m.group(1))
+        # Reject ancient archived posts from before the 2026 campaign
+        if pub_iso < "2026-02-01":
+            continue
+        # For PikudHaOref_all: keep live rocket/missile/UAV siren alerts (skip all-clear / drill noise)
+        if ch["handle"] == "PikudHaOref_all":
+            if "האירוע הסתיים" in txt or "תרגיל" in txt:
+                continue
+            if not any(k in txt for k in ["ירי רקטות וטילים", "חדירת כלי טיס", "התקרבו למרחב מוגן", "🚨"]):
+                continue
+        elif ch["handle"] in ("N12LIVE", "yediotnews25"):
+            # Allow breaking Israeli siren/missile flashes even if the single-line flash omits the word "איראן"
+            is_siren_flash = any(k in txt for k in ["אזעקות", "אזעקה", "שיגור", "שיגורים", "יירוט", "נפילה", "רסיסים", "טילים", "כטב\"מ"])
+            if not (is_campaign_relevant(txt) or is_siren_flash):
+                continue
+        elif not is_campaign_relevant(txt):
             continue
         items.append({
             "source_name": ch["name"],
@@ -323,7 +342,7 @@ def collect_telegram(ch: dict) -> tuple[list, dict]:
             "title": txt[:180],
             "excerpt": txt[:340],
             "url": post_url,
-            "published_at": parse_dt(time_m.group(1)),
+            "published_at": pub_iso,
         })
     return items, {"name": ch["name"], "platform": ch["platform"], "status": "ok", "count": len(items)}
 
@@ -413,18 +432,23 @@ def cluster_and_merge(curated_events: list, raw_items: list) -> list:
             "published_at": item["published_at"],
         }
 
-        # Check if matches existing event cluster (within 8 hours & < 35 km & same campaign)
+        # Tight 10-minute window for live alerts, 25-minute for missile barrages, 4-hour for strikes
+        max_window_sec = 10 * 60 if ev_type == "alert" else (25 * 60 if ev_type == "launch" else 4 * 3600)
         matched = None
         for ev in events:
             if ev["campaign_id"] != campaign_id:
                 continue
             if ev.get("impact_lat") is None or ev.get("impact_lng") is None:
                 continue
+            if ev_type == "alert" and ev.get("event_type") != "alert":
+                continue
+            if ev_type == "launch" and ev.get("event_type") not in ("alert", "launch"):
+                continue
             try:
                 ev_dt = datetime.fromisoformat(ev["occurred_at"].replace("Z", "+00:00"))
             except Exception:
                 continue
-            if abs((item_dt - ev_dt).total_seconds()) > 8 * 3600:
+            if abs((item_dt - ev_dt).total_seconds()) > max_window_sec:
                 continue
             dist = haversine_km(ev["impact_lat"], ev["impact_lng"], geo["lat"], geo["lng"])
             if dist <= 35.0 and (ev["theater"] == geo["theater"]):
@@ -435,6 +459,8 @@ def cluster_and_merge(curated_events: list, raw_items: list) -> list:
             existing_urls = {s["source_url"] for s in matched["sources"]}
             if src_obj["source_url"] not in existing_urls:
                 matched["sources"].append(src_obj)
+                if item["published_at"] > matched["occurred_at"] and not str(matched["id"]).startswith(("ta27-", "rl26-")):
+                    matched["occurred_at"] = item["published_at"]
                 # Upgrade verification if corroborated by 2+ independent sources
                 unique_names = {s["source_name"] for s in matched["sources"]}
                 if matched["verification_tier"] == "single_source" and len(unique_names) >= 2:
@@ -442,7 +468,8 @@ def cluster_and_merge(curated_events: list, raw_items: list) -> list:
                 if ver == "confirmed":
                     matched["verification_tier"] = "confirmed"
         else:
-            ev_id = "auto-" + hashlib.md5(f"{campaign_id}|{geo['location_name']}|{ev_type}|{item['published_at'][:13]}".encode()).hexdigest()[:12]
+            time_bucket = item["published_at"][:15] if ev_type in ("alert", "launch") else item["published_at"][:13]
+            ev_id = "auto-" + hashlib.md5(f"{campaign_id}|{geo['location_name']}|{ev_type}|{time_bucket}".encode()).hexdigest()[:12]
             events.append({
                 "id": ev_id,
                 "campaign_id": campaign_id,

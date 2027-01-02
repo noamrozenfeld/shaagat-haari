@@ -955,6 +955,20 @@
       white-space: nowrap;
     }
     .pill-btn.on { border-color: rgba(34, 197, 94, 0.55); background: var(--emerald-soft); color: #86efac; }
+    .pill-btn.scan {
+      border-color: rgba(56, 189, 248, 0.55);
+      background: var(--info-soft);
+      color: #7dd3fc;
+      transition: all 0.15s ease;
+    }
+    .pill-btn.scan:hover:not(:disabled) {
+      background: rgba(56, 189, 248, 0.24);
+      border-color: rgba(56, 189, 248, 0.8);
+      color: #fff;
+    }
+    .pill-btn.scan:disabled { opacity: 0.7; cursor: wait; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .spin-ico { display: inline-block; animation: spin 0.9s linear infinite; }
   </style>
 </head>
 <body>
@@ -984,9 +998,10 @@
         </button>
       </div>
 
-      <div class="status-pills">
+      <div class="status-pills" style="flex-wrap:wrap;">
         <span id="dbStatusPill" class="pill info">טוען נתונים...</span>
-        <span id="freshnessPill" class="pill ok">27/27 מקורות</span>
+        <span id="freshnessPill" class="pill ok">30/30 מקורות</span>
+        <button id="manualScanBtn" class="pill-btn scan" type="button" onclick="triggerManualScan()" title="סריקה חיה ומיידית מ-14 מקורות (פיקוד העורף, צה״ל, טלגרם וחדשות)">⚡ סרוק עכשיו</button>
         <button id="alertsToggleBtn" class="pill-btn" type="button">🔔 התרעות</button>
       </div>
     </div>
@@ -1296,6 +1311,18 @@
       <button class="icon-btn" type="button" onclick="closeOverlays()" title="סגור">✕</button>
     </div>
     <div style="padding:14px;">
+      <div class="alert-opt" style="border-color:rgba(56,189,248,0.45);background:rgba(14,28,44,0.9);">
+        <h4>
+          <span>⚡ דחיפת עדכון ידני עכשיו (זמן אמת)</span>
+          <span class="tag v-corroborated">~3 שניות</span>
+        </h4>
+        <p>היו עכשיו התרעות או התפתחות דחופה? לחיצה אחת סורקת בזמן אמת <b>14 מקורות חיים</b> (פיקוד העורף, דובר צה"ל, N12, ידיעות, ynet, מעריב, וואלה, אבו עלי, Clash Report, Iran Intl ו-BBC), מעדכנת מיד את המפה, הפיד, מסד ה-D1 וסוכן ה-AI.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button id="modalScanBtn" class="btn-action" style="border-color:rgba(56,189,248,0.6);background:var(--info-soft);color:#bae6fd;" type="button" onclick="triggerManualScan()">⚡ סרוק ודחוף עדכון עכשיו</button>
+          <span id="manualScanStatus" style="font-family:var(--mono);font-size:0.7rem;color:var(--text-dim);"></span>
+        </div>
+      </div>
+
       <div class="alert-opt">
         <h4>
           <span>🌐 התרעות חיות בדפדפן + צליל</span>
@@ -1304,7 +1331,7 @@
         <p>בודק אוטומטית כל 2 דקות אם נכנסו אירועים חדשים ושולח התראת מערכת + חלונית צפה.</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button id="enableBrowserAlertsBtn" class="btn-action" type="button" onclick="toggleBrowserAlerts()">🔔 הפעל התרעות דפדפן</button>
-          <button class="btn-action btn-orange" type="button" onclick="checkUpdatesNow(true)">🔄 בדוק עדכונים עכשיו</button>
+          <button class="btn-action btn-orange" type="button" onclick="checkUpdatesNow(true)">🔄 רענן מ-D1</button>
         </div>
       </div>
 
@@ -1326,8 +1353,8 @@
       </div>
 
       <div class="alert-opt" style="margin-bottom:0;">
-        <h4><span>🔄 ריענון אוטומטי</span><span id="lastPollLabel" style="font-family:var(--mono);font-size:0.7rem;color:var(--text-dim);">כל 2 דקות</span></h4>
-        <p style="margin-bottom:0;">מאגר ה-OSINT נסרק אוטומטית כל 20 דקות מ-27 מקורות ומסונכרן ל-Cloudflare D1.</p>
+        <h4><span>🔄 קצב עדכון אוטומטי</span><span id="lastPollLabel" style="font-family:var(--mono);font-size:0.7rem;color:var(--text-dim);">כל 15 דקות</span></h4>
+        <p style="margin-bottom:0;">סריקה אוטומטית מלאה כל <b>15 דקות</b> מ-30 מקורות + בדיקה בדפדפן כל 2 דקות + סריקה ידנית מיידית בכל עת.</p>
       </div>
     </div>
   </section>
@@ -2277,6 +2304,82 @@
       const lbl = document.getElementById("lastPollLabel");
       if (lbl) lbl.textContent = "נבדק ב-" + new Date().toLocaleTimeString("he-IL", { hour: "2-digit", minute: "2-digit" });
       if (manual) showToast("✅ הנתונים רועננו מ-Cloudflare D1");
+    };
+
+    const REFRESH_ENDPOINT = location.hostname.endsWith("pages.dev")
+      ? "/api/refresh"
+      : "https://iran-radar.pages.dev/api/refresh";
+
+    window.triggerManualScan = async function () {
+      const topBtn = document.getElementById("manualScanBtn");
+      const modBtn = document.getElementById("modalScanBtn");
+      const statusEl = document.getElementById("manualScanStatus");
+      if (topBtn && topBtn.disabled) return;
+
+      const setBusy = (busy) => {
+        if (topBtn) {
+          topBtn.disabled = busy;
+          topBtn.innerHTML = busy ? '<span class="spin-ico">⏳</span> סורק...' : "⚡ סרוק עכשיו";
+        }
+        if (modBtn) {
+          modBtn.disabled = busy;
+          modBtn.innerHTML = busy ? '<span class="spin-ico">⏳</span> סורק 14 מקורות חיים...' : "⚡ סרוק ודחוף עדכון עכשיו";
+        }
+      };
+
+      setBusy(true);
+      if (statusEl) statusEl.textContent = "סורק פיקוד העורף, צה\"ל וחדשות...";
+      showToast("⚡ סורק עכשיו 14 מקורות OSINT והתרעות בזמן אמת...");
+
+      try {
+        const res = await fetch(REFRESH_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+        });
+        const j = await res.json();
+        if (!res.ok || !j.ok || !j.data) throw new Error(j.error || "שגיאה בסריקה החיה");
+
+        const snap = j.data;
+        const incomingEvents = (snap.events || []).filter(e => (e.sources || []).length > 0);
+        state.campaigns = snap.campaigns || state.campaigns;
+        state.events = incomingEvents;
+        state.casualties = snap.casualties || state.casualties;
+        state.osintFeed = snap.osint_feed || state.osintFeed;
+        state.pipeline = snap.pipeline || state.pipeline;
+        state.dataMode = "d1";
+        renderAll();
+
+        try {
+          localStorage.setItem(SEEN_KEY, JSON.stringify(incomingEvents.map(e => e.id).slice(0, 400)));
+        } catch (e) {}
+
+        const nowStr = new Date().toLocaleTimeString("he-IL", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+        const lbl = document.getElementById("lastPollLabel");
+        if (lbl) lbl.textContent = "נסרק ב-" + nowStr;
+
+        const sec = ((j.duration_ms || 0) / 1000).toFixed(1);
+        if (j.cached) {
+          const msg = `⏱️ נסרק ממש הרגע (${nowStr}) — אפשר לסרוק שוב בעוד ${j.cooldown_remaining_s || 10} שנ׳`;
+          if (statusEl) statusEl.textContent = msg;
+          showToast(msg);
+        } else if ((j.new_events || 0) > 0 || (j.new_feed_items || 0) > 0) {
+          if (alertsEnabled) playChime();
+          const topNote = j.latest_event ? ` · ${j.latest_event.location_name}` : "";
+          const msg = `⚡ הושלם ב-${sec} שנ׳ (${j.sources_ok}/${j.sources_total} מקורות): +${j.new_events} אירועים, +${j.new_feed_items} מבזקים${topNote}`;
+          if (statusEl) statusEl.textContent = `עודכן ב-${nowStr} (+${j.new_events} אירועים)`;
+          showToast(msg);
+        } else {
+          const msg = `✅ נסרקו ${j.sources_ok}/${j.sources_total} מקורות חיים ב-${sec} שנ׳ — המערכת עדכנית (${nowStr})`;
+          if (statusEl) statusEl.textContent = `עדכני (${nowStr})`;
+          showToast(msg);
+        }
+      } catch (err) {
+        const msg = "⚠️ שגיאה בסריקה ידנית: " + (err.message || err);
+        if (statusEl) statusEl.textContent = msg;
+        showToast(msg);
+      } finally {
+        setBusy(false);
+      }
     };
 
     window.copyNtfyTopic = function () {

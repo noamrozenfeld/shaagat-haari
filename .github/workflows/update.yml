@@ -2,7 +2,7 @@ name: Update OSINT Dashboard (Free $0)
 
 on:
   schedule:
-    - cron: '*/20 * * * *'    # כל 20 דקות — 100% חינמי (0$ API, ללא Anthropic)
+    - cron: '*/15 * * * *'    # כל 15 דקות — 100% חינמי (0$ API, ללא Anthropic)
   workflow_dispatch:
 
 concurrency:
