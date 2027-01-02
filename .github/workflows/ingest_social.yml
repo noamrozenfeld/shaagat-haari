@@ -1,0 +1,57 @@
+name: Quick-Ingest Social Post (IG / FB / X)
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'קישור מלא לפוסט (Instagram / Facebook / X / YouTube / Telegram)'
+        required: true
+        type: string
+      title:
+        description: 'תיאור קצר בעברית (מיקום + מה רואים בפוסט)'
+        required: true
+        type: string
+      location:
+        description: 'מיקום (למשל: תל אביב, טהראן, דובאי, ירושלים)'
+        required: false
+        default: ''
+        type: string
+      verification:
+        description: 'רמת אימות'
+        required: true
+        default: 'unverified'
+        type: choice
+        options:
+          - unverified
+          - corroborated
+          - confirmed
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Ingest social URL and sync to Supabase
+        env:
+          SOCIAL_URL: ${{ inputs.url }}
+          SOCIAL_TITLE: ${{ inputs.title }}
+          SOCIAL_LOCATION: ${{ inputs.location }}
+          SOCIAL_VERIFICATION: ${{ inputs.verification }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 scripts/ingest_social.py
+      - name: Commit updated data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/manual_social.json data/dashboard_data.json
+          git diff --staged --quiet && exit 0
+          git commit -m "osint: הוספת פוסט רשת חברתית"
+          git push origin main

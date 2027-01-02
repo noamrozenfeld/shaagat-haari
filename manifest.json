@@ -1,0 +1,11 @@
+{
+  "name": "דשבורד OSINT — המערכה מול איראן",
+  "short_name": "OSINT איראן",
+  "description": "מערכת מודיעין גלוי (OSINT) רב-מקורית למעקב אחר המערכה מול איראן — שיגורים, נפילות, נפגעים מכל לאום ורשתות חברתיות",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060b11",
+  "theme_color": "#0b131e",
+  "dir": "rtl",
+  "lang": "he"
+}
