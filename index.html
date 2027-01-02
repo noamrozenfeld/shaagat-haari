@@ -776,7 +776,7 @@
         top: auto;
         right: 0;
         left: 0;
-        width: 100vw;
+        width: 100%;
         height: 86vh;
         height: 86dvh;
         border-right: none;
@@ -2366,8 +2366,12 @@
         const data = await res.json();
         if (!res.ok || data.error) throw new Error(data.error || "שגיאת שרת");
 
+        const srcChips = (data.sources || []).length
+          ? `<div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;padding-top:7px;border-top:1px solid var(--border-soft);">${data.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener" class="src-chip">↗ ${esc(s.name)}</a>`).join("")}</div>`
+          : "";
         loadDiv.innerHTML =
           renderMarkdownSafe(data.answer) +
+          srcChips +
           `<div class="msg-meta">🤖 Cloudflare AI · מבוסס על ${data.events_count || 0} אירועים · עודכן ${esc(fmtTime(data.updated_at))}</div>`;
         aiHistory.push({ role: "user", content: q }, { role: "assistant", content: data.answer });
       } catch (err) {
