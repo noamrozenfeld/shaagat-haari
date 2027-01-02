@@ -569,9 +569,12 @@ async function saveD1Snapshot(env, snapshot) {
 }
 
 async function fetchUpstreamSnapshot() {
-  for (const url of [`${GITHUB_RAW_DATA}?t=${Date.now()}`, `${GITHUB_PAGES_ORIGIN}/data/dashboard_data.json?t=${Date.now()}`]) {
+  for (const url of [`${GITHUB_RAW_DATA}?nocache=${Date.now()}`, `${GITHUB_PAGES_ORIGIN}/data/dashboard_data.json?nocache=${Date.now()}`]) {
     try {
-      const res = await fetch(url, { headers: { "User-Agent": UA }, cf: { cacheTtl: 30 } });
+      const res = await fetch(url, {
+        headers: { "User-Agent": UA, "Cache-Control": "no-cache" },
+        cf: { cacheTtl: 0, cacheEverything: false },
+      });
       if (res.ok) {
         const j = await res.json();
         if (j && Array.isArray(j.events)) return j;
@@ -581,17 +584,64 @@ async function fetchUpstreamSnapshot() {
   return null;
 }
 
+function mergeCampaignStats(baseSnap, upSnap) {
+  if (!baseSnap || !upSnap) return baseSnap || upSnap;
+  const upCamps = Array.isArray(upSnap.campaigns) ? upSnap.campaigns : [];
+  const baseCamps = Array.isArray(baseSnap.campaigns) ? baseSnap.campaigns : [];
+  const byId = new Map(baseCamps.map((c) => [c.id, { ...c, stats: { ...(c.stats || {}) } }]));
+  for (const uc of upCamps) {
+    const existing = byId.get(uc.id);
+    if (!existing) {
+      byId.set(uc.id, uc);
+      continue;
+    }
+    const mergedIds = Array.from(
+      new Set([...(existing.stats.idf_barrage_ids || []).map(String), ...((uc.stats && uc.stats.idf_barrage_ids) || []).map(String)])
+    ).sort((a, b) => Number(a) - Number(b));
+    const latestBarrage =
+      (existing.stats.idf_last_barrage_at || "") >= ((uc.stats && uc.stats.idf_last_barrage_at) || "")
+        ? existing.stats.idf_last_barrage_at || ""
+        : (uc.stats && uc.stats.idf_last_barrage_at) || "";
+    const count = Math.max(
+      mergedIds.length,
+      Number((uc.stats && uc.stats.idf_barrage_count) || 0),
+      Number(existing.stats.idf_barrage_count || 0)
+    );
+    const mergedStats = {
+      ...(uc.stats || {}),
+      idf_barrage_ids: mergedIds,
+      idf_barrage_count: count,
+      idf_last_barrage_at: latestBarrage,
+    };
+    if (uc.id === "true_alliance_2027" && count > 0) {
+      mergedStats.missile_waves_il = `${count} מטחים · עשרות טילים`;
+      let lastIst = "";
+      if (latestBarrage) {
+        const d = new Date(latestBarrage);
+        if (!isNaN(d.getTime())) {
+          const ist = new Date(d.getTime() + 2 * 3600 * 1000);
+          lastIst = ` · מטח אחרון ${String(ist.getUTCHours()).padStart(2, "0")}:${String(ist.getUTCMinutes()).padStart(2, "0")}`;
+        }
+      }
+      mergedStats.missile_waves_sub = `ספירה אוטומטית מהודעות דובר צה"ל (מ-01:20${lastIst})`;
+    }
+    byId.set(uc.id, { ...uc, stats: mergedStats });
+  }
+  return { ...baseSnap, campaigns: Array.from(byId.values()) };
+}
+
 async function getBestSnapshot(env) {
   const [d1Snap, upSnap] = await Promise.all([readD1Snapshot(env), fetchUpstreamSnapshot()]);
   const d1Ts = (d1Snap && d1Snap.pipeline && d1Snap.pipeline.ran_at) || "";
   const upTs = (upSnap && upSnap.pipeline && upSnap.pipeline.ran_at) || "";
 
   if (d1Snap && (!upSnap || d1Ts >= upTs)) {
-    return { snap: d1Snap, store: "d1-live" };
+    return { snap: upSnap ? mergeCampaignStats(d1Snap, upSnap) : d1Snap, store: "d1-live" };
   }
   if (upSnap) {
-    await saveD1Snapshot(env, upSnap);
-    return { snap: upSnap, store: "d1-synced" };
+    const merged = d1Snap ? mergeCampaignStats(upSnap, d1Snap) : upSnap;
+    await saveD1Snapshot(env, merged);
+    return { snap: merged, store: "d1-synced" };
   }
   return { snap: null, store: "unavailable" };
 }
@@ -629,7 +679,8 @@ async function handleRefresh(env) {
 
   const d1Ts = (d1Snap && d1Snap.pipeline && d1Snap.pipeline.ran_at) || "";
   const upTs = (upSnap && upSnap.pipeline && upSnap.pipeline.ran_at) || "";
-  const baseSnap = d1Snap && (!upSnap || d1Ts >= upTs) ? d1Snap : upSnap || d1Snap;
+  const chosenBase = d1Snap && (!upSnap || d1Ts >= upTs) ? d1Snap : upSnap || d1Snap;
+  const baseSnap = chosenBase && upSnap ? mergeCampaignStats(chosenBase, upSnap) : chosenBase;
 
   if (!baseSnap) {
     return jsonResponse({ ok: false, error: "לא ניתן לטעון את מאגר הבסיס כרגע" }, 502);
