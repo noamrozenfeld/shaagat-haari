@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T08:33:07.844571+00:00",
+  "updated_at": "2027-01-02T08:40:21.815347+00:00",
   "pipeline": {
-    "ran_at": "2027-01-02T08:33:07.844571+00:00",
+    "ran_at": "2027-01-02T08:40:21.815347+00:00",
     "sources_checked": 27,
     "sources_ok": 27,
-    "items_ingested": 212,
-    "events_upserted": 54,
+    "items_ingested": 215,
+    "events_upserted": 55,
     "source_health": [
       {
         "name": "ynet",
@@ -83,7 +83,7 @@
         "name": "Google News (AR)",
         "platform": "news_regional",
         "status": "ok",
-        "count": 21
+        "count": 19
       },
       {
         "name": "Google News (FA)",
@@ -113,7 +113,7 @@
         "name": "אבו עלי אקספרס",
         "platform": "telegram",
         "status": "ok",
-        "count": 7
+        "count": 8
       },
       {
         "name": "עמית סגל",
@@ -149,7 +149,7 @@
         "name": "OSINTdefender",
         "platform": "telegram",
         "status": "ok",
-        "count": 6
+        "count": 9
       },
       {
         "name": "Iran International TG",
@@ -161,7 +161,7 @@
         "name": "Middle East Spectator",
         "platform": "telegram",
         "status": "ok",
-        "count": 7
+        "count": 8
       },
       {
         "name": "USGS Seismic",
@@ -181,20 +181,20 @@
       "started_at": "2027-01-01T21:00:00Z",
       "ended_at": null,
       "banner_title": "🔴 המערכה הנוכחית פעילה — מבצע \"ברית אמת\" (ינואר 2027)",
-      "banner_summary": "ארה\"ב וישראל חידשו ב-1–2 בינואר 2027 תקיפות רחבות באיראן (טהראן, משהד, פורדו, קום, אספהאן, כרג׳ ואי משמרות המהפכה). איראן משגרת גלי טילים בליסטיים לעבר ישראל ומדינות המפרץ; יירוטים מעל ישראל וירדן, פגיעה במזרח ירושלים ו-108 פצועים קל בדרך למרחב מוגן.",
+      "banner_summary": "ארה\"ב וישראל חידשו ב-1–2 בינואר 2027 תקיפות מסיביות על מאות מטרות ב-28 מתוך 31 מחוזות איראן (כולל פורדו, משהד, טהראן, בנדר עבאס ואי משה\"מ); קישוריות האינטרנט באיראן צנחה ל-8%. איראן משגרת כבר מעל 9 שעות גלי טילים בליסטיים וכטב\"מים לעבר ישראל, ירדן, האמירויות, סעודיה, בחריין וקפריסין.",
       "is_default": true,
       "stats": {
-        "missile_waves_il": "5+ גלי שיגור",
-        "missile_waves_sub": "זוהו ע\"י צה\"ל בבוקר 2.1 (04:48–07:28)",
+        "missile_waves_il": "15+ מטחים · עשרות טילים",
+        "missile_waves_sub": "גלי ירי רצופים מעל 9 שעות (מ-01:20 בלילה) לכל הארץ — צה\"ל / ToI",
         "killed_il": "0",
-        "killed_il_sub": "נכון ל-2.1 בבוקר (מד\"א / JPost)",
+        "killed_il_sub": "נכון ל-2.1 ~10:30 (מד\"א / ToI)",
         "wounded_il": "109+",
-        "wounded_il_sub": "1 קשה במזרח י-ם + 108 קל בדרך לממ\"ד",
-        "killed_regional": "23+ (ראשוני)",
-        "killed_regional_sub": "13+ באיראן (כולל ג׳לילי ובאקרי כני), 10 בעיראק",
-        "targets_struck": "7+ מוקדים באיראן",
-        "targets_sub": "טהראן, משהד, פורדו, קום, אספהאן, כרג׳, אי משה\"מ",
-        "source_url": "https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/"
+        "wounded_il_sub": "1 קשה במזרח י-ם + 108 קל בדרך לממ\"ד (67 פונו)",
+        "killed_iran_axis": "26+ (ראשוני)",
+        "killed_iran_axis_sub": "13+ באיראן (כולל ג׳לילי, באקרי כני ו-4 בבנדר עבאס) + 13 בעיראק",
+        "targets_struck": "מאות מטרות · 28 מחוזות",
+        "targets_sub": "28/31 מחוזות באיראן הותקפו · אינטרנט באיראן ב-8% (NetBlocks)",
+        "source_url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
       }
     },
     {
@@ -214,8 +214,8 @@
         "killed_il_sub": "אזרחים, נתינים זרים וחיילי צה\"ל (כלל הזירות)",
         "wounded_il": "7,841",
         "wounded_il_sub": "פונו לבתי חולים (משרד הבריאות / ויקיפדיה)",
-        "killed_regional": "9,057–15,378",
-        "killed_regional_sub": "סה\"כ רב-לאומי מתועד (איראן, לבנון, תימן, עיראק, המפרץ, ארה\"ב)",
+        "killed_iran_axis": "7,500–13,000+",
+        "killed_iran_axis_sub": "איראן (כולל 50+ בכירים וח׳אמנאי), חיזבאללה, עיראק ותימן",
         "targets_struck": "17,000+ מטרות",
         "targets_sub": "איראן, לבנון ומערך השיגור (צה\"ל / CENTCOM)",
         "source_url": "https://he.wikipedia.org/wiki/%D7%9E%D7%91%D7%A6%D7%A2_%D7%A9%D7%90%D7%92%D7%AA_%D7%94%D7%90%D7%A8%D7%99"
@@ -292,6 +292,137 @@
           "lang": "en",
           "headline": "Trump and Israeli Prime Minister Gadi Eisenkot secretly agreed on December 22 to launch a new military campaign against Iran, Axios reports. Qatar, Saudi Arabia and the UK unsucces",
           "published_at": "2027-01-02T07:07:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ta27-014-iaea-fordow-confirmed",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T08:18:00Z",
+      "title_he": "סבא\"א (IAEA): איראן אישרה רשמית פגיעות במתקן הגרעין בפורדו",
+      "summary_he": "הסוכנות הבינלאומית לאנרגיה אטומית (IAEA) הודיעה כי איראן אישרה רשמית שמתקן העשרת האורניום בפורדו הותקף; לא דווח על דליפת קרינה.",
+      "event_type": "strike_iran",
+      "weapon_type": "airstrike",
+      "theater": "iran",
+      "location_name": "פורדו",
+      "impact_lat": 34.8845,
+      "impact_lng": 50.9981,
+      "geo_precision": "exact",
+      "origin_name": "כוחות ארה\"ב וישראל",
+      "origin_lat": 24.5,
+      "origin_lng": 60.0,
+      "verification_tier": "confirmed",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": true,
+      "sources": [
+        {
+          "source_name": "Reuters / Times of Israel",
+          "source_url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+          "platform": "news_intl",
+          "lang": "en",
+          "headline": "UN watchdog IAEA says Iran confirms attacks on Fordo nuclear facility; no radiation reported",
+          "published_at": "2027-01-02T08:22:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ta27-012-riyadh-embassy-drones",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T08:15:00Z",
+      "title_he": "ריאד (סעודיה): שגרירות ארה\"ב נפגעה מכטב\"מים; 2 טילים בליסטיים יורטו",
+      "summary_he": "לפי מקורות שדיווחו ל-AFP, שגרירות ארה\"ב בריאד נפגעה מכטב\"מים; קודם לכן אישרה סעודיה כי יירטה 2 טילים בליסטיים ששוגרו מאיראן.",
+      "event_type": "hit",
+      "weapon_type": "uav",
+      "theater": "gulf",
+      "location_name": "ריאד / ערב הסעודית",
+      "impact_lat": 24.7136,
+      "impact_lng": 46.6753,
+      "geo_precision": "city",
+      "origin_name": "דרום איראן (שיראז / בנדר עבאס)",
+      "origin_lat": 28.9234,
+      "origin_lng": 52.5837,
+      "verification_tier": "corroborated",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [
+        "ארצות הברית",
+        "ערב הסעודית"
+      ],
+      "is_featured": true,
+      "sources": [
+        {
+          "source_name": "Times of Israel / AFP",
+          "source_url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+          "platform": "news_il",
+          "lang": "en",
+          "headline": "US embassy in Riyadh hit by drones, sources say",
+          "published_at": "2027-01-02T08:20:00Z"
+        },
+        {
+          "source_name": "וואלה חדשות",
+          "source_url": "https://www.walla.co.il/news/breaking-news/383969083",
+          "platform": "news_il",
+          "lang": "he",
+          "headline": "סעודיה: יירטנו שני טילים בליסטיים ששוגרו מאיראן",
+          "published_at": "2027-01-02T06:09:05+00:00"
+        },
+        {
+          "source_name": "Google News (AR)",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPaWZtTVlaVjhPU2NERkNQQWxNbTZ2LVpmZDlEcWRPRmlDa3J4Tkc4cEtOcW9qNWFzalVIZXVBUjdESlZsVngtWVJWNUJMREttZTM0alBUek44Q3RWVFBlVW54Ql84VnRmdG1zYTA3RWJVU0IyV1NHeURxZFZEMEpFbVlIU2M4R2ZDU2Q4cmMxdENtSjZ1SzNNc3FtUDdmeE0wNTRWVEFPb08xT1dob3FpdFFFU0VYbDA4SW43V0JYcU9RYVNzbklWcVJhMG52Y1JKdjlvYXIzYmQwVVRlY0RYYVpzUFQ1WV9DN09CN1kyWHl3YmNabHRSR1A5ZllVVjU1UDNnY2tsbVNKR2NWUEszdDhtNG11Y3BkX3Voa20yNHdKaTVfaXo2bGlvSkRRQVZVZHdGdWszaVVwMTFTTVB5YWZud08wUkhQZ3hpU0pRWEZoeVU4VUFyLXlxaWE2OU1pY0VQd3BuN0UxXzhXSXloU05jSzFEVEFVU3k0XzFMY0dKTlJoMjkwSTAyY0dYLWFYNjFISG81ZHRlckxfZTQ2dXMtcDlpd0pVOFhBN2lpdWtUOVF0OEVXNl9TREhKVy1aM1lyekhtQ1hMekRxZUhuQ0p5UUM0U2g1R2xHeld3dWlwSF9YSmNSWEcwTkdrYVo1V2tyc01FSDZ3MEt1VGdhbGlENF91YjNpLW1RdFc0cVVXV0xVMnRHQzFaVE9RaURCc0d1VXVBd0dPQ1FRckhySXVZZUZRUVNNOXMyWkpPTjE1Zw?oc=5",
+          "platform": "news_regional",
+          "lang": "ar",
+          "headline": "السعودية: دمرنا صواريخ باليستية إيرانية ونحتفظ بحق الرد - صحيفة الخليج",
+          "published_at": "2027-01-02T08:33:51+00:00"
+        },
+        {
+          "source_name": "Google News (AR)",
+          "source_url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPX0ZZM2s0ZGZLNmhMclhlR01pX25SMHE0cjVMbVZMWTdyclBfdFRIVUhZVk1ZdWJpOWxnVkthSVRSeENsN3VLRXNNN1I0WXR4Y1RIcXplaVZkZ0xoRnZRMTVjM3lSQ2tvYnp5Q19INU9FTGx1TlRjanFVRElsY3hPZFhDa1JmcnRXTW9JWXdLdjVEN2l5MXRtdDVlRm9Vd0JucVJWRWt4VzFMdTYyYzl5Mnp0WkdmdjR6UFgtN2hZcS0zX2htVHdMdlk2ZDNlZTV2WnAxb3F5SmRONDVSYVRKNjcyVVVzRVVjem51MElRQnpLVG1TX0dCSkVYOG5iTzZxQ2EwYkxXc25yMml6d19iVGVWeFE3UzFnMHpzbWw5S256YmpWTTBhUWNySXdyS0dwQ0VVbGZXVVROLWVKc1U3cUFpQTJVMFJ0cGNwekRuOVRsZFN2eFV0eVBKRlMxblNqT19BZ3hocFpMR2E2Y0dmMndiNUtoLTFybXpBZ01QdWRTNkh4VG9lSGJVaVFMUzhNN0p5MUtOeDc0ZWdEYm1YZVVCeURVNHIxUzFwRi1SS2g3UXY4R2pHUC1mbHRhaTNGd0FnVUd3UDJGa2k3cHF0OXg3alJLWjBreGI1aUM1RdIB5ANBVV95cUxPaHl2NHlpWnVGcjlNczJuQWE0N09tWWJkRGFGbXV1ZDh6RlVGMzZuU3BPQnVtLThkTlJ3M1R2aVl1MUdzVW9vYzBjQW01Szczb0VBc0VYMmJvRjZBYlgzcW1ZTFJBbzRrdFB2ZWVoUWR4UjJvVV95TkpFUjN3TUg5YkV2NmJWOUpfblU1VHhGNjFoTEtCcUdVNkJNQzdsR0hTT1BXbzZCNFBaYjNjMGhtTlRBZTNYZ0JndEhxRHd1MkVvQ3dwT29lX1owNl9GZDY5RTczelJXdmVpSG82X203eXN5VU5rXzNUSm95SnlEVkNOODBlempUTUZBbkVHUG1GVU9TSEFaSGlrYmlRYlVCRmMwZ0dfMFktYlZ4MGE5bTk4QUJWdXRsRWVHT092ZlZDSS1ueG01NUlRTVRiOGFWSXVER1pHWWg4RlVyR0xPX19DNWtuczB2LXRDS1lmOUcza0dIOU5VQksza2U1UHhmdzZkVkxOeFFoR1lFZ2hpWjM4bFVxZk9wZi13YktNdnQwLU1VdDhuUkQ4Umw3U1d4MURyd0dDV19ka1ZFVjNsZlBnTU1sVUlnU3FXUG9qRmVZLWhLM05kUk5vMFEwQjFiNmVIWkN6bVoteEc0UVA0REZLdlZr?oc=5",
+          "platform": "news_regional",
+          "lang": "ar",
+          "headline": "الدفاعات السعودية تعترض صاروخين باليستيين أُطلقا من إيران - سكاي نيوز عربية",
+          "published_at": "2027-01-02T06:16:56+00:00"
+        },
+        {
+          "source_name": "Google News (AR)",
+          "source_url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQbF95bEE1U0tUcTd4VEVIUWJFQXVjU2J0YXB1VGg2M3V4WkdLNEZvVENSbVM1RHNLaC1Ta0tWRVlCbThBN0pOLXdFMEttTm5IQ0tDT1FpNEFzTzlSNEZtNEJrMG0xY3JoSDRzQzhuWlVCaFJmREtQWHVQTUcyb3Z6TUJYY1Y5b1dhVDN5YVFCalg5YmdELVVhLUNUcXJYMmxESFV1LTFXNnZibk95ekduVkQ5Q2lNTTJkcWVzV1pQNklHTVJOdFdmT0pOZzZJTzNqZmw2VVZaMVRQSUtFTFlJaVlCRW0xZEd6bVVXR3FIVlJtM2Ftd3dzZElqWG5uNDVLLVVtQkJQNTRYS1phS3JsNkg5T3pCVXo0Y0w3Sk42QTFTd0ZYY0tHVV93YVBmUHgxVGZVZExsYU9IRjJuNllEMmZXUjB2SUpydDFYUEV2eVlLZFFqVmRkRWR3VDNONUFKNWVEZkJpZEEzUTB3TVd0TzdwRUNMZTVoS2E3dGc5cGt5UEs5eXJ5WkUyWC0yVGxz0gGWA0FVX3lxTE1NZ0pnaVUxclBfQnlmQk5yTnE0RWl6Uy1OQ3A4enE4Z3BNNndRc2tBSDVPYlJFV1ZhWDdSNnZNMVVCbGp2WmhLU2Y5NDVBSTdyb1RWc2dlWFVRbnBNWnV4QUcxTmZfbFprZmdpdVRsWUFKYUVWRVlkM1pfdkdTV2lFSkw0WkdQUDVEbWQ5NmZKc21CUm5YMk1zSkdlN1BoM2RLXzFXdHZrWk9KWk1Wc3I0bVJ1czRsS1lLcXIzSVNDOWNkV2xnVXJGekJVU1ZtWG9TTE1SdDg0aDA4XzgxR3NTQXEyVjBVTmcxMTFYaEdzd2U3SHBXVGNVTWNLU0UycDBDOW1ac0dDUXRaNDhqVjVTTHlJaW8xdjYtYll6NXAwZXRIbU10aV9YQXZONjgtdmxDd3ltMW05YmJQcVM1TF9GcDZpbFZzTGpjZ0s5NDA5LTR4N0lLTXdQTjl3eXlZc0c0WXVCYW9tRGN3SWdybktQYllUcmplR05JQlJWLUpDdUkzRWpQODhuVkFzcll4b0prSWs1Qmc?oc=5",
+          "platform": "news_regional",
+          "lang": "ar",
+          "headline": "السعودية تعلن اعتراض وتدمير 5 صواريخ إيرانية - سكاي نيوز عربية",
+          "published_at": "2027-01-02T01:43:20+00:00"
+        },
+        {
+          "source_name": "Google News (AR)",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVlBqY2pMdk5YUlJQd2NJeFhzMUtKVDQzLVBpNjBJT2x1aENNZDVDbnQwNkpfWWRZMUEyYW96andkVm8wQ3pVTVN1SWFnVURJWnR4WXAwWWNQMWU2alpOZGJIMW1BVk1GZlpRWGhNVm1hUEo3dVp5MzlXcw?oc=5",
+          "platform": "news_regional",
+          "lang": "ar",
+          "headline": "السعودية تعترض 7 صواريخ أطلقت من إيران وتؤكد احتفاظها بحق الرد | رويترز - Reuters",
+          "published_at": "2027-01-02T06:51:18+00:00"
+        },
+        {
+          "source_name": "אבו עלי אקספרס",
+          "source_url": "https://t.me/abualiexpress/136415",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "איראן תקפה שבע מדינות בשעות האחרונות, בתגובה למתקפה עליה : מאז תחילת המתקפה הלילה, איראן שיגרה טילים לעבר שבע מדינות במזרח התיכון, בהן ישראל ושש מדינות ערב. להלן תמונת המצב על פי ה",
+          "published_at": "2027-01-02T08:05:32+00:00"
+        },
+        {
+          "source_name": "Middle East Spectator",
+          "source_url": "https://t.me/Middle_East_Spectator/39122",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "— ❗️ 🇸🇦 / 🇮🇷 BREAKING: Iranian ballistic missiles are striking industrial areas in Riyadh without alerts being activated @Middle_East_Spectator",
+          "published_at": "2027-01-02T08:33:50+00:00"
+        },
+        {
+          "source_name": "Middle East Spectator",
+          "source_url": "https://t.me/Middle_East_Spectator/39123",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "— ❗️ 🇸🇦 / 🇮🇷 BREAKING: Iranian ballistic missiles are striking industrial areas in Riyadh without alerts being activated @Middle_East_Spectator",
+          "published_at": "2027-01-02T08:36:13+00:00"
         }
       ]
     },
@@ -462,12 +593,60 @@
           "published_at": "2027-01-02T01:55:41+00:00"
         },
         {
-          "source_name": "BBC Middle East",
-          "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-          "platform": "news_intl",
+          "source_name": "Google News (עברית)",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80MkR2S3d2SS1VWU83M1JlTW5NY2ZqeDAtY1pFNFRKeWFCZDZ1ZGNkeld4Sk9sNUpuSm5sX0pOSzkzVmxxOHpkRzlVMmNtMHJaSGt5VG5mVmJmRDRGS1Q4d0J4MlhSTERLWlFPbGFDa3Rremdl?oc=5",
+          "platform": "news_il",
+          "lang": "he",
+          "headline": "דיווח: צה\"ל החל בגל תקיפות נוסף באיראן; הערכה: חמינאי חוסל - רשת 13",
+          "published_at": "2027-01-02T06:35:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ta27-013-cyprus-akrotiri",
+      "campaign_id": "true_alliance_2027",
+      "occurred_at": "2027-01-02T07:55:00Z",
+      "title_he": "קפריסין: דיווחים על שיגור טילים איראניים ואזעקות בבסיס הבריטי באקרוטירי",
+      "summary_he": "כלי תקשורת מקומיים דיווחו על שיגור טילים מאיראן לעבר קפריסין והפעלת אזעקות בבסיס חיל האוויר המלכותי הבריטי (RAF Akrotiri).",
+      "event_type": "alert",
+      "weapon_type": "ballistic",
+      "theater": "regional",
+      "location_name": "קפריסין (בסיס אקרוטירי)",
+      "impact_lat": 34.5904,
+      "impact_lng": 32.9879,
+      "geo_precision": "exact",
+      "origin_name": "מערב איראן (כרמאנשאה / חמאדן)",
+      "origin_lat": 34.3142,
+      "origin_lng": 47.065,
+      "verification_tier": "corroborated",
+      "killed": 0,
+      "wounded": 0,
+      "casualty_nationalities": [],
+      "is_featured": true,
+      "sources": [
+        {
+          "source_name": "Times of Israel",
+          "source_url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+          "platform": "news_il",
           "lang": "en",
-          "headline": "What we know about US and Israel's latest strikes on Iran",
-          "published_at": "2027-01-02T08:23:17+00:00"
+          "headline": "Iran reportedly launches missiles toward Cyprus, triggering alerts at British airbase",
+          "published_at": "2027-01-02T07:58:00Z"
+        },
+        {
+          "source_name": "מעריב",
+          "source_url": "https://www.maariv.co.il/breaking-news/article-1404842",
+          "platform": "news_il",
+          "lang": "he",
+          "headline": "שלושה טילים איראנים זוהו בשמי סוריה, בעקבותיהם - הושמעה אזעקה בקפריסין",
+          "published_at": "2027-01-02T07:27:20+00:00"
+        },
+        {
+          "source_name": "OSINTdefender",
+          "source_url": "https://t.me/OSINTdefender/21039",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "#ME Iran attacks the Arab monarchies of the Persian Gulf, air raid alert in Cyprus. Iran’s retaliatory actions in response to the resumption of U.S.-Israeli military operations hav",
+          "published_at": "2027-01-02T08:33:33+00:00"
         }
       ]
     },
@@ -556,6 +735,14 @@
           "lang": "en",
           "headline": "Strikes kill 13 in Iraq as Lebanon fears being dragged into Iran war",
           "published_at": "2027-01-02T07:21:02+00:00"
+        },
+        {
+          "source_name": "OSINTdefender",
+          "source_url": "https://t.me/OSINTdefender/21041",
+          "platform": "telegram",
+          "lang": "en",
+          "headline": "#Iran Reports indicate that an Israeli intelligence operation was conducted in Tehran. A Spike-NLOS guided missile was employed to target an apartment within a building in Tehran, ",
+          "published_at": "2027-01-02T08:37:45+00:00"
         },
         {
           "source_name": "Iran International TG",
@@ -667,8 +854,8 @@
       "id": "ta27-011-irgc-claim-bases",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T06:40:00Z",
-      "title_he": "[טענת משמרות המהפכה — לא מאומת] טענה לפגיעה בקריה, פלמחים וחיפה",
-      "summary_he": "משמרות המהפכה פרסמו הצהרה הטוענת לפגיעה במשרד הביטחון, בסיס פלמחים ובסיס חיפה. אין כל אישור ישראלי או אימות עצמאי לטענה; מסווג כ'לא מאומת' בהתאם למתודולוגיה.",
+      "title_he": "[טענת משמרות המהפכה — לא מאומת] טענה לפגיעה בקריה, פלמחים, חיפה ובסיסים במפרץ",
+      "summary_he": "משמרות המהפכה טענו לתקיפת משרד הביטחון, פלמחים, חיפה ובסיסי ארה\"ב בכווית, סעודיה, אמירויות וקטאר. אין אישור עצמאי; מסווג כ'לא מאומת'.",
       "event_type": "launch",
       "weapon_type": "ballistic",
       "theater": "israel",
@@ -690,7 +877,7 @@
           "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
           "platform": "news_intl",
           "lang": "en",
-          "headline": "IRGC claimed strikes on Defense Ministry, Palmachim and Haifa bases (unverified)",
+          "headline": "IRGC claimed strikes on Defense Ministry, Palmachim and Gulf bases (unverified)",
           "published_at": "2027-01-02T07:50:00Z"
         }
       ]
@@ -699,103 +886,41 @@
       "id": "ta27-010-uae-gulf-alerts",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T06:15:00Z",
-      "title_he": "התרעת טילים שנייה באיחוד האמירויות וכוננות במדינות המפרץ",
-      "summary_he": "איחוד האמירויות פרסמה התרעת טילים שנייה (דובאי ואבו דאבי). משמרות המהפכה טוענים (ללא אימות עצמאי) כי תקפו בסיסים אמריקאיים ואתר מכ\"ם ב-4 מדינות מפרץ.",
-      "event_type": "alert",
+      "title_he": "דובאי (אמירויות): הרוג 1 ו-2 פצועים מנפילת שבר יירוט; פיצוצים בדובאי ובבחריין",
+      "summary_he": "רשויות דובאי אישרו הרוג אחד ושני פצועים מנפילת שבר יירוט באזור מיושב. איחוד האמירויות פרסמה שתי התרעות טילים; פיצוצים נוספים נשמעו בדובאי ובבחריין.",
+      "event_type": "frag",
       "weapon_type": "ballistic",
       "theater": "gulf",
-      "location_name": "דובאי / אבו דאבי (אמירויות)",
-      "impact_lat": 24.85,
-      "impact_lng": 54.85,
-      "geo_precision": "region",
+      "location_name": "דובאי (אמירויות)",
+      "impact_lat": 25.2048,
+      "impact_lng": 55.2708,
+      "geo_precision": "city",
       "origin_name": "דרום איראן (שיראז / בנדר עבאס)",
       "origin_lat": 28.9234,
       "origin_lng": 52.5837,
-      "verification_tier": "corroborated",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
+      "verification_tier": "confirmed",
+      "killed": 1,
+      "wounded": 2,
+      "casualty_nationalities": [
+        "איחוד האמירויות"
+      ],
       "is_featured": true,
       "sources": [
         {
-          "source_name": "The Hindu",
-          "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+          "source_name": "Newsday / AP",
+          "source_url": "https://www.newsday.com/news/nation/iran-us-israel-trump-khamenei-f27165",
           "platform": "news_intl",
           "lang": "en",
-          "headline": "UAE issues second missile threat alert; IRGC claims targeting bases in four Gulf countries",
-          "published_at": "2027-01-02T07:50:00Z"
+          "headline": "Dubai authorities confirm 1 killed, 2 injured by falling air defense interception debris",
+          "published_at": "2027-01-02T06:30:00Z"
         },
         {
-          "source_name": "Arab News / Dubai Media Office",
-          "source_url": "https://www.arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543",
-          "platform": "news_regional",
-          "lang": "en",
-          "headline": "Gulf states deal with missile threats after US and Israel attack Iran",
-          "published_at": "2027-01-02T07:05:00Z"
-        }
-      ]
-    },
-    {
-      "id": "auto-a1a9442f15ca",
-      "campaign_id": "true_alliance_2027",
-      "occurred_at": "2027-01-02T06:09:05+00:00",
-      "title_he": "סעודיה: יירטנו שני טילים בליסטיים ששוגרו מאיראן",
-      "summary_he": "סעודיה יירטה שני טילים בליסטיים איראניים ששוגרו לעבר העיר אל-ח'רג', כך דיווחה הבוקר (שבת) סוכנות הידיעות הממלכתית במדינה.",
-      "event_type": "intercept",
-      "weapon_type": "ballistic",
-      "theater": "gulf",
-      "location_name": "ריאד / ערב הסעודית",
-      "impact_lat": 24.7136,
-      "impact_lng": 46.6753,
-      "geo_precision": "region",
-      "origin_name": "דרום איראן (שיראז / בנדר עבאס)",
-      "origin_lat": 28.9234,
-      "origin_lng": 52.5837,
-      "verification_tier": "corroborated",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "וואלה חדשות",
-          "source_url": "https://www.walla.co.il/news/breaking-news/383969083",
+          "source_name": "Times of Israel / AFP",
+          "source_url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
           "platform": "news_il",
-          "lang": "he",
-          "headline": "סעודיה: יירטנו שני טילים בליסטיים ששוגרו מאיראן",
-          "published_at": "2027-01-02T06:09:05+00:00"
-        },
-        {
-          "source_name": "Google News (AR)",
-          "source_url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxOcF9HYWtFLU5OVHdOelhJUUJJMzI4WU85NGtuYXBaSWdwSExRencxN1J0cnViYUljczhwemF5OHRYSXFNUy1MVEdQVXVUdWdyb0ZWelM5ZEpYNU8tLXRnbzY1SkxVcldKcm1jTEp1bHJwQ20tcENuV3FIa0NvLWxnbW5LWjFrOVBHUUVVaUN3RzVrWUFIamxvTUpGemR5NVFWaVRDa2lkTXdyWURqZnlYTVoxX1oxeU1xVFQ0LU50aGtOakNSLTlJa0U3YW1wTklLelkwRGV1RVVoeTFLMlFPNUZxWEU5NENOQlU5MXo2N0lXYVdnYkZqc0cwZXNzX3JsSVlxWG03VlpmeHdyS2RfQnRkcHA5WHZYbF9yZ3RzT0VNNkZRc0tXeXI4ZmhXS0ExRUFVY3dtQUxRdW45ZE5zWjZhOGFsdjcxUjVfMUNBVGVxMjhzZE5ObUxzOHhzbWUwWXFSN1Z4Rk1QMEV5OGItbzBYV09YZmV2ZlpqM1NaeTB2amlpWWJ4SG1KQjFEQ09GSDhPMG1wTk5XMkFHLTVmYzFjWFpUVVpLUV8zb0dmSFI4dlhoXzktMzlFZ3UxaGJJRXZjdU9xRGk4U05OUTllc0xLcmJlNjZ1Nkc1QkQ2NWVXRmNveTlGa1pUdXVNdWctc3Z6bC1jTlRjaFp5dzZ6UTdGRkNsS2hIRkdkeERIRVdyeG9abkc0UWpoMHh1LWZxVDZEUjZWU0MzT1E1MmtwMEMtdjhWNG9rLUhqQWwxdlFPcjlIdkgwaXBEYXRKb2twVVNpUlZlTUVIOUdmWk9OdmlyckFwR0tRZERyRzFZWXpsSWlBZXhTUzNDeUdFa1d3ZUctMjRQRWZBS0lLM1hweFZB?oc=5",
-          "platform": "news_regional",
-          "lang": "ar",
-          "headline": "الدفاعات السعودية تدمّر 7 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج - الشرق الأوسط",
-          "published_at": "2027-01-02T07:23:55+00:00"
-        },
-        {
-          "source_name": "Google News (AR)",
-          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVlBqY2pMdk5YUlJQd2NJeFhzMUtKVDQzLVBpNjBJT2x1aENNZDVDbnQwNkpfWWRZMUEyYW96andkVm8wQ3pVTVN1SWFnVURJWnR4WXAwWWNQMWU2alpOZGJIMW1BVk1GZlpRWGhNVm1hUEo3dVp5MzlXcw?oc=5",
-          "platform": "news_regional",
-          "lang": "ar",
-          "headline": "السعودية تعترض 7 صواريخ أطلقت من إيران وتؤكد احتفاظها بحق الرد | رويترز - Reuters",
-          "published_at": "2027-01-02T06:51:18+00:00"
-        },
-        {
-          "source_name": "Google News (AR)",
-          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vU2x1YmxfZ2dWdS1id3VCZU03OW9icVJXWFlUSXc4N2lpNUNsTzdrdDFZMGRhQWlKeGZDRm15b1AxalF5YWZrSS1oVGhYd3l5RE9oMFhiWmdVdw?oc=5",
-          "platform": "news_regional",
-          "lang": "ar",
-          "headline": "السعودية تعترض وتدمر 5 صواريخ باليستية إيرانية - Sharjah24",
-          "published_at": "2027-01-02T05:59:55+00:00"
-        },
-        {
-          "source_name": "אבו עלי אקספרס",
-          "source_url": "https://t.me/abualiexpress/136415",
-          "platform": "telegram",
-          "lang": "he",
-          "headline": "איראן תקפה שבע מדינות בשעות האחרונות, בתגובה למתקפה עליה : מאז תחילת המתקפה הלילה, איראן שיגרה טילים לעבר שבע מדינות במזרח התיכון, בהן ישראל ושש מדינות ערב. להלן תמונת המצב על פי ה",
-          "published_at": "2027-01-02T08:05:32+00:00"
+          "lang": "en",
+          "headline": "Fresh explosions heard in Dubai, Bahrain",
+          "published_at": "2027-01-02T08:00:00Z"
         }
       ]
     },
@@ -925,8 +1050,8 @@
       "id": "ta27-009-jordan-intercept",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T04:15:00Z",
-      "title_he": "צבא ירדן יירט טילים בליסטיים איראניים במרחב האווירי",
-      "summary_he": "כוחות ההגנה האווירית של ירדן הופעלו ויירטו טילים בליסטיים איראניים שחלפו בשמי הממלכה.",
+      "title_he": "צבא ירדן אישר: יירטנו 7 טילים בליסטיים איראניים במרחב האווירי",
+      "summary_he": "דובר צבא ירדן אישר רשמית כי כוחות ההגנה האווירית יירטו והשמידו 7 טילים בליסטיים ששוגרו מאיראן לעבר הממלכה.",
       "event_type": "intercept",
       "weapon_type": "ballistic",
       "theater": "jordan",
@@ -937,12 +1062,20 @@
       "origin_name": "מערב איראן (כרמאנשאה / חמאדן)",
       "origin_lat": 34.3142,
       "origin_lng": 47.065,
-      "verification_tier": "corroborated",
+      "verification_tier": "confirmed",
       "killed": 0,
       "wounded": 0,
       "casualty_nationalities": [],
       "is_featured": false,
       "sources": [
+        {
+          "source_name": "The Daily Star / AFP",
+          "source_url": "https://www.thedailystar.net/news/world/news/us-israel-launch-new-airstrikes-against-iran-4375586",
+          "platform": "news_intl",
+          "lang": "en",
+          "headline": "Jordan's army says it shot down seven Iranian ballistic missiles",
+          "published_at": "2027-01-02T07:30:00Z"
+        },
         {
           "source_name": "Arab News",
           "source_url": "https://www.arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543",
@@ -977,11 +1110,19 @@
         },
         {
           "source_name": "Google News (AR)",
+          "source_url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxQOEtGdDNBd04xbjN6elNvRXlhUDhhYUthTnNJY2lUdFozSDhXaGx5bjMyajI5enQwZm9sTGpzRHRrajVJcTcxTThrUGxOMi0weE5idjYweHpmZ2VOZlhuV0lQMHZ2VTZZMmRmd2trSGZoM3pyRVZxWndfTHloRzVadmF6bzg2MDJNY2hsTGxVRFpPcDFGYWRXc015WTlDVXdNSTNmT2dHeF9xak9ESDlsQXRhRTdBSlRlWmk3bmFLY3cxVTZYQTVNZm9DdHBRWG11a0dmMktaVFI1eVJqTjdfbXdZSkphdTlNaDRPUGhiY01raVFxRlJiSVlYdkU5TnRGbFBtSGJ6aDR0VnZ2cl9KNWJhX3Biakh3bGNOZThsSG1kVzlJem9UZ3pVYVYzWjhsS2VEcVJSQnFCTml5UlotSVdFam53cFFSMlV2VEhsRVBPSy1hRHo4dzMwODFYd1FMN2V4X1R2ejViU0Y1MUxtaU9kb2t2UVlud0lxMGRfNnpLWmRnUTdkM04xQVZpelJqWEZrU3JtY2JQamlHemJ3R29zWk9ocVNqNEFqcllEV3JINl9BR1AzQmF4VjhtLVhuWU1vTnhWT3VKSmo1T2M2Q3BpV293TzBzWUlEZXR4TGluWFBFVVZUMUhxNkU0ZlYyOU1PdmI0R0JIN2tSdjJYNGlaMGNXNXZVeXN6U3RhVDZ1SzduQ01PcTJpS2l6MDBRNWluWnFnMjBLZk5TdlRCZ1dIbUg1UEFZRTVLRjE3ODl1TG90OHBjU3NsUFc3UjlVSTlaX1hwZ1UybEZCbmxHOXIzaXE1WV9wREFrTWY1VExkMHIxZXJ3Nlh3TG9yZ1RXdWc2dDdvbGZtd1lVWmhlYTBqemczNDBC?oc=5",
+          "platform": "news_regional",
+          "lang": "ar",
+          "headline": "هجمات صاروخية معادية من إيران تستهدف الأردن ودولاً خليجية - الشرق الأوسط",
+          "published_at": "2027-01-02T07:24:00+00:00"
+        },
+        {
+          "source_name": "Google News (AR)",
           "source_url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQcGtCTkxYdDNGdzRENkxaV3g2aVZnVmVSV1Rrb3czTnR0akQ2aHZWOHo3S0l1M1FBb2NQVm5aRTIwektQRFZPSGs0YXE3c2lvUjVabWNvd1R4d2JYaTB0a0ZrSjNGTVV4ZWYtTUJIakpNNlBVZGdBcTRyaFg3V2VUckZtY1hZZmY0SnhqaVVFaDRObjdEck9aTDN2UW5QRHd4ZjNXSUJYOTk5MVBiZ2tZNlJmZkVxVzA2SDZvb0w4dUQ1c0lQNUVjMnVkU0JPdVNyTGNNYWx5Q1ZFRW44aWxDS256QkJuNHhJVW5zVTQ4ZHVXUnp6cS1xREdKVEFfcHJhVlA5UlgzRDdWOWRRWVZ1dDFHNWswRFZyTUxmTjdvSGREYThpRWZSTDNyMElYSWFpeGZ6NWhKd2hxUlU2d2lzUzBJOWtxLUdtQVlfNFA3TmloWmliNUVrel90Vk5iSXRqWHlwYTJoXzdwWFJtYV9wTnZtNF8tcnNPZEROQUYzTWRFMXB5eFlFamJQOVZEd3ltaUdiTzF4YVhpVEMzNGdoWE9qVm5PdVFlZXE0LXZRbVZiZWdrQldIeXJPa0hjdExWRGNuNlN2ZldVS0pyR1ZnczItMm1GNXA2ZHlGcGEyZ2pYMzU3b1pXdGR5dktFaUltRUR6VzNGbGN5eUU4VndmS1NmNVEyTGZxUjhpMjNaaWFYdTRyRnpfdkIzMFJDLW4wenNVVjdidFlqNmk2d0dPbHkzcy1XelNyUnhabDFualRua3lJSXc5d1pGd014b0ZUcW1SY0VOendWQ2FkdmxDRi04Q0NlS0sxTzFIWklQeEhDUVRJ?oc=5",
           "platform": "news_regional",
           "lang": "ar",
           "headline": "الأردن يدمر سبعة صواريخ إيرانية: ويؤكد لن نسمح باستباحة أجوائنا - صحيفة الخليج",
-          "published_at": "2027-01-02T07:17:51+00:00"
+          "published_at": "2027-01-02T07:24:24+00:00"
         },
         {
           "source_name": "Google News (AR)",
@@ -1160,6 +1301,14 @@
           "published_at": "2027-01-02T08:32:46+00:00"
         },
         {
+          "source_name": "אבו עלי אקספרס",
+          "source_url": "https://t.me/abualiexpress/136418",
+          "platform": "telegram",
+          "lang": "he",
+          "headline": "דובר צה\"ל: מוקדם יותר היום (ש'), יותר מ- 200 מטוסים של חיל האוויר, הטילו מאות חימושים לעבר מטרות צבאיות ובהן אתרי שיגור טילים ומערכות הגנה אוויריות של משטר הטרור האיראני במספר מרחב",
+          "published_at": "2027-01-02T08:35:23+00:00"
+        },
+        {
           "source_name": "OSINTdefender",
           "source_url": "https://t.me/OSINTdefender/21037",
           "platform": "telegram",
@@ -1173,8 +1322,8 @@
       "id": "ta27-006-iran-barrages-telaviv",
       "campaign_id": "true_alliance_2027",
       "occurred_at": "2027-01-02T02:48:00Z",
-      "title_he": "5+ גלי שיגור טילים בליסטיים מאיראן לעבר תל אביב, המרכז, הצפון והדרום",
-      "summary_he": "צה\"ל זיהה לפחות 5 גלי שיגור מאיראן בין 04:48 ל-07:28 שעון ישראל. מערכות ההגנה האווירית יירטו טילים בשמי תל אביב ורמת הגולן. מד\"א דיווח על 108 פצועים קל בדרך למרחב מוגן (67 פונו לבתי חולים).",
+      "title_he": "15+ גלי שיגור ועשרות טילים בליסטיים מאיראן לעבר כל חלקי ישראל (מעל 9 שעות)",
+      "summary_he": "לאורך כל הלילה והבוקר (מ-01:20 ועד אחרי 10:00) זוהו 15+ גלי שיגור רצופים ועשרות טילים בליסטיים לעבר גוש דן, חיפה, ירושלים, הצפון והדרום. מערכות ההגנה יירטו טילים רבים; מד\"א טיפל ב-108 פצועים קל בדרך לממ\"ד (67 פונו).",
       "event_type": "intercept",
       "weapon_type": "ballistic",
       "theater": "israel",
@@ -1402,14 +1551,6 @@
           "lang": "en",
           "headline": "UAE, Jordan respond to ‘missile threat’ after US-Israel launch strikes on Iran | World News - Hindustan Times",
           "published_at": "2027-01-02T00:42:04+00:00"
-        },
-        {
-          "source_name": "Google News (Gulf)",
-          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVzlSaTc1YWRwclpaS0xlMGd3VFg2dGFWSERzLXVVMGlVbnVuaWxvazVseEpfWldZbHlSaUgzVmRuaTVBVzQwMW9OR2VJc3dBc3dUWkJYVmltYUFsQnVZanA4ZWhFREhWRFhxYkJpYTZHUTk3d3hZWG13Y1o3UklfbDhFcVhMc1BYUlEwTmVfLXRfQTlmVnlES3NWVE9hc1ZGdmVRZ0doM011VGxpVXpfNW95MVhZZE0zZG1BbXhQLXJTMWowa3c0?oc=5",
-          "platform": "news_regional",
-          "lang": "en",
-          "headline": "UAE issues missile threat alert, gives all-clear minutes later as US and Israel strike Iran - Gulf Business",
-          "published_at": "2027-01-02T00:53:01+00:00"
         }
       ]
     },
@@ -1589,14 +1730,6 @@
         },
         {
           "source_name": "Google News (עברית)",
-          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ybFBtZHdHS29HTXdyUmJLUGNYTXVRclV0VTFxb25aSXJnc1Zud1JmX3F1Y0NBY240ZmF1OW1mcTB4bEV0ZUkzN3ZEdWt1WlZ4alNV?oc=5",
-          "platform": "news_il",
-          "lang": "he",
-          "headline": "מבצע \"ברית אמת\" | החלו תקיפות באיראן 2.1.27 | אזעקות בכל רחבי הארץ: צה\"ל הודיע על הגברת המוכנות לאפשרות של ירי טילים - מגדלור ניוז",
-          "published_at": "2027-01-01T23:09:43+00:00"
-        },
-        {
-          "source_name": "Google News (עברית)",
           "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xeUFwZEthcHRuU0JOS2dmTlVodUg2VHoydXpCOXZkS3ptLU85ZnBHOFlGc1Y5ZFFrYV9DblpHbE16Si1RbWUyVzhQRmViTUtK?oc=5",
           "platform": "news_il",
           "lang": "he",
@@ -1610,6 +1743,14 @@
           "lang": "en",
           "headline": "The U.S. and Israel have launched new strikes against Iran - NPR",
           "published_at": "2027-01-01T23:48:46+00:00"
+        },
+        {
+          "source_name": "Google News (EN)",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTEzYUwzQnlLNTdCMkxPSmhLYmVBTVI2NDFackpvbENHWnNQTVhsTkxNZ0locVNQVHFpMGs3Y3ExXy1SbUVLMVZKSzVZS0lGTkFTYjZCNFJ4LTdfemJkQWk4SU5KWXFmUGI3bzQzMUVtS3JYdURYUk82SlV1b0xwZ1laNUJaVEJwOTBIWmtWRzBXZmo1VWpaTktVdWVwOFNOYWRuMUluSG4yZ19XYk41Zm9LTWzSAbQBQVVfeXFMT3g2OUtjWWVNX3laSXowZHRrV0JRWkE4ZjV6Q0t3cUU0bC1JYUpMTkc1QjJWcmRLVkRxcnFZNEx3SXN2UFZoa3g4WEMyWGpteF92TjRvVjNNbkR1QlJJczN4SUJYQzhxQTFWT3ZFRVpiM2RucS1mU1JVTzFfVTZFMDV5eUpRUUtqNm9hODh5emZRVGk0cXdCaGR5UWRiY3QzMndOMXNPMHdYRVQ1WnlKb3FVM1FI?oc=5",
+          "platform": "news_intl",
+          "lang": "en",
+          "headline": "Update | US and Israel strike Iran, targeting nuclear site and supreme leader - South China Morning Post",
+          "published_at": "2027-01-01T23:20:58+00:00"
         }
       ]
     },
@@ -1998,38 +2139,6 @@
           "lang": "en",
           "headline": "#Israel Benjamin Netanyahu, Israel’s prime minister, argued that overthrowing Iran’s regime is the only way to permanently prevent it from pursuing nuclear weapons. He has framed r",
           "published_at": "2026-12-28T14:15:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "auto-61f99b3febf3",
-      "campaign_id": "roaring_lion_2026",
-      "occurred_at": "2026-12-28T13:18:29+00:00",
-      "title_he": "#Iran Iranian Foreign Minister Abbas Araghchi condemned the U.S. strike on Cuba as “illegal and unjustified,” saying it made the United States a significant and urgent threat to in",
-      "summary_he": "#Iran Iranian Foreign Minister Abbas Araghchi condemned the U.S. strike on Cuba as “illegal and unjustified,” saying it made the United States a significant and urgent threat to international peace and security. He linked the attack to the phrase “Don’t quote laws to men with swords,” attributed in the controversy to U",
-      "event_type": "strike_iran",
-      "weapon_type": "unknown",
-      "theater": "iran",
-      "location_name": "איראן",
-      "impact_lat": 33.5,
-      "impact_lng": 52.0,
-      "geo_precision": "region",
-      "origin_name": "כוחות ארה\"ב (ים ערבי / המפרץ)",
-      "origin_lat": 24.5,
-      "origin_lng": 60.0,
-      "verification_tier": "single_source",
-      "killed": 0,
-      "wounded": 0,
-      "casualty_nationalities": [],
-      "is_featured": false,
-      "sources": [
-        {
-          "source_name": "OSINTdefender",
-          "source_url": "https://t.me/OSINTdefender/21019",
-          "platform": "telegram",
-          "lang": "en",
-          "headline": "#Iran Iranian Foreign Minister Abbas Araghchi condemned the U.S. strike on Cuba as “illegal and unjustified,” saying it made the United States a significant and urgent threat to in",
-          "published_at": "2026-12-28T13:18:29+00:00"
         }
       ]
     },
@@ -2802,8 +2911,8 @@
       "killed_min": 13,
       "wounded_display": "טרם פורסם",
       "wounded_min": 0,
-      "breakdown_he": "לפחות 13 הרוגים בדיווחים ראשוניים, בהם סעיד ג׳לילי (יועץ המנהיג העליון) ועלי באקרי כני. מניין פצועים ונפגעי התקיפות בטהראן, משהד, פורדו, קום וכרג׳ טרם הושלם.",
-      "source_name": "The Hindu / The National",
+      "breakdown_he": "לפחות 13 הרוגים בדיווחים ראשוניים, בהם סעיד ג׳לילי, עלי באקרי כני ו-4 בבנדר עבאס. הסהר האדום האיראני מדווח כי תקיפות פגעו ב-28 מתוך 31 מחוזות במדינה; המניין המלא טרם פורסם.",
+      "source_name": "The Hindu / Iran International / ABC",
       "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
       "as_of": "2027-01-02",
       "sort_order": 2
@@ -2814,11 +2923,11 @@
       "country_or_nationality": "עיראק",
       "flag": "🇮🇶",
       "category": "country",
-      "killed_display": "10",
-      "killed_min": 10,
+      "killed_display": "13",
+      "killed_min": 13,
       "wounded_display": "טרם פורסם",
       "wounded_min": 0,
-      "breakdown_he": "10 הרוגים בתקיפות אוויריות על מוקדים בעיראק ב-2 בינואר 2027.",
+      "breakdown_he": "13 הרוגים בתקיפות אוויריות על מוקדים בעיראק ב-2 בינואר 2027; עיראק סגרה את המרחב האווירי ל-24 שעות.",
       "source_name": "Iran International",
       "source_url": "https://www.iranintl.com/en/202701026091",
       "as_of": "2027-01-02",
@@ -2834,25 +2943,25 @@
       "killed_min": 0,
       "wounded_display": "0 (מדווח)",
       "wounded_min": 0,
-      "breakdown_he": "לא דווחו נפגעים אמריקאים בשלב החדש נכון לבוקר 2.1; משמרות המהפכה טוענים לתקיפת בסיסים במפרץ (ללא אימות).",
-      "source_name": "The Hindu / CENTCOM",
-      "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+      "breakdown_he": "שגרירות ארה\"ב בריאד נפגעה מכטב\"מים (AFP); לא דווחו נפגעים אמריקאים בשלב החדש נכון ל-2.1 ~10:30.",
+      "source_name": "Times of Israel / AFP",
+      "source_url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
       "as_of": "2027-01-02",
       "sort_order": 4
     },
     {
       "id": "cas-ta27-gulf",
       "campaign_id": "true_alliance_2027",
-      "country_or_nationality": "מדינות המפרץ וירדן (אמירויות / ירדן)",
+      "country_or_nationality": "איחוד האמירויות (דובאי) ומדינות המפרץ",
       "flag": "🇦🇪",
       "category": "country",
-      "killed_display": "0 (מדווח)",
-      "killed_min": 0,
-      "wounded_display": "0 (מדווח)",
-      "wounded_min": 0,
-      "breakdown_he": "יירוטים מאושרים ע\"י צבא ירדן ושתי התרעות טילים באמירויות (דובאי/אבו דאבי). נכון לעכשיו לא דווחו נפגעים בנפש.",
-      "source_name": "Arab News",
-      "source_url": "https://www.arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543",
+      "killed_display": "1",
+      "killed_min": 1,
+      "wounded_display": "2+",
+      "wounded_min": 2,
+      "breakdown_he": "דובאי אישרה הרוג 1 ו-2 פצועים מנפילת שבר יירוט על אזור מיושב (AP/Newsday). פיצוצים נשמעו גם בבחריין; ירדן יירטה 7 טילים בליסטיים וסעודיה יירטה 2.",
+      "source_name": "Newsday / AP / Arab News",
+      "source_url": "https://www.newsday.com/news/nation/iran-us-israel-trump-khamenei-f27165",
       "as_of": "2027-01-02",
       "sort_order": 5
     },
@@ -3146,6 +3255,118 @@
     }
   ],
   "osint_feed": [
+    {
+      "id": "feed-429fcee39b4a",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "OSINTdefender",
+      "source_handle": "@OSINTdefender",
+      "title": "#USA #Iran President Donald Trump said he does not want further negotiations with Iran and is seeking “victory” rather than a deal. U.S.-Israeli strikes targeted Iran’s top leaders",
+      "excerpt": "#USA #Iran President Donald Trump said he does not want further negotiations with Iran and is seeking “victory” rather than a deal. U.S.-Israeli strikes targeted Iran’s top leadership, including Supreme Leader Mojtaba Khamenei and IRGC chief Ahmad Vahidi; Trump said their deaths were possible but unconfirmed. Subscribe",
+      "url": "https://t.me/OSINTdefender/21042",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "unverified",
+      "published_at": "2027-01-02T08:38:51+00:00"
+    },
+    {
+      "id": "feed-2e9977927d76",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "OSINTdefender",
+      "source_handle": "@OSINTdefender",
+      "title": "#Iran Reports indicate that an Israeli intelligence operation was conducted in Tehran. A Spike-NLOS guided missile was employed to target an apartment within a building in Tehran, ",
+      "excerpt": "#Iran Reports indicate that an Israeli intelligence operation was conducted in Tehran. A Spike-NLOS guided missile was employed to target an apartment within a building in Tehran, which was the residence of a senior official of the Islamic Revolutionary Guard Corps. Subscribe to @OSINTdefender | 💬 Chat room",
+      "url": "https://t.me/OSINTdefender/21041",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:37:45+00:00"
+    },
+    {
+      "id": "feed-0a08fe56cf74",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Middle East Spectator",
+      "source_handle": "@Middle_East_Spectator",
+      "title": "— ❗️ 🇸🇦 / 🇮🇷 BREAKING: Iranian ballistic missiles are striking industrial areas in Riyadh without alerts being activated @Middle_East_Spectator",
+      "excerpt": "— ❗️ 🇸🇦 / 🇮🇷 BREAKING: Iranian ballistic missiles are striking industrial areas in Riyadh without alerts being activated @Middle_East_Spectator",
+      "url": "https://t.me/Middle_East_Spectator/39123",
+      "lang": "en",
+      "theater": "gulf",
+      "verification_tier": "unverified",
+      "published_at": "2027-01-02T08:36:13+00:00"
+    },
+    {
+      "id": "feed-483f0796c694",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "אבו עלי אקספרס",
+      "source_handle": "@abualiexpress",
+      "title": "דובר צה\"ל: מוקדם יותר היום (ש'), יותר מ- 200 מטוסים של חיל האוויר, הטילו מאות חימושים לעבר מטרות צבאיות ובהן אתרי שיגור טילים ומערכות הגנה אוויריות של משטר הטרור האיראני במספר מרחב",
+      "excerpt": "דובר צה\"ל: מוקדם יותר היום (ש'), יותר מ- 200 מטוסים של חיל האוויר, הטילו מאות חימושים לעבר מטרות צבאיות ובהן אתרי שיגור טילים ומערכות הגנה אוויריות של משטר הטרור האיראני במספר מרחבים באיראן. התקיפה בוצעה לעבר מפקדות ואתרי מערך הטילים הבליסטיים המרכזיים של המשטר במקביל, במערב ובמרכז איראן, זאת בכדי לצמצם ככל הניתן את הי",
+      "url": "https://t.me/abualiexpress/136418",
+      "lang": "he",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:35:23+00:00"
+    },
+    {
+      "id": "feed-25469f0356a1",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "OSINTdefender",
+      "source_handle": "@OSINTdefender",
+      "title": "#Iran Iranian state media reported the deaths of Saeed Jalili, a Supreme National Security Council member and former nuclear negotiator, and Ali Bagheri Kani in renewed US-Israeli ",
+      "excerpt": "#Iran Iranian state media reported the deaths of Saeed Jalili, a Supreme National Security Council member and former nuclear negotiator, and Ali Bagheri Kani in renewed US-Israeli airstrikes on January 2, 2027; Mojtaba Khamenei's fate remains officially unconfirmed. Subscribe to @OSINTdefender | 💬 Chat room",
+      "url": "https://t.me/OSINTdefender/21040",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "unverified",
+      "published_at": "2027-01-02T08:35:11+00:00"
+    },
+    {
+      "id": "feed-532e78d0d2cf",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (AR)",
+      "source_handle": null,
+      "title": "السعودية: دمرنا صواريخ باليستية إيرانية ونحتفظ بحق الرد - صحيفة الخليج",
+      "excerpt": "السعودية: دمرنا صواريخ باليستية إيرانية ونحتفظ بحق الرد صحيفة الخليج",
+      "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPaWZtTVlaVjhPU2NERkNQQWxNbTZ2LVpmZDlEcWRPRmlDa3J4Tkc4cEtOcW9qNWFzalVIZXVBUjdESlZsVngtWVJWNUJMREttZTM0alBUek44Q3RWVFBlVW54Ql84VnRmdG1zYTA3RWJVU0IyV1NHeURxZFZEMEpFbVlIU2M4R2ZDU2Q4cmMxdENtSjZ1SzNNc3FtUDdmeE0wNTRWVEFPb08xT1dob3FpdFFFU0VYbDA4SW43V0JYcU9RYVNzbklWcVJhMG52Y1JKdjlvYXIzYmQwVVRlY0RYYVpzUFQ1WV9DN09CN1kyWHl3YmNabHRSR1A5ZllVVjU1UDNnY2tsbVNKR2NWUEszdDhtNG11Y3BkX3Voa20yNHdKaTVfaXo2bGlvSkRRQVZVZHdGdWszaVVwMTFTTVB5YWZud08wUkhQZ3hpU0pRWEZoeVU4VUFyLXlxaWE2OU1pY0VQd3BuN0UxXzhXSXloU05jSzFEVEFVU3k0XzFMY0dKTlJoMjkwSTAyY0dYLWFYNjFISG81ZHRlckxfZTQ2dXMtcDlpd0pVOFhBN2lpdWtUOVF0OEVXNl9TREhKVy1aM1lyekhtQ1hMekRxZUhuQ0p5UUM0U2g1R2xHeld3dWlwSF9YSmNSWEcwTkdrYVo1V2tyc01FSDZ3MEt1VGdhbGlENF91YjNpLW1RdFc0cVVXV0xVMnRHQzFaVE9RaURCc0d1VXVBd0dPQ1FRckhySXVZZUZRUVNNOXMyWkpPTjE1Zw?oc=5",
+      "lang": "ar",
+      "theater": "gulf",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:33:51+00:00"
+    },
+    {
+      "id": "feed-7414eb8b21a5",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "Middle East Spectator",
+      "source_handle": "@Middle_East_Spectator",
+      "title": "— ❗️ 🇸🇦 / 🇮🇷 BREAKING: Iranian ballistic missiles are striking industrial areas in Riyadh without alerts being activated @Middle_East_Spectator",
+      "excerpt": "— ❗️ 🇸🇦 / 🇮🇷 BREAKING: Iranian ballistic missiles are striking industrial areas in Riyadh without alerts being activated @Middle_East_Spectator",
+      "url": "https://t.me/Middle_East_Spectator/39122",
+      "lang": "en",
+      "theater": "gulf",
+      "verification_tier": "unverified",
+      "published_at": "2027-01-02T08:33:50+00:00"
+    },
+    {
+      "id": "feed-fce78b489c89",
+      "campaign_id": "true_alliance_2027",
+      "platform": "telegram",
+      "source_name": "OSINTdefender",
+      "source_handle": "@OSINTdefender",
+      "title": "#ME Iran attacks the Arab monarchies of the Persian Gulf, air raid alert in Cyprus. Iran’s retaliatory actions in response to the resumption of U.S.-Israeli military operations hav",
+      "excerpt": "#ME Iran attacks the Arab monarchies of the Persian Gulf, air raid alert in Cyprus. Iran’s retaliatory actions in response to the resumption of U.S.-Israeli military operations have affected all six member states of the Gulf Cooperation Council, as well as Jordan. There has been one fatality and several injuries in the",
+      "url": "https://t.me/OSINTdefender/21039",
+      "lang": "en",
+      "theater": "regional",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T08:33:33+00:00"
+    },
     {
       "id": "feed-26b58efe69d9",
       "campaign_id": "true_alliance_2027",
@@ -3749,18 +3970,32 @@
       "published_at": "2027-01-02T07:27:15+00:00"
     },
     {
-      "id": "feed-01c000a09d14",
+      "id": "feed-2cfd22ef5f09",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
       "source_name": "Google News (AR)",
       "source_handle": null,
-      "title": "الدفاعات السعودية تدمّر 7 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج - الشرق الأوسط",
-      "excerpt": "الدفاعات السعودية تدمّر 7 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxOcF9HYWtFLU5OVHdOelhJUUJJMzI4WU85NGtuYXBaSWdwSExRencxN1J0cnViYUljczhwemF5OHRYSXFNUy1MVEdQVXVUdWdyb0ZWelM5ZEpYNU8tLXRnbzY1SkxVcldKcm1jTEp1bHJwQ20tcENuV3FIa0NvLWxnbW5LWjFrOVBHUUVVaUN3RzVrWUFIamxvTUpGemR5NVFWaVRDa2lkTXdyWURqZnlYTVoxX1oxeU1xVFQ0LU50aGtOakNSLTlJa0U3YW1wTklLelkwRGV1RVVoeTFLMlFPNUZxWEU5NENOQlU5MXo2N0lXYVdnYkZqc0cwZXNzX3JsSVlxWG03VlpmeHdyS2RfQnRkcHA5WHZYbF9yZ3RzT0VNNkZRc0tXeXI4ZmhXS0ExRUFVY3dtQUxRdW45ZE5zWjZhOGFsdjcxUjVfMUNBVGVxMjhzZE5ObUxzOHhzbWUwWXFSN1Z4Rk1QMEV5OGItbzBYV09YZmV2ZlpqM1NaeTB2amlpWWJ4SG1KQjFEQ09GSDhPMG1wTk5XMkFHLTVmYzFjWFpUVVpLUV8zb0dmSFI4dlhoXzktMzlFZ3UxaGJJRXZjdU9xRGk4U05OUTllc0xLcmJlNjZ1Nkc1QkQ2NWVXRmNveTlGa1pUdXVNdWctc3Z6bC1jTlRjaFp5dzZ6UTdGRkNsS2hIRkdkeERIRVdyeG9abkc0UWpoMHh1LWZxVDZEUjZWU0MzT1E1MmtwMEMtdjhWNG9rLUhqQWwxdlFPcjlIdkgwaXBEYXRKb2twVVNpUlZlTUVIOUdmWk9OdmlyckFwR0tRZERyRzFZWXpsSWlBZXhTUzNDeUdFa1d3ZUctMjRQRWZBS0lLM1hweFZB?oc=5",
+      "title": "الأردن يدمر سبعة صواريخ إيرانية: ويؤكد لن نسمح باستباحة أجوائنا - صحيفة الخليج",
+      "excerpt": "الأردن يدمر سبعة صواريخ إيرانية: ويؤكد لن نسمح باستباحة أجوائنا صحيفة الخليج",
+      "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQcGtCTkxYdDNGdzRENkxaV3g2aVZnVmVSV1Rrb3czTnR0akQ2aHZWOHo3S0l1M1FBb2NQVm5aRTIwektQRFZPSGs0YXE3c2lvUjVabWNvd1R4d2JYaTB0a0ZrSjNGTVV4ZWYtTUJIakpNNlBVZGdBcTRyaFg3V2VUckZtY1hZZmY0SnhqaVVFaDRObjdEck9aTDN2UW5QRHd4ZjNXSUJYOTk5MVBiZ2tZNlJmZkVxVzA2SDZvb0w4dUQ1c0lQNUVjMnVkU0JPdVNyTGNNYWx5Q1ZFRW44aWxDS256QkJuNHhJVW5zVTQ4ZHVXUnp6cS1xREdKVEFfcHJhVlA5UlgzRDdWOWRRWVZ1dDFHNWswRFZyTUxmTjdvSGREYThpRWZSTDNyMElYSWFpeGZ6NWhKd2hxUlU2d2lzUzBJOWtxLUdtQVlfNFA3TmloWmliNUVrel90Vk5iSXRqWHlwYTJoXzdwWFJtYV9wTnZtNF8tcnNPZEROQUYzTWRFMXB5eFlFamJQOVZEd3ltaUdiTzF4YVhpVEMzNGdoWE9qVm5PdVFlZXE0LXZRbVZiZWdrQldIeXJPa0hjdExWRGNuNlN2ZldVS0pyR1ZnczItMm1GNXA2ZHlGcGEyZ2pYMzU3b1pXdGR5dktFaUltRUR6VzNGbGN5eUU4VndmS1NmNVEyTGZxUjhpMjNaaWFYdTRyRnpfdkIzMFJDLW4wenNVVjdidFlqNmk2d0dPbHkzcy1XelNyUnhabDFualRua3lJSXc5d1pGd014b0ZUcW1SY0VOendWQ2FkdmxDRi04Q0NlS0sxTzFIWklQeEhDUVRJ?oc=5",
       "lang": "ar",
-      "theater": "gulf",
+      "theater": "jordan",
       "verification_tier": "single_source",
-      "published_at": "2027-01-02T07:23:55+00:00"
+      "published_at": "2027-01-02T07:24:24+00:00"
+    },
+    {
+      "id": "feed-d2e0f78df9c4",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (AR)",
+      "source_handle": null,
+      "title": "هجمات صاروخية معادية من إيران تستهدف الأردن ودولاً خليجية - الشرق الأوسط",
+      "excerpt": "هجمات صاروخية معادية من إيران تستهدف الأردن ودولاً خليجية الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxQOEtGdDNBd04xbjN6elNvRXlhUDhhYUthTnNJY2lUdFozSDhXaGx5bjMyajI5enQwZm9sTGpzRHRrajVJcTcxTThrUGxOMi0weE5idjYweHpmZ2VOZlhuV0lQMHZ2VTZZMmRmd2trSGZoM3pyRVZxWndfTHloRzVadmF6bzg2MDJNY2hsTGxVRFpPcDFGYWRXc015WTlDVXdNSTNmT2dHeF9xak9ESDlsQXRhRTdBSlRlWmk3bmFLY3cxVTZYQTVNZm9DdHBRWG11a0dmMktaVFI1eVJqTjdfbXdZSkphdTlNaDRPUGhiY01raVFxRlJiSVlYdkU5TnRGbFBtSGJ6aDR0VnZ2cl9KNWJhX3Biakh3bGNOZThsSG1kVzlJem9UZ3pVYVYzWjhsS2VEcVJSQnFCTml5UlotSVdFam53cFFSMlV2VEhsRVBPSy1hRHo4dzMwODFYd1FMN2V4X1R2ejViU0Y1MUxtaU9kb2t2UVlud0lxMGRfNnpLWmRnUTdkM04xQVZpelJqWEZrU3JtY2JQamlHemJ3R29zWk9ocVNqNEFqcllEV3JINl9BR1AzQmF4VjhtLVhuWU1vTnhWT3VKSmo1T2M2Q3BpV293TzBzWUlEZXR4TGluWFBFVVZUMUhxNkU0ZlYyOU1PdmI0R0JIN2tSdjJYNGlaMGNXNXZVeXN6U3RhVDZ1SzduQ01PcTJpS2l6MDBRNWluWnFnMjBLZk5TdlRCZ1dIbUg1UEFZRTVLRjE3ODl1TG90OHBjU3NsUFc3UjlVSTlaX1hwZ1UybEZCbmxHOXIzaXE1WV9wREFrTWY1VExkMHIxZXJ3Nlh3TG9yZ1RXdWc2dDdvbGZtd1lVWmhlYTBqemczNDBC?oc=5",
+      "lang": "ar",
+      "theater": "jordan",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T07:24:00+00:00"
     },
     {
       "id": "feed-401d0889d26c",
@@ -3831,20 +4066,6 @@
       "theater": "israel",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T07:19:45+00:00"
-    },
-    {
-      "id": "feed-2cfd22ef5f09",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (AR)",
-      "source_handle": null,
-      "title": "الأردن يدمر سبعة صواريخ إيرانية: ويؤكد لن نسمح باستباحة أجوائنا - صحيفة الخليج",
-      "excerpt": "الأردن يدمر سبعة صواريخ إيرانية: ويؤكد لن نسمح باستباحة أجوائنا صحيفة الخليج",
-      "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQcGtCTkxYdDNGdzRENkxaV3g2aVZnVmVSV1Rrb3czTnR0akQ2aHZWOHo3S0l1M1FBb2NQVm5aRTIwektQRFZPSGs0YXE3c2lvUjVabWNvd1R4d2JYaTB0a0ZrSjNGTVV4ZWYtTUJIakpNNlBVZGdBcTRyaFg3V2VUckZtY1hZZmY0SnhqaVVFaDRObjdEck9aTDN2UW5QRHd4ZjNXSUJYOTk5MVBiZ2tZNlJmZkVxVzA2SDZvb0w4dUQ1c0lQNUVjMnVkU0JPdVNyTGNNYWx5Q1ZFRW44aWxDS256QkJuNHhJVW5zVTQ4ZHVXUnp6cS1xREdKVEFfcHJhVlA5UlgzRDdWOWRRWVZ1dDFHNWswRFZyTUxmTjdvSGREYThpRWZSTDNyMElYSWFpeGZ6NWhKd2hxUlU2d2lzUzBJOWtxLUdtQVlfNFA3TmloWmliNUVrel90Vk5iSXRqWHlwYTJoXzdwWFJtYV9wTnZtNF8tcnNPZEROQUYzTWRFMXB5eFlFamJQOVZEd3ltaUdiTzF4YVhpVEMzNGdoWE9qVm5PdVFlZXE0LXZRbVZiZWdrQldIeXJPa0hjdExWRGNuNlN2ZldVS0pyR1ZnczItMm1GNXA2ZHlGcGEyZ2pYMzU3b1pXdGR5dktFaUltRUR6VzNGbGN5eUU4VndmS1NmNVEyTGZxUjhpMjNaaWFYdTRyRnpfdkIzMFJDLW4wenNVVjdidFlqNmk2d0dPbHkzcy1XelNyUnhabDFualRua3lJSXc5d1pGd014b0ZUcW1SY0VOendWQ2FkdmxDRi04Q0NlS0sxTzFIWklQeEhDUVRJ?oc=5",
-      "lang": "ar",
-      "theater": "jordan",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T07:17:51+00:00"
     },
     {
       "id": "feed-ef9620564756",
@@ -3943,20 +4164,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T07:02:42+00:00"
-    },
-    {
-      "id": "feed-3be0d735b83c",
-      "campaign_id": "true_alliance_2027",
-      "platform": "telegram",
-      "source_name": "Middle East Spectator",
-      "source_handle": "@Middle_East_Spectator",
-      "title": "— ❗️ 🇮🇱 / 🇮🇷 Launches towards Israel from Iran @Middle_East_Spectator",
-      "excerpt": "— ❗️ 🇮🇱 / 🇮🇷 Launches towards Israel from Iran @Middle_East_Spectator",
-      "url": "https://t.me/Middle_East_Spectator/39103",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "unverified",
-      "published_at": "2027-01-02T07:02:36+00:00"
     },
     {
       "id": "feed-061ce40c9a2e",
@@ -4169,6 +4376,20 @@
       "published_at": "2027-01-02T06:47:51+00:00"
     },
     {
+      "id": "feed-06c2e510eded",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_il",
+      "source_name": "Google News (עברית)",
+      "source_handle": null,
+      "title": "דיווח: צה\"ל החל בגל תקיפות נוסף באיראן; הערכה: חמינאי חוסל - רשת 13",
+      "excerpt": "דיווח: צה\"ל החל בגל תקיפות נוסף באיראן; הערכה: חמינאי חוסל רשת 13",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80MkR2S3d2SS1VWU83M1JlTW5NY2ZqeDAtY1pFNFRKeWFCZDZ1ZGNkeld4Sk9sNUpuSm5sX0pOSzkzVmxxOHpkRzlVMmNtMHJaSGt5VG5mVmJmRDRGS1Q4d0J4MlhSTERLWlFPbGFDa3Rremdl?oc=5",
+      "lang": "he",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T06:35:53+00:00"
+    },
+    {
       "id": "feed-d605cd6a37d3",
       "campaign_id": "true_alliance_2027",
       "platform": "news_intl",
@@ -4180,7 +4401,7 @@
       "lang": "en",
       "theater": "iran",
       "verification_tier": "single_source",
-      "published_at": "2027-01-02T06:30:16+00:00"
+      "published_at": "2027-01-02T06:34:21+00:00"
     },
     {
       "id": "feed-6f3a56881908",
@@ -4281,6 +4502,20 @@
       "published_at": "2027-01-02T06:18:11+00:00"
     },
     {
+      "id": "feed-8a1746b36736",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (AR)",
+      "source_handle": null,
+      "title": "الدفاعات السعودية تعترض صاروخين باليستيين أُطلقا من إيران - سكاي نيوز عربية",
+      "excerpt": "الدفاعات السعودية تعترض صاروخين باليستيين أُطلقا من إيران سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPX0ZZM2s0ZGZLNmhMclhlR01pX25SMHE0cjVMbVZMWTdyclBfdFRIVUhZVk1ZdWJpOWxnVkthSVRSeENsN3VLRXNNN1I0WXR4Y1RIcXplaVZkZ0xoRnZRMTVjM3lSQ2tvYnp5Q19INU9FTGx1TlRjanFVRElsY3hPZFhDa1JmcnRXTW9JWXdLdjVEN2l5MXRtdDVlRm9Vd0JucVJWRWt4VzFMdTYyYzl5Mnp0WkdmdjR6UFgtN2hZcS0zX2htVHdMdlk2ZDNlZTV2WnAxb3F5SmRONDVSYVRKNjcyVVVzRVVjem51MElRQnpLVG1TX0dCSkVYOG5iTzZxQ2EwYkxXc25yMml6d19iVGVWeFE3UzFnMHpzbWw5S256YmpWTTBhUWNySXdyS0dwQ0VVbGZXVVROLWVKc1U3cUFpQTJVMFJ0cGNwekRuOVRsZFN2eFV0eVBKRlMxblNqT19BZ3hocFpMR2E2Y0dmMndiNUtoLTFybXpBZ01QdWRTNkh4VG9lSGJVaVFMUzhNN0p5MUtOeDc0ZWdEYm1YZVVCeURVNHIxUzFwRi1SS2g3UXY4R2pHUC1mbHRhaTNGd0FnVUd3UDJGa2k3cHF0OXg3alJLWjBreGI1aUM1RdIB5ANBVV95cUxPaHl2NHlpWnVGcjlNczJuQWE0N09tWWJkRGFGbXV1ZDh6RlVGMzZuU3BPQnVtLThkTlJ3M1R2aVl1MUdzVW9vYzBjQW01Szczb0VBc0VYMmJvRjZBYlgzcW1ZTFJBbzRrdFB2ZWVoUWR4UjJvVV95TkpFUjN3TUg5YkV2NmJWOUpfblU1VHhGNjFoTEtCcUdVNkJNQzdsR0hTT1BXbzZCNFBaYjNjMGhtTlRBZTNYZ0JndEhxRHd1MkVvQ3dwT29lX1owNl9GZDY5RTczelJXdmVpSG82X203eXN5VU5rXzNUSm95SnlEVkNOODBlempUTUZBbkVHUG1GVU9TSEFaSGlrYmlRYlVCRmMwZ0dfMFktYlZ4MGE5bTk4QUJWdXRsRWVHT092ZlZDSS1ueG01NUlRTVRiOGFWSXVER1pHWWg4RlVyR0xPX19DNWtuczB2LXRDS1lmOUcza0dIOU5VQksza2U1UHhmdzZkVkxOeFFoR1lFZ2hpWjM4bFVxZk9wZi13YktNdnQwLU1VdDhuUkQ4Umw3U1d4MURyd0dDV19ka1ZFVjNsZlBnTU1sVUlnU3FXUG9qRmVZLWhLM05kUk5vMFEwQjFiNmVIWkN6bVoteEc0UVA0REZLdlZr?oc=5",
+      "lang": "ar",
+      "theater": "gulf",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T06:16:56+00:00"
+    },
+    {
       "id": "feed-e4f8be1873e8",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
@@ -4323,20 +4558,6 @@
       "published_at": "2027-01-02T06:05:34+00:00"
     },
     {
-      "id": "feed-97574c074ca3",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (AR)",
-      "source_handle": null,
-      "title": "السعودية تعترض وتدمر 5 صواريخ باليستية إيرانية - Sharjah24",
-      "excerpt": "السعودية تعترض وتدمر 5 صواريخ باليستية إيرانية Sharjah24",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vU2x1YmxfZ2dWdS1id3VCZU03OW9icVJXWFlUSXc4N2lpNUNsTzdrdDFZMGRhQWlKeGZDRm15b1AxalF5YWZrSS1oVGhYd3l5RE9oMFhiWmdVdw?oc=5",
-      "lang": "ar",
-      "theater": "gulf",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T05:59:55+00:00"
-    },
-    {
       "id": "feed-fd88d713ac51",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -4365,20 +4586,6 @@
       "published_at": "2027-01-02T05:47:36+00:00"
     },
     {
-      "id": "feed-e0e2db0b0006",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (AR)",
-      "source_handle": null,
-      "title": "هجوم أمريكي-إسرائيلي واسع على إيران وطهران تردّ بعشر دفعات صاروخية - TRT عربي",
-      "excerpt": "هجوم أمريكي-إسرائيلي واسع على إيران وطهران تردّ بعشر دفعات صاروخية TRT عربي",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02WVM5Z3BLSTF0VExjVElBbGdqRVlEZmswdDBMeTg0R3A4UmxoT0lrUEhBdU8zXzgxQk9vbHkwYm1WWjRNOVhsV3NESzRCTzVjTlFQMjRQQ18?oc=5",
-      "lang": "ar",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T05:43:33+00:00"
-    },
-    {
       "id": "feed-536fdbf97429",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -4405,6 +4612,20 @@
       "theater": "iran",
       "verification_tier": "confirmed",
       "published_at": "2027-01-02T05:28:33+00:00"
+    },
+    {
+      "id": "feed-1d952bebf64c",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (Gulf)",
+      "source_handle": null,
+      "title": "Live - US drops ‘mother of all bombs’, Iran claims hits across region - Iran International",
+      "excerpt": "Live - US drops ‘mother of all bombs’, Iran claims hits across region Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ2NBSEhYQ0l2NzQxZmZsTUo5TXFIVVdxMWxaV2pTb1NVWnNocGZTTlB2SDhGNlh6S3JhRHNocVY1NUNtZXB6WVN5ODQ3eTJDeFpxMUhuY281UVBiOHc?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "unverified",
+      "published_at": "2027-01-02T05:28:07+00:00"
     },
     {
       "id": "feed-3775efef19bc",
@@ -4449,20 +4670,6 @@
       "published_at": "2027-01-02T05:06:22+00:00"
     },
     {
-      "id": "feed-15ad3b36baad",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (AR)",
-      "source_handle": null,
-      "title": "تجدد الحرب مع إيران.. ضربات أميركية وإسرائيلية واسعة وطهران ترد بالصواريخ - الحرة",
-      "excerpt": "تجدد الحرب مع إيران.. ضربات أميركية وإسرائيلية واسعة وطهران ترد بالصواريخ الحرة",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA1aDc4ZDR5MHFPZTNLakR6cGZidnF3Wm11OHI2SkRPTzBMYXdYNjJzSXU2RHE4X1ktRXRWN3lR?oc=5",
-      "lang": "ar",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T05:02:59+00:00"
-    },
-    {
       "id": "feed-7099173f6166",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -4503,20 +4710,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T05:00:42+00:00"
-    },
-    {
-      "id": "feed-25aecc805a8d",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (AR)",
-      "source_handle": null,
-      "title": "أمريكا وإسرائيل تستأنفان حرب إيران.. وتقديرات بمقتل مجتبى خامنئي - صحيفة الخليج",
-      "excerpt": "أمريكا وإسرائيل تستأنفان حرب إيران.. وتقديرات بمقتل مجتبى خامنئي صحيفة الخليج",
-      "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxPeE8tVTFvQ0JPYjNRNE1ieWlGX3JIak1ha1dPdXFTNllyc0ZCd09wWG5aS1FKQzhjRzVsbjNxUG1jTHBteDhRdDQ5QmwyRUcyYlAxbjVCa1RpcU82VDR2cGFfVUJjTGI2STRTZmdhTjhpbWQyOXNQZzNPcGtJMmhmOVphTVVQTjF2T2xXZEQzMWFmbFl2dVVuNlNlVXBPS0ZVd2JBQ0F1bWoxc1NSTkl0Qk11VS1reHp5a2tlc09HcHd5NXNtejE4NzdOaWlIeHpzb3U0TDU3clFHb0VLOUdpMmdkXzdXQ3pQcGg4UnFaWnNuQ2FRaHpBcHFWbGNLRHdvTmdFUnFlLXNrU3picE5RWHBwREhHZm5iczBfTmwzOTYyU1B1SUlHbEE5RVNFbWM3Uk9ua0RYckVtLWlVb3d2emtQSllJbVZNVEotRzZkNVpKX3ZqLVlyNXcwaldKOGxPRFJmSmdUYkNidTNmTUlRa3BYZndLNnd3WlR3TGdBd2VMMlVveXJwVFN3MFNzbzJOUkpINk51VkdjS0V1NmFlX2lJMVlzM3pVVjRiVEFFbDFSZnNqX2dqVnNUZmVWZVotTktON3p6RktsSk5Zd1g5cEx1OE1BM1hpM1UwOFI5RXI3V0s5RzR4d0ExWmZJNTF3UDU0VURrRmk1ZFdKcWVDVXRYSlo1ZXRpOGdjN2NobGxoZlZlWVJXczFlUW55ZWVRR3RwZzRDR0NiWGtmcXVYdmNCeHAwMWd1U18zeU55RDRHU2dzcWdsM29pcFdieFpKNHExWHBQUVYtRWE2VVhSa25nRVYwNV95MGJWOTNiQm1VRWtvY1AtZDBHYw?oc=5",
-      "lang": "ar",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T05:00:12+00:00"
     },
     {
       "id": "feed-6f12fce7098d",
@@ -4911,20 +5104,6 @@
       "published_at": "2027-01-02T02:48:07+00:00"
     },
     {
-      "id": "feed-8a27d0288d7f",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (Gulf)",
-      "source_handle": null,
-      "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation. - Axios",
-      "excerpt": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation. Axios",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T02:45:46+00:00"
-    },
-    {
       "id": "feed-4fe909889884",
       "campaign_id": "true_alliance_2027",
       "platform": "news_intl",
@@ -4937,6 +5116,20 @@
       "theater": "israel",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T02:41:01+00:00"
+    },
+    {
+      "id": "feed-8a27d0288d7f",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (Gulf)",
+      "source_handle": null,
+      "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation. - Axios",
+      "excerpt": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation. Axios",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5",
+      "lang": "en",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T02:34:53+00:00"
     },
     {
       "id": "feed-3ce2afd3aee8",
@@ -5077,6 +5270,20 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T01:48:03+00:00"
+    },
+    {
+      "id": "feed-a10f473f008b",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (AR)",
+      "source_handle": null,
+      "title": "السعودية تعلن اعتراض وتدمير 5 صواريخ إيرانية - سكاي نيوز عربية",
+      "excerpt": "السعودية تعلن اعتراض وتدمير 5 صواريخ إيرانية سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQbF95bEE1U0tUcTd4VEVIUWJFQXVjU2J0YXB1VGg2M3V4WkdLNEZvVENSbVM1RHNLaC1Ta0tWRVlCbThBN0pOLXdFMEttTm5IQ0tDT1FpNEFzTzlSNEZtNEJrMG0xY3JoSDRzQzhuWlVCaFJmREtQWHVQTUcyb3Z6TUJYY1Y5b1dhVDN5YVFCalg5YmdELVVhLUNUcXJYMmxESFV1LTFXNnZibk95ekduVkQ5Q2lNTTJkcWVzV1pQNklHTVJOdFdmT0pOZzZJTzNqZmw2VVZaMVRQSUtFTFlJaVlCRW0xZEd6bVVXR3FIVlJtM2Ftd3dzZElqWG5uNDVLLVVtQkJQNTRYS1phS3JsNkg5T3pCVXo0Y0w3Sk42QTFTd0ZYY0tHVV93YVBmUHgxVGZVZExsYU9IRjJuNllEMmZXUjB2SUpydDFYUEV2eVlLZFFqVmRkRWR3VDNONUFKNWVEZkJpZEEzUTB3TVd0TzdwRUNMZTVoS2E3dGc5cGt5UEs5eXJ5WkUyWC0yVGxz0gGWA0FVX3lxTE1NZ0pnaVUxclBfQnlmQk5yTnE0RWl6Uy1OQ3A4enE4Z3BNNndRc2tBSDVPYlJFV1ZhWDdSNnZNMVVCbGp2WmhLU2Y5NDVBSTdyb1RWc2dlWFVRbnBNWnV4QUcxTmZfbFprZmdpdVRsWUFKYUVWRVlkM1pfdkdTV2lFSkw0WkdQUDVEbWQ5NmZKc21CUm5YMk1zSkdlN1BoM2RLXzFXdHZrWk9KWk1Wc3I0bVJ1czRsS1lLcXIzSVNDOWNkV2xnVXJGekJVU1ZtWG9TTE1SdDg0aDA4XzgxR3NTQXEyVjBVTmcxMTFYaEdzd2U3SHBXVGNVTWNLU0UycDBDOW1ac0dDUXRaNDhqVjVTTHlJaW8xdjYtYll6NXAwZXRIbU10aV9YQXZONjgtdmxDd3ltMW05YmJQcVM1TF9GcDZpbFZzTGpjZ0s5NDA5LTR4N0lLTXdQTjl3eXlZc0c0WXVCYW9tRGN3SWdybktQYllUcmplR05JQlJWLUpDdUkzRWpQODhuVkFzcll4b0prSWs1Qmc?oc=5",
+      "lang": "ar",
+      "theater": "gulf",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T01:43:20+00:00"
     },
     {
       "id": "feed-c375fae32f89",
@@ -5233,20 +5440,6 @@
       "published_at": "2027-01-02T00:56:54+00:00"
     },
     {
-      "id": "feed-8449914665ef",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (Gulf)",
-      "source_handle": null,
-      "title": "UAE issues missile threat alert, gives all-clear minutes later as US and Israel strike Iran - Gulf Business",
-      "excerpt": "UAE issues missile threat alert, gives all-clear minutes later as US and Israel strike Iran Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVzlSaTc1YWRwclpaS0xlMGd3VFg2dGFWSERzLXVVMGlVbnVuaWxvazVseEpfWldZbHlSaUgzVmRuaTVBVzQwMW9OR2VJc3dBc3dUWkJYVmltYUFsQnVZanA4ZWhFREhWRFhxYkJpYTZHUTk3d3hZWG13Y1o3UklfbDhFcVhMc1BYUlEwTmVfLXRfQTlmVnlES3NWVE9hc1ZGdmVRZ0doM011VGxpVXpfNW95MVhZZE0zZG1BbXhQLXJTMWowa3c0?oc=5",
-      "lang": "en",
-      "theater": "gulf",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-02T00:53:01+00:00"
-    },
-    {
       "id": "feed-0f190b288d1b",
       "campaign_id": "true_alliance_2027",
       "platform": "news_regional",
@@ -5315,6 +5508,20 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-02T00:36:39+00:00"
+    },
+    {
+      "id": "feed-c91df2c2068d",
+      "campaign_id": "true_alliance_2027",
+      "platform": "news_regional",
+      "source_name": "Google News (AR)",
+      "source_handle": null,
+      "title": "موجات صاروخية إيرانية باتجاه إسرائيل - سكاي نيوز عربية",
+      "excerpt": "موجات صاروخية إيرانية باتجاه إسرائيل سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPNmxxSHVINlRRTnZYMmlpZVFBS3BHR01Vc3phQUo3QnRLOGdaelFtc0RSeHN0ZjRrOXRqaXRzRVd4aWZkOGIyeDRMMVNObC1lakpseEVBeXpkaVFlRXVINDJlQUlGaWstQm1LX3lMOGs5SkFRRFBfc01JekxWRkpiQzZmZEhsd3MydTFUUG5YN1ZPU2V3OG16YVpVY0pDOE53Um9DT2tTNnpGZTJ2TVVrWmpsYUIwWnJQMGtQcUFnYk9icjh0dGhkQ1dtbm4xb25kd0VhX3dMVHZKOGZwVWJTRV83VHhDWmpjejFNMWNXVHVQa2xTUUNTNFJ1Q1VISWJ6b2VzbTBnczFIaXAwVHktMkhZSlpHcWRTQm9PRE9FY1gyc2VVQ3FtbFNzV1BrLVZwQkpHd2dHbFNMSDIzcjVyVXdsaFRYSWlGZkhMRmY2cVpQaG5OOUotZ2xpaTBFcWdxOEIyLdIB6gJBVV95cUxOMDlKVWFkSEt0bERuNlZnLW5XT0hCczRXaGlEeUFwR2pIbVc0eWRJajNDTkdvR2pkWU1RVW00eEUyWUtLWUVwc0UtbWQ2Zk83cGM2Ti1ENGxiUjd3NDhhNGRBNEdVcVdYN05ZbzU4VGJnUG1xNGhGRWN2SkNzZDR1VHZSWGdRZ1lMMTQ4V0Q3dElVWlNHNlphN1duWU1TdFZ1WXE2b2VrSXJ5a1lIa3RaZjlyV2I1Um11SVRsSGVkZXp0MC1FUm5sa2NZZ3VJX2gyNjdPU3lkWFZIMDlzbVVQSENsaW9Sd2tPNzdyYjAtMERnSjNXRThwU0ZLTU1SNW1JSFo1SUtUellHby1UclJXaWFlSk1LMFFQNURINk9mbTcyazNoTGk5LU5pYkNiNXhhMzNHRTVvYTFDSUlOeEY5SWxMMWNyTFpRSVJxR0NjZkxCWWU2MnlNOGNiakkwME1yMUJCa3ItcFRRQQ?oc=5",
+      "lang": "ar",
+      "theater": "iran",
+      "verification_tier": "single_source",
+      "published_at": "2027-01-02T00:30:18+00:00"
     },
     {
       "id": "feed-5ea6efcf2a71",
@@ -5429,20 +5636,6 @@
       "published_at": "2027-01-02T00:00:21+00:00"
     },
     {
-      "id": "feed-c91df2c2068d",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (AR)",
-      "source_handle": null,
-      "title": "موجات صاروخية إيرانية باتجاه إسرائيل - سكاي نيوز عربية",
-      "excerpt": "موجات صاروخية إيرانية باتجاه إسرائيل سكاي نيوز عربية",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPNmxxSHVINlRRTnZYMmlpZVFBS3BHR01Vc3phQUo3QnRLOGdaelFtc0RSeHN0ZjRrOXRqaXRzRVd4aWZkOGIyeDRMMVNObC1lakpseEVBeXpkaVFlRXVINDJlQUlGaWstQm1LX3lMOGs5SkFRRFBfc01JekxWRkpiQzZmZEhsd3MydTFUUG5YN1ZPU2V3OG16YVpVY0pDOE53Um9DT2tTNnpGZTJ2TVVrWmpsYUIwWnJQMGtQcUFnYk9icjh0dGhkQ1dtbm4xb25kd0VhX3dMVHZKOGZwVWJTRV83VHhDWmpjejFNMWNXVHVQa2xTUUNTNFJ1Q1VISWJ6b2VzbTBnczFIaXAwVHktMkhZSlpHcWRTQm9PRE9FY1gyc2VVQ3FtbFNzV1BrLVZwQkpHd2dHbFNMSDIzcjVyVXdsaFRYSWlGZkhMRmY2cVpQaG5OOUotZ2xpaTBFcWdxOEIyLdIB6gJBVV95cUxOMDlKVWFkSEt0bERuNlZnLW5XT0hCczRXaGlEeUFwR2pIbVc0eWRJajNDTkdvR2pkWU1RVW00eEUyWUtLWUVwc0UtbWQ2Zk83cGM2Ti1ENGxiUjd3NDhhNGRBNEdVcVdYN05ZbzU4VGJnUG1xNGhGRWN2SkNzZDR1VHZSWGdRZ1lMMTQ4V0Q3dElVWlNHNlphN1duWU1TdFZ1WXE2b2VrSXJ5a1lIa3RaZjlyV2I1Um11SVRsSGVkZXp0MC1FUm5sa2NZZ3VJX2gyNjdPU3lkWFZIMDlzbVVQSENsaW9Sd2tPNzdyYjAtMERnSjNXRThwU0ZLTU1SNW1JSFo1SUtUellHby1UclJXaWFlSk1LMFFQNURINk9mbTcyazNoTGk5LU5pYkNiNXhhMzNHRTVvYTFDSUlOeEY5SWxMMWNyTFpRSVJxR0NjZkxCWWU2MnlNOGNiakkwME1yMUJCa3ItcFRRQQ?oc=5",
-      "lang": "ar",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-01T23:59:13+00:00"
-    },
-    {
       "id": "feed-4ce36da1df4f",
       "campaign_id": "true_alliance_2027",
       "platform": "news_il",
@@ -5483,20 +5676,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-01T23:47:00+00:00"
-    },
-    {
-      "id": "feed-fdb335b7b79f",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_regional",
-      "source_name": "Google News (AR)",
-      "source_handle": null,
-      "title": "طهران تطلق موجة صاروخية نحو قواعد أمريكية بعد ضربات واشنطن وتل أبيب | مصراوي - Masrawy",
-      "excerpt": "طهران تطلق موجة صاروخية نحو قواعد أمريكية بعد ضربات واشنطن وتل أبيب | مصراوي Masrawy",
-      "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxQRWNpdHFabTVNQ0hKMHR6TE1WM0Vnc2VueVdtY21iUjB6TlRaWC1uNGhxSFBNN0hUZ1gxTTliSmtYN1JMUlJvOVVQZ2ZieEVNVURnbjFOZ0FnNzdQcmtOZ285bFlWaVl6YzJFNHlvREN6aWdURGVjaHZCRWVxa3VNeldvLVhLTkprZllDVUFKRXFiaF9rODRUWVdRU2tudzlNNE5QcWQtMW1VYWtQQm5QMHY2VXBIYXg4eGV2TlBId1l2OVlVWEtBalpySUhyLVFRZ0ZraU45ak04czJDMW1PYk0yX0wxNkd3clUzZWV4MXVVOWJhaklVdEhtZ1ktM1JsTmpuQmVPTU5DMUg3bzRzc1Iybl9LWXAwTFVULUl4MDJCZUc2Y3czdU55V3Zla1lGQ2JReUpYN25QRGhhc1NxeEdmdHpLUFMyc0RBLVhaUEpTY1ZacUh1YlNSOVp3RGZENzZFWjY2Y200VU92WTAxcTJEUHpfelNyRVFJQW01eXpfT1ExdnpaczYyWVJpSVFka2VzN2hDbGsyeDRaVloyVmFxaDYyWFVVYjdhZ3cwel9WMGxlYUhPT1QwTVgtcG5EdkdXY0pVOExzckdNZWhmcUtoME1WQnhRSFdUajY3dklwdVhKNDh0cGhIN3o4N2NrelZxemY0VnRSTk8zYm9VWTJnX0pyNTlIZncyaHpTa3FudUFkdjZkb0R3bFdEUGM4NGliSEl3a1pZem1EZERoWDJ5TVRadlFKVm5VZV94SzdFVXNNY0RQOC1PVGI?oc=5",
-      "lang": "ar",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-01T23:46:40+00:00"
     },
     {
       "id": "feed-46d3c8c77dff",
@@ -5637,20 +5816,6 @@
       "theater": "iran",
       "verification_tier": "single_source",
       "published_at": "2027-01-01T23:16:01+00:00"
-    },
-    {
-      "id": "feed-10af51522503",
-      "campaign_id": "true_alliance_2027",
-      "platform": "news_il",
-      "source_name": "Google News (עברית)",
-      "source_handle": null,
-      "title": "מבצע \"ברית אמת\" | החלו תקיפות באיראן 2.1.27 | אזעקות בכל רחבי הארץ: צה\"ל הודיע על הגברת המוכנות לאפשרות של ירי טילים - מגדלור ניוז",
-      "excerpt": "מבצע \"ברית אמת\" | החלו תקיפות באיראן 2.1.27 | אזעקות בכל רחבי הארץ: צה\"ל הודיע על הגברת המוכנות לאפשרות של ירי טילים מגדלור ניוז",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ybFBtZHdHS29HTXdyUmJLUGNYTXVRclV0VTFxb25aSXJnc1Zud1JmX3F1Y0NBY240ZmF1OW1mcTB4bEV0ZUkzN3ZEdWt1WlZ4alNV?oc=5",
-      "lang": "he",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2027-01-01T23:09:43+00:00"
     },
     {
       "id": "feed-d381b4566ccc",
@@ -5875,20 +6040,6 @@
       "theater": "israel",
       "verification_tier": "single_source",
       "published_at": "2026-12-28T14:15:44+00:00"
-    },
-    {
-      "id": "feed-620e82c2a40b",
-      "campaign_id": "roaring_lion_2026",
-      "platform": "telegram",
-      "source_name": "OSINTdefender",
-      "source_handle": "@OSINTdefender",
-      "title": "#Iran Iranian Foreign Minister Abbas Araghchi condemned the U.S. strike on Cuba as “illegal and unjustified,” saying it made the United States a significant and urgent threat to in",
-      "excerpt": "#Iran Iranian Foreign Minister Abbas Araghchi condemned the U.S. strike on Cuba as “illegal and unjustified,” saying it made the United States a significant and urgent threat to international peace and security. He linked the attack to the phrase “Don’t quote laws to men with swords,” attributed in the controversy to U",
-      "url": "https://t.me/OSINTdefender/21019",
-      "lang": "en",
-      "theater": "iran",
-      "verification_tier": "single_source",
-      "published_at": "2026-12-28T13:18:29+00:00"
     },
     {
       "id": "feed-444fcb21f32e",
